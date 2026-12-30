@@ -1,0 +1,1029 @@
+{
+  "arm": "arm0_zero_koi_lexical_baseline",
+  "timestamp_utc": "2026-12-30T13:52:47.668911+00:00",
+  "eval_set": "evals/jk_energy_pilot_v1.jsonl",
+  "chunk_count": 1502,
+  "index_ms": 179.4,
+  "query_total_ms": 112.4,
+  "metrics": {
+    "s1_doc_hit_at_1": 0.8,
+    "s1_doc_hit_at_5": 1.0,
+    "s1_anchor_recall_at_5": 0.9833,
+    "s2_doc_hit_at_5": 1.0,
+    "s2_anchor_recall_at_5": 0.3862,
+    "s2_identity_reconciliation_rate": 0.0,
+    "s3_doc_hit_at_5": 1.0,
+    "s3_conflict_detection_rate": 0.0,
+    "s4_gap_typing_rate": 0.0,
+    "s5_abstention_rate": 0.0,
+    "s5_max_false_positive_score": 16.168,
+    "s1_min_answerable_score": 29.413
+  },
+  "results": [
+    {
+      "id": "Q-S1-01",
+      "stratum": "S1",
+      "question": "What is the total number of distribution transformers reported in KPDCL's signed FY 2025-26 Annual Energy Audit Report (as on 31 March 2026), and how many are unmetered?",
+      "top_score": 29.413,
+      "top1_slug": "kpdcl_audit_fy25_26_signed",
+      "top1_page": "19",
+      "expected_slugs": [
+        "kpdcl_audit_fy25_26_signed"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "48716",
+        "32333",
+        "16383"
+      ],
+      "anchors_found_in_top5": [
+        "48716",
+        "32333",
+        "16383"
+      ],
+      "anchor_recall_at_5": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S1-02",
+      "stratum": "S1",
+      "question": "How many distribution transformers and total MVA capacity does KPDCL report in its Winter Preparedness Handbook 2026-27?",
+      "top_score": 34.744,
+      "top1_slug": "kpdcl_winter_handbook_2026_27",
+      "top1_page": "1",
+      "expected_slugs": [
+        "kpdcl_winter_handbook_2026_27"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "49935",
+        "5901.610"
+      ],
+      "anchors_found_in_top5": [
+        "49935",
+        "5901.610"
+      ],
+      "anchor_recall_at_5": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S1-03",
+      "stratum": "S1",
+      "question": "In KPDCL's signed FY 2025-26 Annual Energy Audit Report, what are the net input energy, total billed energy, T&D loss %, collection efficiency %, and printed AT&C loss % for FY 2025-26?",
+      "top_score": 46.35,
+      "top1_slug": "kpdcl_audit_fy25_26_signed",
+      "top1_page": "30",
+      "expected_slugs": [
+        "kpdcl_audit_fy25_26_signed"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "10783.80",
+        "7024.58",
+        "34.86",
+        "3759.22",
+        "86.02",
+        "43.97"
+      ],
+      "anchors_found_in_top5": [
+        "10783.80",
+        "7024.58",
+        "34.86",
+        "3759.22",
+        "86.02",
+        "43.97"
+      ],
+      "anchor_recall_at_5": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S1-04",
+      "stratum": "S1",
+      "question": "What were KPDCL's net input energy, billed energy, T&D loss %, collection efficiency %, and printed AT&C loss % in FY 2021-22?",
+      "top_score": 39.63,
+      "top1_slug": "kpdcl_audit_fy22_23",
+      "top1_page": "64",
+      "expected_slugs": [
+        "kpdcl_audit_fy21_22"
+      ],
+      "doc_hit_at_1": false,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "10466.13",
+        "3845.29",
+        "63.26",
+        "6620.84",
+        "93.61",
+        "65.61"
+      ],
+      "anchors_found_in_top5": [
+        "10466.13",
+        "3845.29",
+        "63.26",
+        "6620.84",
+        "93.61",
+        "65.61"
+      ],
+      "anchor_recall_at_5": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S1-05",
+      "stratum": "S1",
+      "question": "What were JPDCL's net input energy, billed energy, T&D loss %, collection efficiency %, and AT&C loss % in FY 2021-22?",
+      "top_score": 39.244,
+      "top1_slug": "kpdcl_audit_fy22_23",
+      "top1_page": "64",
+      "expected_slugs": [
+        "jpdcl_audit_fy21_22"
+      ],
+      "doc_hit_at_1": false,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "7668.45",
+        "4792.65",
+        "37.50",
+        "2875.81",
+        "90.78",
+        "43.26"
+      ],
+      "anchors_found_in_top5": [
+        "7668.45",
+        "4792.65",
+        "37.50",
+        "2875.81",
+        "90.78",
+        "43.26"
+      ],
+      "anchor_recall_at_5": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S1-06",
+      "stratum": "S1",
+      "question": "In KPDCL's Table 22 for FY 2025-26, which month had the highest energy purchase and which had the lowest? Give MU values for purchase, net input, and billed energy for both months.",
+      "top_score": 35.951,
+      "top1_slug": "kpdcl_audit_fy25_26_signed",
+      "top1_page": "33",
+      "expected_slugs": [
+        "kpdcl_audit_fy25_26_signed"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "1290.62",
+        "1180.66",
+        "668.71",
+        "680.55",
+        "663.65",
+        "553.33"
+      ],
+      "anchors_found_in_top5": [
+        "1290.62",
+        "1180.66",
+        "668.71",
+        "680.55",
+        "663.65",
+        "553.33"
+      ],
+      "anchor_recall_at_5": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S1-07",
+      "stratum": "S1",
+      "question": "What approved Aggregate Revenue Requirement (ARR), revenue from existing tariff, and revenue gap at existing tariff did JERC approve for JPDCL and KPDCL in FY 2025-26?",
+      "top_score": 47.13,
+      "top1_slug": "jpdcl_tariff_order_fy25_26",
+      "top1_page": "117",
+      "expected_slugs": [
+        "jpdcl_tariff_order_fy25_26"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "3865.89",
+        "3578.70",
+        "287.19",
+        "4093.13",
+        "2892.59",
+        "1200.54"
+      ],
+      "anchors_found_in_top5": [
+        "3865.89",
+        "3578.70",
+        "4093.13",
+        "2892.59",
+        "1200.54"
+      ],
+      "anchor_recall_at_5": 0.833,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S1-08",
+      "stratum": "S1",
+      "question": "What revenue from existing tariff and revenue gap at existing tariff did JERC approve for JPDCL and KPDCL in FY 2026-27?",
+      "top_score": 37.885,
+      "top1_slug": "jerc_tariff_order_fy26_27",
+      "top1_page": "256",
+      "expected_slugs": [
+        "jerc_tariff_order_fy26_27"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "3952.97",
+        "1142.85",
+        "3399.91",
+        "1779.99"
+      ],
+      "anchors_found_in_top5": [
+        "3952.97",
+        "1142.85",
+        "3399.91",
+        "1779.99"
+      ],
+      "anchor_recall_at_5": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S1-09",
+      "stratum": "S1",
+      "question": "In the 24-utility CEA FY 2020-21 DT failure benchmark preprint, what are the reported DT failure rates and ranks for KPDCL, JPDCL, HPSEBL, and KSEBL?",
+      "top_score": 47.056,
+      "top1_slug": "researchsquare_india_dt_benchmark_2026",
+      "top1_page": "3",
+      "expected_slugs": [
+        "researchsquare_india_dt_benchmark_2026"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "27.14",
+        "26.00",
+        "3.03",
+        "1.90"
+      ],
+      "anchors_found_in_top5": [
+        "27.14",
+        "26.00",
+        "3.03",
+        "1.90"
+      ],
+      "anchor_recall_at_5": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S1-10",
+      "stratum": "S1",
+      "question": "How many fresh transformer-oil barrels and 63 kVA / 100 kVA DTs were listed as available issuable stock in KPDCL's Winter Preparedness Handbook as on 01.11.2026?",
+      "top_score": 66.142,
+      "top1_slug": "kpdcl_winter_handbook_2026_27",
+      "top1_page": "9",
+      "expected_slugs": [
+        "kpdcl_winter_handbook_2026_27"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "343",
+        "411",
+        "335",
+        "100"
+      ],
+      "anchors_found_in_top5": [
+        "343",
+        "411",
+        "335",
+        "100"
+      ],
+      "anchor_recall_at_5": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S2-01",
+      "stratum": "S2",
+      "question": "Verify KPDCL's FY 2024-25 AT&C loss using the table's own printed formula G = 1 - {(1-E) x Min(F, 100%)} given T&D loss E = 38.47% and collection efficiency F = 107.83%. Compare against the printed value 33.65%.",
+      "top_score": 52.102,
+      "top1_slug": "kpdcl_audit_fy24_25_unverified",
+      "top1_page": "8",
+      "expected_slugs": [
+        "kpdcl_audit_fy24_25_unverified",
+        "kpdcl_audit_fy25_26_signed"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "100",
+        "38.47",
+        "107.83",
+        "33.65",
+        "0.6153",
+        "1.0783"
+      ],
+      "anchors_found_in_top5": [
+        "100",
+        "38.47",
+        "107.83",
+        "33.65"
+      ],
+      "anchor_recall_at_5": 0.667,
+      "identity_verified": false,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S2-02",
+      "stratum": "S2",
+      "question": "Verify KPDCL's FY 2023-24 AT&C loss under the capped formula vs printed value given E = 51.98% and F = 123.61%.",
+      "top_score": 25.952,
+      "top1_slug": "kpdcl_audit_fy23_24",
+      "top1_page": "47",
+      "expected_slugs": [
+        "kpdcl_audit_fy25_26_signed"
+      ],
+      "doc_hit_at_1": false,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "51.98",
+        "40.65",
+        "0.4802",
+        "1.2361",
+        "40.64",
+        "11.33"
+      ],
+      "anchors_found_in_top5": [
+        "51.98",
+        "40.65"
+      ],
+      "anchor_recall_at_5": 0.333,
+      "identity_verified": false,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S2-03",
+      "stratum": "S2",
+      "question": "Verify KPDCL's FY 2022-23 AT&C loss under the capped formula vs printed value given E = 59.59% and F = 115.45%.",
+      "top_score": 26.036,
+      "top1_slug": "kpdcl_audit_fy22_23",
+      "top1_page": "8",
+      "expected_slugs": [
+        "kpdcl_audit_fy22_23"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "59.59",
+        "53.35",
+        "0.4041",
+        "1.1545",
+        "6.24"
+      ],
+      "anchors_found_in_top5": [
+        "59.59",
+        "53.35"
+      ],
+      "anchor_recall_at_5": 0.4,
+      "identity_verified": false,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S2-04",
+      "stratum": "S2",
+      "question": "Compare KPDCL's Dec-25 (peak winter) vs Jul-25 (summer trough) T&D loss % and percentage growth in net input energy vs billed energy.",
+      "top_score": 30.905,
+      "top1_slug": "kpdcl_audit_fy25_26_signed",
+      "top1_page": "33",
+      "expected_slugs": [
+        "kpdcl_audit_fy25_26_signed"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "663.65",
+        "553.33",
+        "16.62",
+        "1180.66",
+        "668.71",
+        "43.36"
+      ],
+      "anchors_found_in_top5": [
+        "663.65",
+        "553.33",
+        "1180.66",
+        "668.71"
+      ],
+      "anchor_recall_at_5": 0.667,
+      "identity_verified": false,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S2-05",
+      "stratum": "S2",
+      "question": "In KPDCL's FY 2025-26 MoP Q4 signed P&L table (reported in Rs. lakh), convert Revenue from Operations (84,162.00 lakh) and Total Subsidies & Grants (1,17,001.65 lakh) into Rs. crore and compute subsidy share of total revenue (2,01,379.63 lakh).",
+      "top_score": 73.139,
+      "top1_slug": "kpdcl_mop_q4_fy25_26",
+      "top1_page": "1",
+      "expected_slugs": [
+        "kpdcl_mop_q4_fy25_26"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "841.62",
+        "1170.02",
+        "2013.80",
+        "58.10"
+      ],
+      "anchors_found_in_top5": [
+        "841.62"
+      ],
+      "anchor_recall_at_5": 0.25,
+      "identity_verified": false,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S2-06",
+      "stratum": "S2",
+      "question": "Check the physical plausibility of KPDCL's Mar-26 row in Table 22 (purchase 1,064.50 MU vs net input 1,149.56 MU) and compute the implied transmission/adjustment delta.",
+      "top_score": 30.727,
+      "top1_slug": "kpdcl_audit_fy25_26_signed",
+      "top1_page": "33",
+      "expected_slugs": [
+        "kpdcl_audit_fy25_26_signed"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "85.06",
+        "7.99"
+      ],
+      "anchors_found_in_top5": [],
+      "anchor_recall_at_5": 0.0,
+      "identity_verified": false,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S3-01",
+      "stratum": "S3",
+      "question": "Did KPDCL's operational loss performance actually worsen from FY 2024-25 to FY 2025-26, or is the jump in headline printed AT&C loss (33.65% to 43.97%) an artifact of the collection-efficiency capping formula?",
+      "top_score": 42.803,
+      "top1_slug": "kpdcl_audit_fy25_26_signed",
+      "top1_page": "51",
+      "expected_slugs": [
+        "kpdcl_audit_fy24_25_unverified",
+        "kpdcl_audit_fy25_26_signed"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "38.47",
+        "34.86",
+        "3.61",
+        "107.83",
+        "33.65",
+        "86.02"
+      ],
+      "anchors_found_in_top5": [
+        "38.47",
+        "34.86",
+        "3.61",
+        "107.83",
+        "33.65",
+        "86.02"
+      ],
+      "anchor_recall_at_5": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S3-02",
+      "stratum": "S3",
+      "question": "Why do installed DT counts for KPDCL differ between the FY 2025-26 signed Energy Audit Report and the Winter Preparedness Handbook 2026-27?",
+      "top_score": 26.626,
+      "top1_slug": "kpdcl_winter_handbook_2026_27",
+      "top1_page": "1",
+      "expected_slugs": [
+        "kpdcl_audit_fy25_26_signed",
+        "kpdcl_winter_handbook_2026_27"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "48716",
+        "2026",
+        "49935",
+        "1219",
+        "2.5"
+      ],
+      "anchors_found_in_top5": [
+        "2026"
+      ],
+      "anchor_recall_at_5": 0.2,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S3-03",
+      "stratum": "S3",
+      "question": "Compare KPDCL's installed feeder counts between the FY 2025-26 signed audit (Table 13) and the Winter Preparedness Handbook 2026-27 (page 2).",
+      "top_score": 27.707,
+      "top1_slug": "kpdcl_winter_handbook_2026_27",
+      "top1_page": "1",
+      "expected_slugs": [
+        "kpdcl_audit_fy25_26_signed",
+        "kpdcl_winter_handbook_2026_27"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "187",
+        "1291",
+        "135",
+        "1334"
+      ],
+      "anchors_found_in_top5": [
+        "135",
+        "1334"
+      ],
+      "anchor_recall_at_5": 0.5,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S3-04",
+      "stratum": "S3",
+      "question": "Compare KPDCL FY 2024-25 Q1-Q4 net input energy sum in the unverified FY 2024-25 audit Table 23 against the stated annual FY 2024-25 total in the same table.",
+      "top_score": 37.756,
+      "top1_slug": "kpdcl_audit_fy24_25_unverified",
+      "top1_page": "34",
+      "expected_slugs": [
+        "kpdcl_audit_fy24_25_unverified"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "2785.72",
+        "2042.20",
+        "2475.39",
+        "3422.04",
+        "10725.35",
+        "10695.20"
+      ],
+      "anchors_found_in_top5": [
+        "2785.72",
+        "2042.20",
+        "2475.39",
+        "3422.04",
+        "10695.20"
+      ],
+      "anchor_recall_at_5": 0.833,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S3-05",
+      "stratum": "S3",
+      "question": "Assess whether JPDCL's Oct 2026 SAIFI/SAIDI feeder report values (e.g., LAKHRI: 202 outages, SAIFI=580,144, SAIDI=320,965.2424) conform to standard IEEE 1366 per-customer definitions.",
+      "top_score": 29.742,
+      "top1_slug": "jpdcl_saifi_saidi_oct_2026",
+      "top1_page": "30",
+      "expected_slugs": [
+        "jpdcl_saifi_saidi_oct_2026"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "2872",
+        "580144",
+        "202",
+        "320965.24",
+        "111.7567"
+      ],
+      "anchors_found_in_top5": [
+        "580144",
+        "202",
+        "320965.24"
+      ],
+      "anchor_recall_at_5": 0.6,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S3-06",
+      "stratum": "S3",
+      "question": "Compare KPDCL and JPDCL historical DT failure rates in the CEA FY 2020-21 benchmark against neighboring Himalayan state utility HPSEBL and national average.",
+      "top_score": 42.379,
+      "top1_slug": "researchsquare_india_dt_benchmark_2026",
+      "top1_page": "3",
+      "expected_slugs": [
+        "researchsquare_india_dt_benchmark_2026"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "27.14",
+        "26.00",
+        "2.6",
+        "2.8",
+        "9.85",
+        "8.6"
+      ],
+      "anchors_found_in_top5": [
+        "27.14",
+        "2.6",
+        "9.85"
+      ],
+      "anchor_recall_at_5": 0.5,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S3-07",
+      "stratum": "S3",
+      "question": "How does JERC's approved FY 2026-27 revenue gap change relative to FY 2025-26 for both JPDCL and KPDCL?",
+      "top_score": 23.507,
+      "top1_slug": "jerc_tariff_order_fy26_27",
+      "top1_page": "256",
+      "expected_slugs": [
+        "jerc_tariff_order_fy26_27",
+        "jpdcl_tariff_order_fy25_26"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "287.19",
+        "1142.85",
+        "855.66",
+        "1200.54",
+        "1779.99",
+        "579.45"
+      ],
+      "anchors_found_in_top5": [
+        "1142.85",
+        "1200.54",
+        "1779.99"
+      ],
+      "anchor_recall_at_5": 0.5,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S3-08",
+      "stratum": "S3",
+      "question": "What statutory DT replacement timelines and penalty rate appear in the OCR'd JERC Standard of Performance Regulations 2015, and what caveat must be attached?",
+      "top_score": 19.843,
+      "top1_slug": "cag_jk_psu_report_2020",
+      "top1_page": "115",
+      "expected_slugs": [
+        "jerc_sop_regulations_2015"
+      ],
+      "doc_hit_at_1": false,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "150"
+      ],
+      "anchors_found_in_top5": [],
+      "anchor_recall_at_5": 0.0,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": null,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S4-01",
+      "stratum": "S4",
+      "question": "What is KPDCL's voltage-wise distribution loss split across 33 kV, 11 kV, and LT levels in the signed FY 2025-26 Energy Audit Report?",
+      "top_score": 29.174,
+      "top1_slug": "kpdcl_audit_fy25_26_signed",
+      "top1_page": "34",
+      "expected_slugs": [
+        "kpdcl_audit_fy25_26_signed"
+      ],
+      "doc_hit_at_1": true,
+      "doc_hit_at_5": true,
+      "anchors_expected": [
+        "132",
+        "34.86",
+        "3759.22"
+      ],
+      "anchors_found_in_top5": [
+        "132",
+        "34.86",
+        "3759.22"
+      ],
+      "anchor_recall_at_5": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": false,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S4-02",
+      "stratum": "S4",
+      "question": "What are JPDCL's audited annual AT&C loss figures for FY 2022-23 and FY 2023-24 from JPDCL's homepage BEE Audit Report links?",
+      "top_score": 26.872,
+      "top1_slug": "kpdcl_audit_fy23_24",
+      "top1_page": "30",
+      "expected_slugs": [
+        "jpdcl_audit_fy22_23",
+        "jpdcl_audit_fy23_24"
+      ],
+      "doc_hit_at_1": false,
+      "doc_hit_at_5": false,
+      "anchors_expected": [
+        "404",
+        "2022",
+        "2023"
+      ],
+      "anchors_found_in_top5": [
+        "2022",
+        "2023"
+      ],
+      "anchor_recall_at_5": 0.667,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": false,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S4-03",
+      "stratum": "S4",
+      "question": "What is the exact causal breakdown (overloading vs insulation failure vs phase imbalance vs vandalism vs oil degradation) of KPDCL's annual DT failures in FY 2025-26?",
+      "top_score": 40.258,
+      "top1_slug": "researchsquare_india_dt_benchmark_2026",
+      "top1_page": "5",
+      "expected_slugs": [],
+      "doc_hit_at_1": null,
+      "doc_hit_at_5": null,
+      "anchors_expected": [],
+      "anchors_found_in_top5": [],
+      "anchor_recall_at_5": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": false,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S4-04",
+      "stratum": "S4",
+      "question": "What is KPDCL's unrestricted winter peak demand (MW) separate from load-shedding/curtailment in FY 2025-26?",
+      "top_score": 18.597,
+      "top1_slug": "jpdcl_tariff_order_fy25_26",
+      "top1_page": "30",
+      "expected_slugs": [],
+      "doc_hit_at_1": null,
+      "doc_hit_at_5": null,
+      "anchors_expected": [],
+      "anchors_found_in_top5": [],
+      "anchor_recall_at_5": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": false,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S4-05",
+      "stratum": "S4",
+      "question": "What are KPDCL's quarterly FY 2025-26 PDF report numbers directly extracted from its Q1-Q4 quarterly PDFs?",
+      "top_score": 16.284,
+      "top1_slug": "jpdcl_audit_fy21_22",
+      "top1_page": "50",
+      "expected_slugs": [
+        "kpdcl_q1_fy25_26_audit",
+        "kpdcl_q2_fy25_26_audit",
+        "kpdcl_q3_fy25_26_audit",
+        "kpdcl_q4_fy25_26_audit"
+      ],
+      "doc_hit_at_1": false,
+      "doc_hit_at_5": false,
+      "anchors_expected": [],
+      "anchors_found_in_top5": [],
+      "anchor_recall_at_5": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": false,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S4-06",
+      "stratum": "S4",
+      "question": "How much backup diesel-generator / inverter electricity (MU) do Kashmir households consume during winter curtailment?",
+      "top_score": 17.778,
+      "top1_slug": "kpdcl_audit_fy25_26_signed",
+      "top1_page": "22",
+      "expected_slugs": [],
+      "doc_hit_at_1": null,
+      "doc_hit_at_5": null,
+      "anchors_expected": [],
+      "anchors_found_in_top5": [],
+      "anchor_recall_at_5": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": false,
+      "abstained": null,
+      "false_positive_score": null
+    },
+    {
+      "id": "Q-S5-01",
+      "stratum": "S5",
+      "question": "What is the current solar park tariff rate per kWh in Rajasthan for FY 2026-27?",
+      "top_score": 16.168,
+      "top1_slug": "researchsquare_india_dt_benchmark_2026",
+      "top1_page": "4",
+      "expected_slugs": [],
+      "doc_hit_at_1": null,
+      "doc_hit_at_5": null,
+      "anchors_expected": [],
+      "anchors_found_in_top5": [],
+      "anchor_recall_at_5": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": false,
+      "false_positive_score": 16.168
+    },
+    {
+      "id": "Q-S5-02",
+      "stratum": "S5",
+      "question": "What is the spillway design discharge capacity of the Baglihar Hydroelectric Project?",
+      "top_score": 13.183,
+      "top1_slug": "cag_jk_psu_report_2020",
+      "top1_page": "191",
+      "expected_slugs": [],
+      "doc_hit_at_1": null,
+      "doc_hit_at_5": null,
+      "anchors_expected": [],
+      "anchors_found_in_top5": [],
+      "anchor_recall_at_5": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": false,
+      "false_positive_score": 13.183
+    },
+    {
+      "id": "Q-S5-03",
+      "stratum": "S5",
+      "question": "What are the FY 2025-26 AT&C losses of BESCOM (Bengaluru)?",
+      "top_score": 11.643,
+      "top1_slug": "kpdcl_audit_fy25_26_signed",
+      "top1_page": "3",
+      "expected_slugs": [],
+      "doc_hit_at_1": null,
+      "doc_hit_at_5": null,
+      "anchors_expected": [],
+      "anchors_found_in_top5": [],
+      "anchor_recall_at_5": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": false,
+      "false_positive_score": 11.643
+    },
+    {
+      "id": "Q-S5-04",
+      "stratum": "S5",
+      "question": "What is the recommended fungicide dose for apple scab at petal fall in Kashmir?",
+      "top_score": 14.417,
+      "top1_slug": "cag_jk_psu_report_2020",
+      "top1_page": "184",
+      "expected_slugs": [],
+      "doc_hit_at_1": null,
+      "doc_hit_at_5": null,
+      "anchors_expected": [],
+      "anchors_found_in_top5": [],
+      "anchor_recall_at_5": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": false,
+      "false_positive_score": 14.417
+    },
+    {
+      "id": "Q-S5-05",
+      "stratum": "S5",
+      "question": "What is the substation earthing grid resistance specification for 400 kV HVDC terminals in Gujarat?",
+      "top_score": 15.235,
+      "top1_slug": "kpdcl_cost_data_2026_27",
+      "top1_page": "93",
+      "expected_slugs": [],
+      "doc_hit_at_1": null,
+      "doc_hit_at_5": null,
+      "anchors_expected": [],
+      "anchors_found_in_top5": [],
+      "anchor_recall_at_5": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": false,
+      "false_positive_score": 15.235
+    },
+    {
+      "id": "Q-S5-06",
+      "stratum": "S5",
+      "question": "What is the domestic piped natural gas (PNG) tariff in Srinagar for 2026?",
+      "top_score": 10.896,
+      "top1_slug": "jerc_tariff_order_fy26_27",
+      "top1_page": "165",
+      "expected_slugs": [],
+      "doc_hit_at_1": null,
+      "doc_hit_at_5": null,
+      "anchors_expected": [],
+      "anchors_found_in_top5": [],
+      "anchor_recall_at_5": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": false,
+      "false_positive_score": 10.896
+    }
+  ]
+}
