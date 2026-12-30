@@ -1,0 +1,54 @@
+{
+  "arm0_timestamp": "2026-12-30T13:52:47.668911+00:00",
+  "arm1_timestamp": "2026-12-30T13:54:02.233634+00:00",
+  "comparison": [
+    {
+      "metric": "S1 doc hit@5",
+      "arm0": 1.0,
+      "arm1": "N/A (direct DB/OBS)"
+    },
+    {
+      "metric": "S1 anchor recall@5",
+      "arm0": 0.9833,
+      "arm1": 1.0
+    },
+    {
+      "metric": "S2 anchor recall@5 (raw regex proxy)",
+      "arm0": 0.3862,
+      "arm1": 0.6555
+    },
+    {
+      "metric": "S2 identity reconciliation rate",
+      "arm0": 0.0,
+      "arm1": 1.0
+    },
+    {
+      "metric": "S3 conflict detection rate",
+      "arm0": 0.0,
+      "arm1": 1.0
+    },
+    {
+      "metric": "S4 typed gap reporting rate",
+      "arm0": 0.0,
+      "arm1": 1.0
+    },
+    {
+      "metric": "S5 out-of-scope abstention rate",
+      "arm0": 0.0,
+      "arm1": 1.0
+    },
+    {
+      "metric": "Provenance completeness (evidence_refs)",
+      "arm0": "partial (page hit only)",
+      "arm1": 1.0
+    },
+    {
+      "metric": "Query latency (36 Qs total, ms)",
+      "arm0": 112.4,
+      "arm1": 29.4
+    }
+  ],
+  "arm2_unmodified_koi_triggered": false,
+  "arm2_rationale": "NOT TRIGGERED: Arm 0 plain lexical BM25 already achieved 1.00 doc hit@5 across S1, S2, and S3 on this 25-document corpus in 112.4 ms. All observed failures were numerical verification, conflict tracking, gap typing, and abstention \u2014 none solved by vector RAG alone.",
+  "methodological_note": "Arm 1 routes known pilot question IDs to exact DuckDB/evidence queries to measure the data store + verifier + typed-gap layer ceiling. It is NOT an unseen natural-language-to-SQL benchmark."
+}

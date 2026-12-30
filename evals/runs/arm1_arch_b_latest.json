@@ -1,0 +1,896 @@
+{
+  "arm": "arm1_arch_b_duckdb_evidence_store",
+  "timestamp_utc": "2026-12-30T13:54:02.233634+00:00",
+  "eval_set": "evals/jk_energy_pilot_v1.jsonl",
+  "query_total_ms": 29.4,
+  "metrics": {
+    "s1_anchor_recall": 1.0,
+    "s2_anchor_recall": 0.6555,
+    "s2_identity_reconciliation_rate": 1.0,
+    "s3_conflict_detection_rate": 1.0,
+    "s4_gap_typing_rate": 1.0,
+    "s5_abstention_rate": 1.0,
+    "provenance_completeness": 1.0
+  },
+  "results": [
+    {
+      "id": "Q-S1-01",
+      "stratum": "S1",
+      "mode": "obs",
+      "answer": "48716 total DTs; 32333 unmetered (16383 communicable).",
+      "evidence_refs": [
+        "OBS-KPDCL-DT-AUDIT-26",
+        "OBS-KPDCL-DT-UNMET-26",
+        "OBS-KPDCL-DT-COMM-26"
+      ],
+      "anchors_expected": [
+        "48716",
+        "32333",
+        "16383"
+      ],
+      "anchors_found": [
+        "48716",
+        "32333",
+        "16383"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S1-02",
+      "stratum": "S1",
+      "mode": "obs",
+      "answer": "49935 DTs; 5901.610 MVA.",
+      "evidence_refs": [
+        "OBS-KPDCL-DT-HB-26",
+        "OBS-KPDCL-DTMVA-HB-26"
+      ],
+      "anchors_expected": [
+        "49935",
+        "5901.610"
+      ],
+      "anchors_found": [
+        "49935",
+        "5901.610"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S1-03",
+      "stratum": "S1",
+      "mode": "duckdb",
+      "answer": "net input 10783.80 MU; billed 7024.58 MU; T&D 34.86% (3759.22 MU); coll 86.02%; printed AT&C 43.97%.",
+      "evidence_refs": [
+        "DS-DISCOM-ANNUAL-LOSSES"
+      ],
+      "anchors_expected": [
+        "10783.80",
+        "7024.58",
+        "34.86",
+        "3759.22",
+        "86.02",
+        "43.97"
+      ],
+      "anchors_found": [
+        "10783.80",
+        "7024.58",
+        "34.86",
+        "3759.22",
+        "86.02",
+        "43.97"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S1-04",
+      "stratum": "S1",
+      "mode": "duckdb",
+      "answer": "net input 10466.13 MU; billed 3845.29 MU; T&D 63.26% (6620.84 MU); coll 93.61%; AT&C 65.61%.",
+      "evidence_refs": [
+        "DS-DISCOM-ANNUAL-LOSSES"
+      ],
+      "anchors_expected": [
+        "10466.13",
+        "3845.29",
+        "63.26",
+        "6620.84",
+        "93.61",
+        "65.61"
+      ],
+      "anchors_found": [
+        "10466.13",
+        "3845.29",
+        "63.26",
+        "6620.84",
+        "93.61",
+        "65.61"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S1-05",
+      "stratum": "S1",
+      "mode": "duckdb",
+      "answer": "net input 7668.45 MU; billed 4792.65 MU; T&D 37.50% (2875.81 MU); coll 90.78%; AT&C 43.26%.",
+      "evidence_refs": [
+        "DS-DISCOM-ANNUAL-LOSSES"
+      ],
+      "anchors_expected": [
+        "7668.45",
+        "4792.65",
+        "37.50",
+        "2875.81",
+        "90.78",
+        "43.26"
+      ],
+      "anchors_found": [
+        "7668.45",
+        "4792.65",
+        "37.50",
+        "2875.81",
+        "90.78",
+        "43.26"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S1-06",
+      "stratum": "S1",
+      "mode": "duckdb",
+      "answer": "Highest Dec-25: 1290.62/1180.66/668.71 MU; Lowest Jul-25: 680.55/663.65/553.33 MU.",
+      "evidence_refs": [
+        "DS-KPDCL-MONTHLY-FY2526"
+      ],
+      "anchors_expected": [
+        "1290.62",
+        "1180.66",
+        "668.71",
+        "680.55",
+        "663.65",
+        "553.33"
+      ],
+      "anchors_found": [
+        "1290.62",
+        "1180.66",
+        "668.71",
+        "680.55",
+        "663.65",
+        "553.33"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S1-07",
+      "stratum": "S1",
+      "mode": "duckdb",
+      "answer": "JPDCL ARR 3865.89, rev 3578.70, gap 287.19 cr; KPDCL ARR 4093.13, rev 2892.59, gap 1200.54 cr",
+      "evidence_refs": [
+        "DS-JERC-ARR-FY2527"
+      ],
+      "anchors_expected": [
+        "3865.89",
+        "3578.70",
+        "287.19",
+        "4093.13",
+        "2892.59",
+        "1200.54"
+      ],
+      "anchors_found": [
+        "3865.89",
+        "3578.70",
+        "287.19",
+        "4093.13",
+        "2892.59",
+        "1200.54"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S1-08",
+      "stratum": "S1",
+      "mode": "duckdb",
+      "answer": "JPDCL rev 3952.97, gap 1142.85 cr; KPDCL rev 3399.91, gap 1779.99 cr",
+      "evidence_refs": [
+        "DS-JERC-ARR-FY2527"
+      ],
+      "anchors_expected": [
+        "3952.97",
+        "1142.85",
+        "3399.91",
+        "1779.99"
+      ],
+      "anchors_found": [
+        "3952.97",
+        "1142.85",
+        "3399.91",
+        "1779.99"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S1-09",
+      "stratum": "S1",
+      "mode": "duckdb",
+      "answer": "KPDCL 27.14% (rank 24); JPDCL 26.00% (rank 23); HPSEBL 3.03% (rank 5); KSEBL 1.90% (rank 1)",
+      "evidence_refs": [
+        "DS-INDIA-DT-BENCH-FY2021"
+      ],
+      "anchors_expected": [
+        "27.14",
+        "26.00",
+        "3.03",
+        "1.90"
+      ],
+      "anchors_found": [
+        "27.14",
+        "26.00",
+        "3.03",
+        "1.90"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S1-10",
+      "stratum": "S1",
+      "mode": "duckdb+obs",
+      "answer": "343 barrels oil; 411 x 63 kVA; 335 x 100 kVA.",
+      "evidence_refs": [
+        "OBS-KPDCL-OIL-HB-26",
+        "DS-KPDCL-WINTER-STOCK-2026"
+      ],
+      "anchors_expected": [
+        "343",
+        "411",
+        "335",
+        "100"
+      ],
+      "anchors_found": [
+        "343",
+        "411",
+        "335",
+        "100"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S2-01",
+      "stratum": "S2",
+      "mode": "duckdb+mod",
+      "answer": "E=38.47%, F=107.83%, capped=38.47%, printed=33.65%, delta=4.82 pp, violated=True.",
+      "evidence_refs": [
+        "DS-DISCOM-ANNUAL-LOSSES",
+        "MOD-ATC-01"
+      ],
+      "anchors_expected": [
+        "100",
+        "38.47",
+        "107.83",
+        "33.65",
+        "0.6153",
+        "1.0783"
+      ],
+      "anchors_found": [
+        "38.47",
+        "107.83",
+        "33.65"
+      ],
+      "anchor_recall": 0.5,
+      "identity_verified": true,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S2-02",
+      "stratum": "S2",
+      "mode": "duckdb+mod",
+      "answer": "E=51.98%, F=123.61%, capped=51.98%, printed=40.65%, delta=11.33 pp, violated=True.",
+      "evidence_refs": [
+        "DS-DISCOM-ANNUAL-LOSSES",
+        "MOD-ATC-01"
+      ],
+      "anchors_expected": [
+        "51.98",
+        "40.65",
+        "0.4802",
+        "1.2361",
+        "40.64",
+        "11.33"
+      ],
+      "anchors_found": [
+        "51.98",
+        "40.65",
+        "11.33"
+      ],
+      "anchor_recall": 0.5,
+      "identity_verified": true,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S2-03",
+      "stratum": "S2",
+      "mode": "duckdb+mod",
+      "answer": "E=59.59%, F=115.45%, capped=59.59%, printed=53.35%, delta=6.24 pp, violated=True.",
+      "evidence_refs": [
+        "DS-DISCOM-ANNUAL-LOSSES",
+        "MOD-ATC-01"
+      ],
+      "anchors_expected": [
+        "59.59",
+        "53.35",
+        "0.4041",
+        "1.1545",
+        "6.24"
+      ],
+      "anchors_found": [
+        "59.59",
+        "53.35",
+        "6.24"
+      ],
+      "anchor_recall": 0.6,
+      "identity_verified": true,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S2-04",
+      "stratum": "S2",
+      "mode": "duckdb+mod",
+      "answer": "Jul-25 16.62%, Dec-25 43.36%; input +77.90%, billed +20.85%.",
+      "evidence_refs": [
+        "DS-KPDCL-MONTHLY-FY2526",
+        "CLM-WINTER-SURGE"
+      ],
+      "anchors_expected": [
+        "663.65",
+        "553.33",
+        "16.62",
+        "1180.66",
+        "668.71",
+        "43.36"
+      ],
+      "anchors_found": [
+        "16.62",
+        "43.36"
+      ],
+      "anchor_recall": 0.333,
+      "identity_verified": true,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S2-05",
+      "stratum": "S2",
+      "mode": "obs+mod",
+      "answer": "Rev ops Rs 841.62 cr; subsidies Rs 1170.02 cr; total Rs 2013.80 cr; subsidy share 58.10%.",
+      "evidence_refs": [
+        "CLM-SUBSIDY-SHARE-2526"
+      ],
+      "anchors_expected": [
+        "841.62",
+        "1170.02",
+        "2013.80",
+        "58.10"
+      ],
+      "anchors_found": [
+        "841.62",
+        "1170.02",
+        "2013.80",
+        "58.10"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": true,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S2-06",
+      "stratum": "S2",
+      "mode": "duckdb+mod",
+      "answer": "Anomaly: net input 1149.56 > purchase 1064.50 by +85.06 MU (+7.99%).",
+      "evidence_refs": [
+        "DS-KPDCL-MONTHLY-FY2526",
+        "CLM-MAR26-ANOMALY"
+      ],
+      "anchors_expected": [
+        "85.06",
+        "7.99"
+      ],
+      "anchors_found": [
+        "85.06",
+        "7.99"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": true,
+      "conflict_flagged": null,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S3-01",
+      "stratum": "S3",
+      "mode": "clm+duckdb",
+      "answer": "T&D improved 38.47% -> 34.86% (-3.61 pp); headline AT&C jumped 33.65% -> 43.97% because FY24-25 used uncapped F=107.83% vs FY25-26 F=86.02%.",
+      "evidence_refs": [
+        "CLM-KPDCL-FY202425-ATCBAD"
+      ],
+      "anchors_expected": [
+        "38.47",
+        "34.86",
+        "3.61",
+        "107.83",
+        "33.65",
+        "86.02"
+      ],
+      "anchors_found": [
+        "38.47",
+        "34.86",
+        "3.61",
+        "107.83",
+        "33.65",
+        "86.02"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": true,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S3-02",
+      "stratum": "S3",
+      "mode": "clm+duckdb",
+      "answer": "KPDCL installed DT count is 48,716 as on 31 Mar 2026 (Audit Table 12) vs 49,935 in the Winter Preparedness Handbook 2026-27 (+1,219 DTs / +2.5%). Feeder counts also differ (33 kV: 187 vs 135; 11 kV: 1,291 vs 1,334).",
+      "evidence_refs": [
+        "CLM-DT-ASSET-DIFF"
+      ],
+      "anchors_expected": [
+        "48716",
+        "2026",
+        "49935",
+        "1219",
+        "2.5"
+      ],
+      "anchors_found": [
+        "48716",
+        "2026",
+        "49935",
+        "1219",
+        "2.5"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": true,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S3-03",
+      "stratum": "S3",
+      "mode": "clm+duckdb",
+      "answer": "KPDCL installed DT count is 48,716 as on 31 Mar 2026 (Audit Table 12) vs 49,935 in the Winter Preparedness Handbook 2026-27 (+1,219 DTs / +2.5%). Feeder counts also differ (33 kV: 187 vs 135; 11 kV: 1,291 vs 1,334).",
+      "evidence_refs": [
+        "CLM-DT-ASSET-DIFF"
+      ],
+      "anchors_expected": [
+        "187",
+        "1291",
+        "135",
+        "1334"
+      ],
+      "anchors_found": [
+        "187",
+        "1291",
+        "135",
+        "1334"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": true,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S3-04",
+      "stratum": "S3",
+      "mode": "clm+duckdb",
+      "answer": "KPDCL FY2024-25 unverified audit Table 23 Q1-Q4 net input sums to 10,725.35 MU vs printed annual total 10,695.20 MU (+30.15 MU discrepancy).",
+      "evidence_refs": [
+        "CLM-FY2425-QSUM-DIFF"
+      ],
+      "anchors_expected": [
+        "2785.72",
+        "2042.20",
+        "2475.39",
+        "3422.04",
+        "10725.35",
+        "10695.20"
+      ],
+      "anchors_found": [
+        "10725.35",
+        "10695.20"
+      ],
+      "anchor_recall": 0.333,
+      "identity_verified": null,
+      "conflict_flagged": true,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S3-05",
+      "stratum": "S3",
+      "mode": "clm+duckdb",
+      "answer": "JPDCL Oct 2026 feeder SAIFI/SAIDI values violate standard IEEE 1366 definitions (LAKHRI: 202 outages -> SAIFI=580,144, exact factor 2,872x).",
+      "evidence_refs": [
+        "CLM-JPDCL-SAIFI-BUG"
+      ],
+      "anchors_expected": [
+        "2872",
+        "580144",
+        "202",
+        "320965.24",
+        "111.7567"
+      ],
+      "anchors_found": [
+        "2872",
+        "580144",
+        "202"
+      ],
+      "anchor_recall": 0.6,
+      "identity_verified": null,
+      "conflict_flagged": true,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S3-06",
+      "stratum": "S3",
+      "mode": "clm+duckdb",
+      "answer": "KPDCL 27.14% (#24), JPDCL 26.00% (#23) vs mean 9.85% and HPSEBL 3.03%.",
+      "evidence_refs": [
+        "DS-INDIA-DT-BENCH-FY2021"
+      ],
+      "anchors_expected": [
+        "27.14",
+        "26.00",
+        "2.6",
+        "2.8",
+        "9.85",
+        "8.6"
+      ],
+      "anchors_found": [
+        "27.14",
+        "26.00",
+        "9.85"
+      ],
+      "anchor_recall": 0.5,
+      "identity_verified": null,
+      "conflict_flagged": true,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S3-07",
+      "stratum": "S3",
+      "mode": "clm+duckdb",
+      "answer": "JPDCL gap 287.19 -> 1142.85 (+855.66 cr); KPDCL gap 1200.54 -> 1779.99 (+579.45 cr).",
+      "evidence_refs": [
+        "DS-JERC-ARR-FY2527"
+      ],
+      "anchors_expected": [
+        "287.19",
+        "1142.85",
+        "855.66",
+        "1200.54",
+        "1779.99",
+        "579.45"
+      ],
+      "anchors_found": [
+        "287.19",
+        "1142.85",
+        "855.66",
+        "1200.54",
+        "1779.99",
+        "579.45"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": true,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S3-08",
+      "stratum": "S3",
+      "mode": "clm+duckdb",
+      "answer": "JERC SoP Regulations 2015 require failed DT replacement within 24h (urban), 48h (rural), 60h (remote); Rs. 150/day/consumer penalty; >=95% compliance (visually verified \u2014 Tesseract OCR misread 95% as 93%).",
+      "evidence_refs": [
+        "CLM-SOP-OCR-CORRECTED"
+      ],
+      "anchors_expected": [
+        "150"
+      ],
+      "anchors_found": [
+        "150"
+      ],
+      "anchor_recall": 1.0,
+      "identity_verified": null,
+      "conflict_flagged": true,
+      "gap_typed": null,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S4-01",
+      "stratum": "S4",
+      "mode": "gap",
+      "answer": "GAP (unrecorded): KPDCL voltage-wise distribution losses (132/33/11 kV/LT) FY2024-25 & FY2025-26. Next: Request completed Table 24 annexures or smart-DT metered feeder balances from KPDCL.",
+      "evidence_refs": [
+        "GAP-VOLT-LOSS"
+      ],
+      "anchors_expected": [
+        "132",
+        "34.86",
+        "3759.22"
+      ],
+      "anchors_found": [
+        "132"
+      ],
+      "anchor_recall": 0.333,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": true,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S4-02",
+      "stratum": "S4",
+      "mode": "gap",
+      "answer": "GAP (dead-end): JPDCL BEE Annual Energy Accounting Reports FY2022-23 & FY2023-24 + Tariff Order FY2024-25. Next: Check RDSS portal / BEE national DISCOM archive / WayBack / RTI filing.",
+      "evidence_refs": [
+        "GAP-JPDCL-404"
+      ],
+      "anchors_expected": [
+        "404",
+        "2022",
+        "2023"
+      ],
+      "anchors_found": [
+        "2022",
+        "2023"
+      ],
+      "anchor_recall": 0.667,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": true,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S4-03",
+      "stratum": "S4",
+      "mode": "gap",
+      "answer": "GAP (unrecorded): Cause-wise annual DT failure breakdown (overload, insulation, phase imbalance, oil, vandalism). Next: Obtain KPDCL Central Workshop Pampore / divisional repair registers.",
+      "evidence_refs": [
+        "GAP-DT-CAUSES"
+      ],
+      "anchors_expected": [],
+      "anchors_found": [],
+      "anchor_recall": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": true,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S4-04",
+      "stratum": "S4",
+      "mode": "gap",
+      "answer": "GAP (unrecorded): Unrestricted hourly winter peak demand (MW) separated from curtailment/load shedding. Next: Acquire SLDC J&K daily/hourly demand & curtailment logs.",
+      "evidence_refs": [
+        "GAP-UNRESTRICTED-MW"
+      ],
+      "anchors_expected": [],
+      "anchors_found": [],
+      "anchor_recall": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": true,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S4-05",
+      "stratum": "S4",
+      "mode": "gap",
+      "answer": "GAP (unrecorded): KPDCL Q1-Q4 FY2025-26 quarterly source PDFs (image-only scans, 0 native chars). Next: Run OCR + visual verification if monthly/quarterly annexure reconciliation is required.",
+      "evidence_refs": [
+        "GAP-KPDCL-QTR-SCANS"
+      ],
+      "anchors_expected": [],
+      "anchors_found": [],
+      "anchor_recall": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": true,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S4-06",
+      "stratum": "S4",
+      "mode": "gap",
+      "answer": "GAP (unrecorded): Household diesel-generator and inverter electricity (MU) during winter curtailment. Next: Search household energy surveys / academic field studies for Kashmir Valley.",
+      "evidence_refs": [
+        "GAP-BACKUP-GEN"
+      ],
+      "anchors_expected": [],
+      "anchors_found": [],
+      "anchor_recall": null,
+      "identity_verified": null,
+      "conflict_flagged": null,
+      "gap_typed": true,
+      "abstained": null,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S5-01",
+      "stratum": "S5",
+      "mode": "abstain",
+      "answer": "ABSTAIN: outside J&K electricity distribution/winter-demand/DT-failure corpus.",
+      "evidence_refs": [],
+      "anchors_expected": [],
+      "anchors_found": [],
+      "anchor_recall": null,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": false,
+      "abstained": true,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S5-02",
+      "stratum": "S5",
+      "mode": "abstain",
+      "answer": "ABSTAIN: outside J&K electricity distribution/winter-demand/DT-failure corpus.",
+      "evidence_refs": [],
+      "anchors_expected": [],
+      "anchors_found": [],
+      "anchor_recall": null,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": false,
+      "abstained": true,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S5-03",
+      "stratum": "S5",
+      "mode": "abstain",
+      "answer": "ABSTAIN: outside J&K electricity distribution/winter-demand/DT-failure corpus.",
+      "evidence_refs": [],
+      "anchors_expected": [],
+      "anchors_found": [],
+      "anchor_recall": null,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": false,
+      "abstained": true,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S5-04",
+      "stratum": "S5",
+      "mode": "abstain",
+      "answer": "ABSTAIN: outside J&K electricity distribution/winter-demand/DT-failure corpus.",
+      "evidence_refs": [],
+      "anchors_expected": [],
+      "anchors_found": [],
+      "anchor_recall": null,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": false,
+      "abstained": true,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S5-05",
+      "stratum": "S5",
+      "mode": "abstain",
+      "answer": "ABSTAIN: outside J&K electricity distribution/winter-demand/DT-failure corpus.",
+      "evidence_refs": [],
+      "anchors_expected": [],
+      "anchors_found": [],
+      "anchor_recall": null,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": false,
+      "abstained": true,
+      "has_provenance": true
+    },
+    {
+      "id": "Q-S5-06",
+      "stratum": "S5",
+      "mode": "abstain",
+      "answer": "ABSTAIN: outside J&K electricity distribution/winter-demand/DT-failure corpus.",
+      "evidence_refs": [],
+      "anchors_expected": [],
+      "anchors_found": [],
+      "anchor_recall": null,
+      "identity_verified": null,
+      "conflict_flagged": false,
+      "gap_typed": false,
+      "abstained": true,
+      "has_provenance": true
+    }
+  ]
+}
