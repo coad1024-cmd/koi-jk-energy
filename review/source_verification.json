@@ -1,0 +1,146 @@
+[
+  {
+    "basis": "A",
+    "manifest_slug": "kpdcl_audit_fy22_23",
+    "sha256": "0dd5c8d174553d81af5fd7fcc8252370f70c3be820297db1be3a5cf966eedc9d",
+    "acquisition": "retrieved during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "kpdcl_audit_fy23_24",
+    "sha256": "546c0cee671fd9c79854cbef38d38920b500fe894915d898cd0224807f675040",
+    "acquisition": "retrieved during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "kpdcl_q1_fy25_26_audit",
+    "sha256": "2b18225561c565cc9af0b29f20fe95cfbb3ef6de904d81b08b11fb5a8f385ee5",
+    "acquisition": "retrieved during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "kpdcl_q2_fy25_26_audit",
+    "sha256": "c4d7bf058a4434d630156db59cd40264a254d12e3b70314fa131ac63cd9ddd0f",
+    "acquisition": "retrieved during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "kpdcl_q3_fy25_26_audit",
+    "sha256": "9011986e6ab5ce6aa4d0892567465583200037591f7698fece1911d875b1ebaa",
+    "acquisition": "retrieved during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "kpdcl_mop_q4_fy25_26",
+    "sha256": "9d01bcb3bcd00c132c226e0d7ddbb3493f24e0c0d7781dfd206e079579966535",
+    "acquisition": "retrieved during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "jpdcl_audit_fy21_22",
+    "sha256": "b486f7e4719ff21e42afe298fc3b0c06b6ff2c36f0bbdaa3fa4a8381b58b2e5e",
+    "acquisition": "retrieved during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "bee_discom_audit_regulations",
+    "sha256": "3792e59679d240354101a4f7db64885234eaba2bda799217c563b9cd4616f7e2",
+    "acquisition": "retrieved during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "cag_jk_psu_report_2020",
+    "sha256": "7e2ed6d7b2a6451b37088d376173862e4fd7a254b73551c5de59f83864f5d49b",
+    "acquisition": "retrieved during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "jerc_sop_regulations_2015",
+    "sha256": "02d2b8c7d39c2135dbc4cf5a2f1c1fa226b7b611eafe3345abcb78a00a4e442b",
+    "acquisition": "retrieved during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "kpdcl_audit_fy24_25_unverified",
+    "sha256": "fe368cc566b3f026669c9561be0c6f010c9ae09ca3c5578fa2e029412add3fa2",
+    "acquisition": "previously acquired first-party bytes, re-hashed during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "kpdcl_audit_fy25_26_signed",
+    "sha256": "5348a851a4251b09c6098ecce7136f83531cead7a17bcb8f651afdb9eae44331",
+    "acquisition": "previously acquired first-party bytes, re-hashed during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "kpdcl_q4_fy25_26_audit",
+    "sha256": "ba8f6cae733e9302c8a188a1793fa1dbeafe38b0b305e8c2605f353d6d9d9061",
+    "acquisition": "previously acquired first-party bytes, re-hashed during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "kpdcl_winter_handbook_2026_27",
+    "sha256": "84ca46f072ad1be913da612751ead1893e94dfed9a9dcd324b8ee3d36bb64222",
+    "acquisition": "previously acquired first-party bytes, re-hashed during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "jpdcl_saifi_saidi_oct_2026",
+    "sha256": "8ba0f55460c5762f5add57d459a3eac897e20bd6774511cee2ae726446baaefe",
+    "acquisition": "previously acquired first-party bytes, re-hashed during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "cea_atc_methodology_pdf",
+    "sha256": "51f11f286f9abe5d1f81fea778edbb3bc0f5d8cbebb20ed22b87321ab5b46983",
+    "acquisition": "previously acquired first-party bytes, re-hashed during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "sansad_rs_au4148_rdss_jk",
+    "sha256": "bf2fc6ea913fc85d5ba7ef2aec2aae0b438abe5d679b1740451e412b5037b677",
+    "acquisition": "previously acquired first-party bytes, re-hashed during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "jerc_tariff_order_fy26_27",
+    "sha256": "51d9989265291608104f35d4c7b2531d484072f531a77df64458b5eb10ed3972",
+    "acquisition": "previously acquired first-party bytes, re-hashed during this review"
+  },
+  {
+    "basis": "A",
+    "manifest_slug": "jpdcl_tariff_order_fy25_26",
+    "sha256": "50892262f523ae1e8271fd78b1e1c358cf75a738227fe233b40fc6ee36d790e9",
+    "acquisition": "previously acquired first-party bytes, re-hashed during this review"
+  },
+  {
+    "basis": "C",
+    "manifest_slug": "jpdcl-saifi-oct",
+    "sha256": "8ba0f55460c5762f5add57d459a3eac897e20bd6774511cee2ae726446baaefe",
+    "acquisition": "previously acquired first-party bytes, re-hashed during this review"
+  },
+  {
+    "basis": "C",
+    "manifest_slug": "cag2011",
+    "sha256": "f02eea0539f5a566953218e3b6cb4c24624ff5d5ea8aec0b1406c44d89f80445",
+    "acquisition": "previously acquired first-party bytes, re-hashed during this review"
+  },
+  {
+    "basis": "C",
+    "manifest_slug": "kpdcl-audit",
+    "sha256": "fe368cc566b3f026669c9561be0c6f010c9ae09ca3c5578fa2e029412add3fa2",
+    "acquisition": "previously acquired first-party bytes, re-hashed during this review"
+  },
+  {
+    "basis": "R",
+    "manifest_slug": "JERC-SOP-2023",
+    "sha256": "f21c674b63ea745a1872e294d5bbd5d1f79f61fdd5942633a7e5a3a71e9b3314",
+    "acquisition": "retrieved during this review"
+  },
+  {
+    "basis": "R",
+    "manifest_slug": "HUNT-METRIC",
+    "sha256": "c8ee329d26076de443d884408f4edd8eaeaa1164cab1a682bb97d86e59df8c40",
+    "acquisition": "retrieved during this review"
+  }
+]

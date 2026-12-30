@@ -1,0 +1,23 @@
+# Comparative scientific review of J&K electricity research
+
+**Status — for human adjudication.** The review evaluates AGY `b1b3ccf90f4d982c6eb870d38ec99cb5167adf2d` and Codex `7410059d3ff96d7b58cb79513648f6f5a01279e1`. It reads those commit objects and original sources, compares identifiers and mathematical statements, and independently rechecks selected quantities. The review branch adds files under `review/`. It proposes no edits to either frozen investigation.
+
+## Material adjudications
+
+- **AT&C.** Use parallel printed, capped and uncapped fields with accounting boundary, source version and rule date. The KPDCL published template and results disagree internally, and the parliamentary gap is consistent with different cap treatment without identifying the source's calculation. The JPDCL FY 2021–22 difference cannot be produced by capping with the audit's inputs. The annual and quarterly loss and energy tables also require reconciliation before forecasting. **ATC-01–11.**
+- **Winter demand.** A weather-sensitive daily J&K–Ladakh supplied-energy model exists, but aggregate energy is a different estimand from winter unrestricted feeder-hour MW. The Codex replay confirms data gaps and a difference between released prediction artifacts and the authors' summary. AGY M6's censored-likelihood threshold needs correction to match its observation equation. A pilot needs coincident availability and demand inputs plus blocked winter evaluation. **DEM-01–08.**
+- **Transformer failure.** The CEA sample corroborates high reported rates. Available records do not establish current winter exposure, overload causation or recurrence. Codex's CAG display/rounding should be corrected. AGY's use of an older regulation for local service thresholds requires revision. JERC's 2023 local Schedule I sets 96 hours for remote replacement and separates temporary restoration. Its Schedule III differs from the older compensation figures. **DT-01–07.**
+- **Monitoring and validation.** Separate installed, commissioned, communicating and retrievable equipment. The two investigations reproduce the same JPDCL weighting anomaly without establishing the reported aggregate or its denominator. KPDCL's signed annual audit conflicts with its own meter annexure. Existing public government models are at different planning layers, and controlled thermal tests and an outdoor power-transformer health index do not validate a local DT-failure model. **MOD-01–07, MON-01–05.**
+- **Research priority.** Start with registry and audit reconciliation and a limited authorized data-linkage test. Follow with held-out served-demand and asset-risk baselines, then targeted thermal or intervention trials if the records justify them. Keep implementation effort and expected benefits conditional on data, measurement and operator evidence. **DAT-01–04, OPP-01–02.**
+
+## Adjudication package
+
+- [Evidence matrix](EVIDENCE_MATRIX.md) and [machine-readable rows](evidence_matrix.jsonl) classify 44 material findings across the six requested categories and include source locators and frozen IDs.
+- [Methodological critique](METHODOLOGICAL_CRITIQUE.md) constrains the validity of the accounting, forecasting, survival, thermal, causal and information-retrieval claims.
+- [Unresolved disagreements](DISAGREEMENTS.md) assigns discriminating evidence and an interim use status to each material dispute.
+- [Unified research direction](UNIFIED_DIRECTION.md) gives proposed decisions and exit criteria for human approval.
+- [Verification results](verification_results.json), [source digest checks](source_verification.json), [supplementary sources](review_sources.json) and [verification script](verify_review.py) preserve the audit trail.
+
+Ran the pinned Codex public-input reproduction and rehashed or acquired selected sources against the frozen manifests. Recomputed annual and quarterly accounting, source-count ratios and comparability checks separately from the original evaluation scripts. Checked key signed scan cells visually and recorded numerical or inferential limits in the matrix. The AGY benchmark aggregates were recomputed from frozen question-level results, and the full retrieval experiment was outside the arithmetic reproduction. The 2026 JERC amendment was read from a Gazette text mirror after original PDF access failed. The local 2023 regulation and BEE regulations were verified in official PDFs.
+
+**Proposed decision — require the material corrections and source requests in the unified direction before operational modelling or combining the reported series.** Any new pilot or shared-ledger change awaits human adjudication.

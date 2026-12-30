@@ -1,0 +1,38 @@
+[
+  {
+    "id": "CEA-FORM",
+    "title": "Central Electricity Authority, revised AT&C calculation Annexure A",
+    "url": "https://www.cea.nic.in/api/dashboardReports/view-pdf/en/6f25c0e9-f0e9-40ca-ad82-c8da547c7523#page=8",
+    "access": "English table, with the AGY June 2023 amendment governing applicable updates."
+  },
+  {
+    "id": "JERC-SOP-2023",
+    "title": "JERC for J&K and Ladakh, Standard of Performance for the Distribution Licensee Regulations, 2023",
+    "url": "https://jercjkl.jk.gov.in/pdf/376.pdf",
+    "access": "Direct regulator PDF, Gazette 376 / 12 June 2023. Checked Schedules I–III in the official PDF."
+  },
+  {
+    "id": "JERC-SOP-2026",
+    "title": "JERC First Amendment to Distribution Licensee SoP, JERC-JKL/Reg/2026/04",
+    "url": "https://policyindex.ai/in/gazette/in-exercise-of-the-powers-conferred-by-section-57-section-58-section-59-and-clause-za-of-sub-section-2-of-section-181-of-the-electricity-act-2003-catdht",
+    "access": "Gazette text mirror, no original PDF digest obtained. Notification dated 29 September 2026 and Gazette publication catalogued 26 October 2026. Checked substituted Schedule II §19 and inserted §§20–21 in accessible transcribed text."
+  },
+  {
+    "id": "BEE-2026",
+    "title": "BEE Energy Audit and Energy Accounting in Electricity Distribution Companies Regulations, 2026",
+    "url": "https://egazette.gov.in/WriteReadData/2026/278500.pdf#page=9",
+    "access": "Official eGazette text and byte-matched BEE-hosted PDF in AGY manifest. Regs. 1, 3 and 4 and Annexures II–III."
+  },
+  {
+    "id": "WANI",
+    "title": "Wani et al., IEEE TDEI outdoor power transformer paper",
+    "url": "https://doi.org/10.1109/tdei.2026.3757810",
+    "access": "Primary bibliographic identifier verified through Crossref. Full text unavailable. Publicly indexed abstract traced to surviving search record."
+  },
+  {
+    "id": "HUNT-METRIC",
+    "title": "Hunt and Bloomfield pinned state XGBoost results CSV",
+    "url": "https://raw.githubusercontent.com/kieranmrhunt/india-renewable/888794c99937af0b338ebb5021207c4e326257fd/notebooks/demand/outputs/model_results_xg.csv",
+    "access": "Direct artifact lists Pearson R for Jammu_and_Kashmir, squared by published figure notebook."
+  }
+]
