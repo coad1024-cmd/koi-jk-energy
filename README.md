@@ -6,7 +6,23 @@ Built as a disciplined next iteration following our retrospective of the SKUAST-
 
 ---
 
-## Pilot Verdict
+## Investigation v2 — Scientific Deliverables (`investigation-v2` branch)
+
+Preserves `pilot-v1` (`ef6ccb4`) untouched and delivers Workstreams 1–4 of the approved scientific investigation plan:
+
+- [`reports/systematic_literature_review.md`](reports/systematic_literature_review.md) — PRISMA accounting, Q1–Q3 synthesis, 4 deep-dive verifications (IIT Jammu MoU, cold-climate HI, winter demand, SCADA/ADMS), and audited internal contradictions.
+- [`reports/model_and_framework_catalogue.md`](reports/model_and_framework_catalogue.md) — 9-field dossiers for 7 shortlisted models (`MOD-ATC-01-CAPPED`/`UNCAPPED`, `MOD-DT-01`, Weibull, top-oil thermal ODE, GRA-AHP-ANN benchmark, censored demand, staggered DiD) plus neutral open-source framework matrix.
+- [`reports/institutions_systems_and_people_map.md`](reports/institutions_systems_and_people_map.md) — physical/institutional diagram, deployed IT/OT status, and publicly cited NIT Srinagar / IIT Jammu / IUST / departmental roles.
+- [`reports/dataset_and_source_inventory.md`](reports/dataset_and_source_inventory.md) — derived Parquet/DuckDB inventory, 38-row manifest, and redistribution audit.
+- [`reports/research_gap_register.md`](reports/research_gap_register.md) — typed, search-log-backed research gaps (`11` gaps, `32` unique logged searches).
+- [`reports/research_opportunities_shortlist.md`](reports/research_opportunities_shortlist.md) — ranked tractable opportunities with decision utility, institutional users, operational benefits, MVP scope, and commercial feasibility.
+- [`reports/technical_expert_questions.md`](reports/technical_expert_questions.md) — role-targeted questions and **DRAFT (NOT SENT)** RTI/data request templates.
+
+**Current evidence store counts (`investigation-v2`):** `121` `OBS`, `5` `DS`, `20` `CLM`, `3` `MOD`, `3` `ASM`, `11` `GAP`, `32` `SearchLog` entries (`pytest`: `13/13` passed; `pdfplumber` cross-check: `60/60`). Raw PDFs/HTML (`data/raw/`) and copyright-restricted press text (`data/text_restricted/`) are gitignored and excluded from this public repository.
+
+---
+
+## Pilot Verdict (`pilot-v1`, preserved at `ef6ccb4`)
 
 **Architecture B promoted** (immutable SHA-256 artifact ledger + typed scientific evidence model + DuckDB/Parquet + deterministic accounting verifiers). **Unmodified KOI (`Arm 2`) was not triggered** because plain lexical BM25 (`Arm 0`) already hit **`100%` doc recall@5** on `S1–S3` across the 25-document technical corpus in `112 ms`.
 
