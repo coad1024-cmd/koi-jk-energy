@@ -26,14 +26,32 @@ from evidence_schema import Observation  # noqa: E402
 
 
 def _norm(s: str) -> str:
-    return re.sub(r"[^a-z0-9.]", "", (s or "").lower())
+    """Normalize text while PRESERVING minus signs and whitespace token boundaries."""
+    s = (s or "").lower().replace("−", "-").replace("–", "-").replace(",", "")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _contains_token_preserving_sign(needle: str, haystack: str) -> bool:
+    """Check normalized substring match with sign/digit boundary protection."""
+    n = _norm(needle)
+    h = _norm(haystack)
+    if not n:
+        return False
+    # Allow trailing '%' to be separated/omitted only if exact number matches with sign & digit boundaries
+    n_tok = n.rstrip("%").strip()
+    pat = re.escape(n_tok)
+    if n_tok and (n_tok[0].isdigit() or n_tok[0] == "-"):
+        pat = r"(?<![0-9.\-])" + pat
+    if n_tok and n_tok[-1].isdigit():
+        pat = pat + r"(?![0-9])"
+    return re.search(pat, h) is not None
 
 
 def _extract_page_num(locator: str) -> int | None:
     m = re.search(r"page=(\d+)", locator or "")
     if m:
         return int(m.group(1))
-    m2 = re.search(r"\bp\.(\d+)\b", locator or "")
+    m2 = re.search(r"\bp\.?\s*(\d+)\b", locator or "")
     return int(m2.group(1)) if m2 else None
 
 
@@ -64,9 +82,9 @@ def cross_check_pdfplumber(sample_limit: int = 200) -> dict:
                 if pg < 1 or pg > len(pdf.pages):
                     cache[key] = ""
                 else:
-                    cache[key] = _norm(pdf.pages[pg - 1].extract_text() or "")
+                    cache[key] = pdf.pages[pg - 1].extract_text() or ""
         checked += 1
-        if _norm(o.raw_text) in cache[key]:
+        if _contains_token_preserving_sign(o.raw_text, cache[key]):
             matched += 1
         else:
             mismatches.append({

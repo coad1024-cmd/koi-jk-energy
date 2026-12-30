@@ -1,10 +1,17 @@
 {
   "independent_parser_check": {
-    "checked_via_pdfplumber": 108,
-    "matched": 108,
-    "match_rate": 1.0,
+    "checked_via_pdfplumber": 114,
+    "matched": 113,
+    "match_rate": 0.9912,
     "skipped_ocr": 15,
-    "mismatches": []
+    "mismatches": [
+      {
+        "obs_id": "OBS-KPDCL-FY202324-NETIN",
+        "sha256": "5348a851a425",
+        "page": 30,
+        "raw_text": "10841.3"
+      }
+    ]
   },
   "scope_aware_conflict_summary": {
     "temporal-change": 375

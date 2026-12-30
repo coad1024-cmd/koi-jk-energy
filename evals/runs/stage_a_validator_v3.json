@@ -1,0 +1,165 @@
+{
+  "atc_triple_field_cases": [
+    {
+      "label": "KPDCL FY2022-23 (audit)",
+      "billing_efficiency_pct": 40.41,
+      "collection_efficiency_pct": 115.45,
+      "printed_atc_pct": 53.35,
+      "capped_recomputed_pct": 59.59,
+      "uncapped_recomputed_pct": 53.35,
+      "capped_minus_uncapped_pp": 6.24,
+      "effective_rule": "capped",
+      "filing_rule": "capped",
+      "identifies_rule": true,
+      "flags": [
+        "template_vs_value_mismatch_uncapped_printed"
+      ]
+    },
+    {
+      "label": "KPDCL FY2023-24 (audit)",
+      "billing_efficiency_pct": 48.02,
+      "collection_efficiency_pct": 123.61,
+      "printed_atc_pct": 40.65,
+      "capped_recomputed_pct": 51.98,
+      "uncapped_recomputed_pct": 40.64,
+      "capped_minus_uncapped_pp": 11.34,
+      "effective_rule": "uncapped",
+      "filing_rule": "capped",
+      "identifies_rule": true,
+      "flags": [
+        "template_vs_value_mismatch_uncapped_printed"
+      ]
+    },
+    {
+      "label": "KPDCL FY2024-25 (audit)",
+      "billing_efficiency_pct": 61.53,
+      "collection_efficiency_pct": 107.83,
+      "printed_atc_pct": 33.65,
+      "capped_recomputed_pct": 38.47,
+      "uncapped_recomputed_pct": 33.65,
+      "capped_minus_uncapped_pp": 4.82,
+      "effective_rule": "uncapped",
+      "filing_rule": "capped",
+      "identifies_rule": true,
+      "flags": [
+        "template_vs_value_mismatch_uncapped_printed"
+      ]
+    },
+    {
+      "label": "KPDCL FY2024-25 (MoP RS Q.4148)",
+      "billing_efficiency_pct": 61.53,
+      "collection_efficiency_pct": 107.83,
+      "printed_atc_pct": 38.47,
+      "capped_recomputed_pct": 38.47,
+      "uncapped_recomputed_pct": 33.65,
+      "capped_minus_uncapped_pp": 4.82,
+      "effective_rule": "uncapped",
+      "filing_rule": "unknown",
+      "identifies_rule": true,
+      "flags": [
+        "rule_in_force_vs_value_mismatch_capped_printed"
+      ]
+    },
+    {
+      "label": "KPDCL FY2025-26 (audit, c<=1 unidentifiable)",
+      "billing_efficiency_pct": 65.14,
+      "collection_efficiency_pct": 86.02,
+      "printed_atc_pct": 43.97,
+      "capped_recomputed_pct": 43.97,
+      "uncapped_recomputed_pct": 43.97,
+      "capped_minus_uncapped_pp": 0.0,
+      "effective_rule": "uncapped",
+      "filing_rule": "capped",
+      "identifies_rule": false,
+      "flags": []
+    },
+    {
+      "label": "JPDCL FY2021-22 (MoP RS Q.4148 vs audit c<=1)",
+      "billing_efficiency_pct": 60.0,
+      "collection_efficiency_pct": 94.57,
+      "printed_atc_pct": 49.81,
+      "capped_recomputed_pct": 43.26,
+      "uncapped_recomputed_pct": 43.26,
+      "capped_minus_uncapped_pp": 0.0,
+      "effective_rule": "capped",
+      "filing_rule": "unknown",
+      "identifies_rule": false,
+      "flags": [
+        "unexplained_by_cap_rule"
+      ]
+    }
+  ],
+  "imputed_voltage_norm_check": {
+    "flagged_as_imputed_norm": true,
+    "all_33kv_zero": true,
+    "ratios_11kv_loss_to_sales_pct": [
+      5.002,
+      5.002,
+      4.998,
+      5.001
+    ],
+    "lt_residual_share_pct": 98.68
+  },
+  "internal_reconciliations": [
+    {
+      "check": "KPDCL FY25-26 AnnexXII vs T12/T36/Q4 DT comm",
+      "lhs": 26365,
+      "rhs": 16383,
+      "delta": 9982,
+      "mismatch": true
+    },
+    {
+      "check": "KPDCL FY25-26 T23 Q1 purchase vs T22 Apr-Jun sum",
+      "lhs": 2880.65,
+      "rhs": 2493.65,
+      "delta": 387.0,
+      "mismatch": true
+    },
+    {
+      "check": "KPDCL FY25-26 T23 Q3 purchase vs T22 Oct-Dec sum",
+      "lhs": 2684.24,
+      "rhs": 3363.16,
+      "delta": -678.92,
+      "mismatch": true
+    },
+    {
+      "check": "KPDCL FY25-26 T25 vs T38 Circle-1st net input",
+      "lhs": 1330.05,
+      "rhs": 1573.26,
+      "delta": -243.21,
+      "mismatch": true
+    },
+    {
+      "check": "KPDCL Winter HB summary vs division sum DTs",
+      "lhs": 49935,
+      "rhs": 49008,
+      "delta": 927,
+      "mismatch": true
+    }
+  ],
+  "temporal_controls": [
+    {
+      "prev_period": "FY2024-25",
+      "curr_period": "FY2025-26",
+      "delta": 88.6,
+      "classification": "temporal-change",
+      "flagged_as_error": false
+    },
+    {
+      "prev_period": "2026-03-31",
+      "curr_period": "2026-11-01",
+      "delta": 1219,
+      "classification": "temporal-change",
+      "flagged_as_error": false
+    }
+  ],
+  "jpdcl_oct2026_saifi_scan": {
+    "available": true,
+    "rows_checked": 1301,
+    "integer_saifi_to_count": 1301,
+    "weighted_duration_matches": 1301,
+    "factor_min": 1.0,
+    "factor_max": 5792.0,
+    "suspected_customer_weighted_numerator": true
+  }
+}
