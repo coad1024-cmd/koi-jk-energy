@@ -1,0 +1,26 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw downloaded binaries (manifest.jsonl tracks sha256 + canonical URL)
+# Keep small text extracts/derived/evidence/evals in git; decide raw blob policy separately.
+data/raw/*.pdf
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.html
+data/raw/*.bin
+data/raw/*.png
+data/raw/*.jpg
+
+# Secrets & local state
+.env
+.env.*
+*.pem
+*.key
+*.log
+
+# OS / Editor
+.DS_Store
+*.swp

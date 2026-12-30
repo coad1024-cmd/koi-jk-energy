@@ -1,0 +1,140 @@
+[
+  {
+    "slug": "kpdcl_winter_handbook_2026_27",
+    "url": "https://kpdcl.jk.gov.in/uploads/content_manager/KPDCL_Winter_Preparedness_Handbook_2026-27-2.pdf",
+    "tier": "primary-utility",
+    "notes": "KPDCL Winter Preparedness Handbook 2026-27"
+  },
+  {
+    "slug": "kpdcl_cost_data_2026_27",
+    "url": "https://kpdcl.jk.gov.in/uploads/content_manager/Cost_Data_2026-27.pdf",
+    "tier": "primary-utility",
+    "notes": "KPDCL Cost Data 2026-27 (DT/material cost benchmarks)"
+  },
+  {
+    "slug": "kpdcl_audit_fy21_22",
+    "url": "https://kpdcl.jk.gov.in/uploads/content_manager/Annual%20Energy%20Audit%20Report_2021-22.pdf",
+    "tier": "primary-utility",
+    "notes": "KPDCL Annual Energy Audit Report FY 2021-22 (BEE format)"
+  },
+  {
+    "slug": "kpdcl_audit_fy22_23",
+    "url": "https://kpdcl.jk.gov.in/uploads/content_manager/Annual_Energy_Audit_Report_2022-23.pdf",
+    "tier": "primary-utility",
+    "notes": "KPDCL Annual Energy Audit Report FY 2022-23 (BEE format)"
+  },
+  {
+    "slug": "kpdcl_audit_fy23_24",
+    "url": "https://kpdcl.jk.gov.in/uploads/content_manager/Annual%20Energy%20Audit%20Report_2023-24.pdf",
+    "tier": "primary-utility",
+    "notes": "KPDCL Annual Energy Audit Report FY 2023-24 (BEE format)"
+  },
+  {
+    "slug": "kpdcl_audit_fy24_25_unverified",
+    "url": "https://kpdcl.jk.gov.in/uploads/content_manager/Unverified_Annual_Energy_Audit_Report_2024-25_version2_(1)_compressed.pdf",
+    "tier": "primary-utility",
+    "notes": "KPDCL Annual Energy Audit Report FY 2024-25 (filename explicitly marks Unverified)"
+  },
+  {
+    "slug": "kpdcl_audit_fy25_26_signed",
+    "url": "https://kpdcl.jk.gov.in/uploads/content_manager/Final_Signed_KPDCL_Annual_Energy_Audit_Report_2025-26.pdf",
+    "tier": "primary-utility",
+    "notes": "KPDCL Final Signed Annual Energy Audit Report FY 2025-26"
+  },
+  {
+    "slug": "kpdcl_q1_fy25_26_audit",
+    "url": "https://kpdcl.jk.gov.in/uploads/content_manager/BEE_Formats_KPDCL_Quarter_1_FY2025-2628082025_(1).pdf",
+    "tier": "primary-utility",
+    "notes": "KPDCL Q1 FY 2025-26 (Apr-Jun 2025) BEE Energy Audit"
+  },
+  {
+    "slug": "kpdcl_q2_fy25_26_audit",
+    "url": "https://kpdcl.jk.gov.in/uploads/content_manager/Qtr-II_Energy_Audit_FY_25-26_compressed.pdf",
+    "tier": "primary-utility",
+    "notes": "KPDCL Q2 FY 2025-26 (Jul-Sep 2025) BEE Energy Audit"
+  },
+  {
+    "slug": "kpdcl_q3_fy25_26_audit",
+    "url": "https://kpdcl.jk.gov.in/uploads/content_manager/Qtr_III_Energy_Audit_FY_25-26_(Oct_25_-_Dec_25).pdf",
+    "tier": "primary-utility",
+    "notes": "KPDCL Q3 FY 2025-26 (Oct-Dec 2025, early winter) BEE Energy Audit"
+  },
+  {
+    "slug": "kpdcl_q4_fy25_26_audit",
+    "url": "https://kpdcl.jk.gov.in/uploads/content_manager/Qtr-IV_Energy_Audit_FY_25-26_(Jan_26_-_Mar_26)_compressed.pdf",
+    "tier": "primary-utility",
+    "notes": "KPDCL Q4 FY 2025-26 (Jan-Mar 2026, peak winter) BEE Energy Audit"
+  },
+  {
+    "slug": "kpdcl_mop_q4_fy25_26",
+    "url": "https://kpdcl.jk.gov.in/uploads/content_manager/MoP_FORMAT_Q4_2025-26_-SIGNED.pdf",
+    "tier": "primary-utility",
+    "notes": "KPDCL MoP Format Q4 2025-26 (Signed)"
+  },
+  {
+    "slug": "jpdcl_audit_fy21_22",
+    "url": "https://jpdcl.jk.gov.in/downloads/Final_Annual_Energy_Accounting_Report_FY_2021_22_JPDCL.pdf",
+    "tier": "primary-utility",
+    "notes": "JPDCL Final Annual Energy Accounting Report FY 2021-22"
+  },
+  {
+    "slug": "jpdcl_audit_fy22_23",
+    "url": "https://jpdcl.jk.gov.in/downloads/Final_Annual_Energy_Accounting_Report_FY_2022_23_JPDCL.pdf",
+    "tier": "primary-utility",
+    "notes": "JPDCL Final Annual Energy Accounting Report FY 2022-23"
+  },
+  {
+    "slug": "jpdcl_audit_fy23_24",
+    "url": "https://jpdcl.jk.gov.in/downloads/Final_Annual_Energy_Accounting_Report_FY_2023_24_JPDCL.pdf",
+    "tier": "primary-utility",
+    "notes": "JPDCL Final Annual Energy Accounting Report FY 2023-24"
+  },
+  {
+    "slug": "jpdcl_mop_q4_fy25_26",
+    "url": "https://jpdcl.jk.gov.in/downloads/mop_format/signed_mop_format_qtr_4_2025_26.pdf",
+    "tier": "primary-utility",
+    "notes": "JPDCL MoP Format Q4 2025-26 (Signed)"
+  },
+  {
+    "slug": "jpdcl_saifi_saidi_oct_2026",
+    "url": "https://jpdcl.jk.gov.in/downloads/Saifi_Saidi_Report_OCT_2026.pdf",
+    "tier": "primary-utility",
+    "notes": "JPDCL Feeder-wise SAIFI/SAIDI reliability report Oct 2026"
+  },
+  {
+    "slug": "jerc_tariff_kpdcl_fy24_25",
+    "url": "https://jercjkl.jk.gov.in/pdf/TariffKPDCL.pdf",
+    "tier": "primary-regulatory",
+    "notes": "JERC Tariff Order KPDCL (FY 2024-25 link on jercjkl)"
+  },
+  {
+    "slug": "jerc_tariff_order_fy25_26",
+    "url": "https://jercjkl.jk.gov.in/pdf/JPDCL%20KPDCL%20Tariff%20Order%202025-26.pdf",
+    "tier": "primary-regulatory",
+    "notes": "JERC Tariff Order JPDCL & KPDCL FY 2025-26"
+  },
+  {
+    "slug": "jerc_tariff_order_fy26_27",
+    "url": "https://jercjkl.jk.gov.in/pdf/JPDCL%20KPDCL%20Tariff%20Order%202026-27.pdf",
+    "tier": "primary-regulatory",
+    "notes": "JERC Tariff Order JPDCL & KPDCL FY 2026-27"
+  },
+  {
+    "slug": "jerc_sop_regulations_2015",
+    "url": "https://jercjkl.jk.gov.in/pdf/JERC%20%20Goa%20and%20UTs%20(Standard%20of%20Performance%20for%20Distribution%20Licensees)%20Regulations,%202015.pdf",
+    "tier": "primary-regulatory",
+    "notes": "JERC Standard of Performance Regulations 2015 (DT replacement timelines)"
+  },
+  {
+    "slug": "cag_jk_psu_report_2020",
+    "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2020/Report-No.-1-of-2020_PSUs_2017-18_JK-05f92d99df0c7e9.54012703.pdf",
+    "tier": "primary-national",
+    "notes": "CAG Report No. 1 of 2020 on PSUs in J&K (baseline historical reference)"
+  },
+  {
+    "slug": "researchsquare_india_dt_benchmark_2026",
+    "url": "https://www.researchsquare.com/article/rs-12216936/v1.pdf",
+    "tier": "peer-reviewed",
+    "notes": "ResearchSquare preprint (2026): Benchmarking Distribution Transformer Failure Rates in India"
+  }
+]
