@@ -1,0 +1,97 @@
+{
+  "id": "HANDOVER-CODEX-PRELIMINARY",
+  "stage": "preliminary independent freeze",
+  "as_of": "2026-12-30",
+  "base_commit": "ef6ccb46b78e68b7512dac7e89428c026a222465",
+  "source_refs": [
+    "SRC-CODEX-hunt-data",
+    "SRC-CODEX-hunt-code",
+    "SRC-CODEX-jpdcl-rel",
+    "SRC-CODEX-jerc",
+    "SRC-CODEX-cea-transmission",
+    "SRC-CODEX-cea-generation",
+    "SRC-CODEX-cag2011",
+    "SRC-CODEX-kpdcl-audit"
+  ],
+  "sections": {
+    "new_independent_verification": [
+      "CLM-CODEX-daily-gaps",
+      "CLM-CODEX-published-vs-outputs",
+      "CLM-CODEX-jpdcl-field-multipliers"
+    ],
+    "independent_confirmations_in_public_evidence": [
+      "CLM-CODEX-served-daily",
+      "CLM-CODEX-seasonal-peak",
+      "CLM-CODEX-historical-cag",
+      "CLM-CODEX-cea-rate",
+      "CLM-CODEX-rec-rate",
+      "CLM-CODEX-utility-coverage"
+    ],
+    "candidates_for_additional_evidence": [
+      "CLM-CODEX-model-uses",
+      "CLM-CODEX-reporting-duty",
+      "CAT-CODEX-ladakh",
+      "CAT-CODEX-quebec",
+      "CAT-CODEX-falcon",
+      "CAT-CODEX-alliander",
+      "INV-CODEX-quebec-dr"
+    ],
+    "unresolved_measurement_or_source_differences": [
+      "GAP-CODEX-outage-definitions",
+      "GAP-CODEX-release-calendar",
+      "GAP-CODEX-label-periods"
+    ],
+    "research_gaps": [
+      "GAP-CODEX-latent-demand",
+      "GAP-CODEX-asset-risk",
+      "GAP-CODEX-causal-link",
+      "GAP-CODEX-thermal-transfer",
+      "GAP-CODEX-rollout",
+      "GAP-CODEX-forecast-validation",
+      "GAP-CODEX-heating-mix"
+    ],
+    "ranked_opportunities": [
+      "OPP-CODEX-data-quality",
+      "OPP-CODEX-winter-ops",
+      "OPP-CODEX-thermal",
+      "OPP-CODEX-spares",
+      "OPP-CODEX-heating-flex"
+    ]
+  },
+  "comparison_gate": {
+    "status": "deferred pending explicit cross-review instructions",
+    "independent_assertions": "Claims were recorded before reviewing AGY research content.",
+    "proposed_comparison_keys": [
+      "source",
+      "unit",
+      "geography",
+      "time_period",
+      "definition",
+      "data_vintage"
+    ],
+    "allowed_labels": [
+      "agreement",
+      "disagreement",
+      "additional_evidence",
+      "unresolved"
+    ],
+    "required_trace": "Use the preliminary commit and the exact AGY commit or supplied artifact hash. Retain both evidence IDs and any evidence that could change the adjudication.",
+    "identified_agy_snapshot": "b1b3ccf90f4d982c6eb870d38ec99cb5167adf2d"
+  },
+  "index": {
+    "review": "LITERATURE_REVIEW.md",
+    "journal": "JOURNAL.md",
+    "manifest": "acquisition_manifest.jsonl",
+    "sources": "sources.jsonl",
+    "searches": "search_log.jsonl",
+    "screening": "screening.jsonl",
+    "evidence": "evidence.jsonl",
+    "model_catalogue": "models.jsonl",
+    "datasets": "datasets.jsonl",
+    "deployments": "deployments.jsonl",
+    "opportunities": "opportunities.jsonl",
+    "expert_questions": "expert_questions.jsonl",
+    "verification": "verification_results.json",
+    "publication_audit": "PUBLICATION_AUDIT.md"
+  }
+}

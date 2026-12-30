@@ -1,0 +1,122 @@
+{
+  "source_refs": [
+    "SRC-CODEX-hunt-data",
+    "SRC-CODEX-hunt-code",
+    "SRC-CODEX-jpdcl-rel",
+    "SRC-CODEX-cag2011",
+    "SRC-CODEX-cea-generation",
+    "SRC-CODEX-jerc-2025"
+  ],
+  "daily_release_files": {
+    "hunt-met-csv": {
+      "start": "2013-01-01",
+      "end": "2024-04-28",
+      "rows": 3955,
+      "distinct_dates": 3900,
+      "missing_dates": 236,
+      "missing_by_year": {
+        "2013": 94,
+        "2014": 9,
+        "2015": 13,
+        "2016": 14,
+        "2017": 29,
+        "2018": 6,
+        "2019": 3,
+        "2020": 50,
+        "2021": 13,
+        "2022": 4,
+        "2023": 1
+      },
+      "duplicate_dates": 55,
+      "conflicting_duplicate_dates": 7
+    },
+    "hunt-peak-met-csv": {
+      "start": "2013-01-01",
+      "end": "2024-04-28",
+      "rows": 3955,
+      "distinct_dates": 3900,
+      "missing_dates": 236,
+      "missing_by_year": {
+        "2013": 94,
+        "2014": 9,
+        "2015": 13,
+        "2016": 14,
+        "2017": 29,
+        "2018": 6,
+        "2019": 3,
+        "2020": 50,
+        "2021": 13,
+        "2022": 4,
+        "2023": 1
+      },
+      "duplicate_dates": 55,
+      "conflicting_duplicate_dates": 7
+    },
+    "hunt-peak-unmet-csv": {
+      "start": "2013-01-01",
+      "end": "2024-04-28",
+      "rows": 3955,
+      "distinct_dates": 3900,
+      "missing_dates": 236,
+      "missing_by_year": {
+        "2013": 94,
+        "2014": 9,
+        "2015": 13,
+        "2016": 14,
+        "2017": 29,
+        "2018": 6,
+        "2019": 3,
+        "2020": 50,
+        "2021": 13,
+        "2022": 4,
+        "2023": 1
+      },
+      "duplicate_dates": 55,
+      "conflicting_duplicate_dates": 5
+    }
+  },
+  "released_model_artifacts": {
+    "pin": "888794c99937af0b338ebb5021207c4e326257fd",
+    "split_counts": {
+      "train": 2870,
+      "test": 538,
+      "val": 180
+    },
+    "released_prediction_csv_metrics": {
+      "test": {
+        "rows": 538,
+        "pearson_r_squared": 0.632450941,
+        "coefficient_of_determination": 0.629089018,
+        "rmse": 3.040465654
+      },
+      "DJF_test": {
+        "rows": 134,
+        "pearson_r_squared": 0.397101678,
+        "coefficient_of_determination": 0.38889996,
+        "rmse": 3.222376649
+      }
+    },
+    "notebook_summary_pearson_r_squared": {
+      "xgboost": 0.6520950037959722,
+      "dense_nn": 0.5191246917032648,
+      "linear": 0.5079008648154703
+    }
+  },
+  "jpdcl_feeder_report": {
+    "parsed_rows_nonzero_duration_and_count": 1301,
+    "integer_saifi_to_count_ratio": 1301,
+    "weighted_duration_matches": 1301,
+    "effective_factor_min": 1.0,
+    "effective_factor_max": 5792.0
+  },
+  "audited_table_arithmetic": {
+    "cag_tables_1_4_13_14_FY2010_11": {
+      "count_divided_by_year_end_stock_percent": 44.509339,
+      "assigned_overload_share_percent": 60.478108
+    },
+    "cea_generation_table_5_FY2024_25_combined_JK_Ladakh": {
+      "reported_energy_required_minus_supplied_MU": 91,
+      "difference_of_reported_peaks_MW": 400
+    }
+  }
+}

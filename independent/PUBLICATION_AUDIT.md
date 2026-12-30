@@ -1,0 +1,7 @@
+# Preliminary publication audit
+
+The publication was prepared from independent freeze `652dbfefaefce5d676e9b2df34fd0a7c6a5e3f69` and uses the already-published Architecture B pilot `ef6ccb46b78e68b7512dac7e89428c026a222465` as its parent. The audit covers the new commit and files under `independent/`. The original local freeze and the separate comparison are retained on a local archive branch. Comparative review is deferred pending further instruction.
+
+The published files are text research records, bibliographic links, acquisition metadata and verification code. They contain no acquired PDFs, document extracts, private connector exports or attachments. Public source URLs and SHA-256 digests support verification without redistributing the underlying documents. A detailed JPDCL procurement attachment carries a proprietary notice. Its bibliographic trace and public project scope are retained. Vendor and integration counts taken from that attachment are omitted. The preparation also removed a local absolute path from the proposed plan.
+
+Pre-publication checks scanned the complete new commit for common secret and private-key formats, credentials in URLs, personal contact fields, embedded binary data, restricted file types, local host or filesystem paths and nonportable references. The research verifier checked evidence schemas, IDs, cross-references and digests, then re-downloaded the seven public inputs and reproduced the quantitative checks. The new Git history is limited to the audited publication commit above the already-public pilot.
