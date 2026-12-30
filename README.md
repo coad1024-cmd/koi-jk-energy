@@ -17,8 +17,9 @@ Preserves `pilot-v1` (`ef6ccb4`) untouched and delivers Workstreams 1–4 of the
 - [`reports/research_gap_register.md`](reports/research_gap_register.md) — typed, search-log-backed research gaps (`11` gaps, `32` unique logged searches).
 - [`reports/research_opportunities_shortlist.md`](reports/research_opportunities_shortlist.md) — ranked tractable opportunities with decision utility, institutional users, operational benefits, MVP scope, and commercial feasibility.
 - [`reports/technical_expert_questions.md`](reports/technical_expert_questions.md) — role-targeted questions and **DRAFT (NOT SENT)** RTI/data request templates.
+- [`reports/research_progress_and_adr_log.md`](reports/research_progress_and_adr_log.md) — chronological progress log, unresolved questions (`UQ-01..11`), and ADRs (`ADR-001..008`).
 
-**Current evidence store counts (`investigation-v2`):** `121` `OBS`, `5` `DS`, `20` `CLM`, `3` `MOD`, `3` `ASM`, `11` `GAP`, `32` `SearchLog` entries (`pytest`: `13/13` passed; `pdfplumber` cross-check: `60/60`). Raw PDFs/HTML (`data/raw/`) and copyright-restricted press text (`data/text_restricted/`) are gitignored and excluded from this public repository.
+**Current evidence store counts (`investigation-v2`):** `128` `OBS`, `5` `DS`, `23` `CLM`, `3` `MOD`, `3` `ASM`, `11` `GAP`, `32` `SearchLog` entries (`pytest`: `13/13` passed; `pdfplumber` cross-check: `108/108`, `0` mismatches). Raw PDFs/HTML (`data/raw/`) and copyright-restricted press text (`data/text_restricted/`) are gitignored and excluded from this public repository.
 
 ---
 

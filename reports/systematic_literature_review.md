@@ -107,6 +107,9 @@ Cross-document NotebookLM synthesis followed by direct local verification uncove
 | KPDCL circle net input (FY 2025–26, total `10,783.80 MU`) | Table 25 Circle-1st: `1,330.05 MU` | Table 38 Circle-1st: `1,573.26 MU` | `+243.21 MU` (all 6 circles differ) | `CLM-KPDCL-T25-T38-MISMATCH` |
 | KPDCL installed DTs (Nov 2026) | Winter Handbook overview: `49,935 DTs` (`5,901.610 MVA`) | Winter Handbook division table sum: `49,008 DTs` | **`927` DTs** | `CLM-KPDCL-WH-DT-MISMATCH` |
 | KPDCL FY 2024–25 AT&C loss | Audited Table: `33.65%` (uncapped, CEA 2023 rule) | MoP RS Q.4148 (`30.03.2026`): `38.47%` (capped) | **`4.82 pp`** | `CLM-MOP-RS4148-CONFLICT` |
+| KPDCL Q1–Q4 voltage-wise losses (FY 2025–26, scanned PDFs) | Annual Table 24: **blank** | Q1–Q4 signed scans (`p.6/p.4`): `33 kV = 0.00 MU`, `11 kV = 5.00%` of sales (`49.43 MU` total), `LT = 3,707.96 MU` (`98.68%` residual!) | **Imputed norm, not metered!** | `CLM-QTR-VOLTAGE-IMPUTED-5PCT` |
+
+> **Q1–Q4 signed-scan cross-check:** Visually verifying `kpdcl_q1..q4_fy25_26_audit` (`p.2`, `p.4/p.6`, `Q4 p.5`) established three additional facts: (1) Q1–Q4 signed performance summaries match Annual **Table 23** identically (so the discrepancy sits between Table 22's monthly series and KPDCL's own signed quarterly filings); (2) signed **Q4 p.4** reports **`16,383` communicable / `32,333` unmetered DTs**, giving **3-to-1 primary consensus** that Annual Annexure XII p.94 (`26,365 / 22,351`) is an isolated `9,982`-DT transcription error (`CLM-Q4-CONFIRMS-DT-16383`); and (3) signed **Q4 p.5** computes **division-level AT&C losses uncapped** (`DIV Sumbal`: T&D `57%`, Coll Eff `110.02%`, AT&C `53%`; `DIV-II Basant Bagh`: `19%`, `106.53%`, `14%`), while Q4 Annexure-1 (`p.3`) is explicitly stamped **`(FORECASTED)`** (`CLM-Q4-DIV-UNCAPPED-ATC`).
 
 ---
 
