@@ -28,12 +28,13 @@ import trafilatura
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
 TEXT_DIR = ROOT / "data" / "text"
+TEXT_RESTRICTED_DIR = ROOT / "data" / "text_restricted"
 MANIFEST = ROOT / "data" / "manifest.jsonl"
 DEFAULT_CHROMIUM = os.environ.get("CHROMIUM_PATH", "/usr/bin/chromium-browser")
 UA = "Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from evidence_schema import ManifestEntry, SourceTier  # noqa: E402
+from evidence_schema import ManifestEntry, RedistributionPolicy, SourceTier  # noqa: E402
 
 
 def _now_utc() -> str:
@@ -141,6 +142,7 @@ def acquire_one(
     url: str,
     source_tier: SourceTier,
     *,
+    redistribution_policy: RedistributionPolicy = "unknown-review-required",
     use_playwright: bool = False,
     allow_insecure_tls: bool = False,
     timeout: float = 45.0,
@@ -148,6 +150,7 @@ def acquire_one(
 ) -> ManifestEntry:
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     TEXT_DIR.mkdir(parents=True, exist_ok=True)
+    TEXT_RESTRICTED_DIR.mkdir(parents=True, exist_ok=True)
     parsed = urlsplit(url)
     if parsed.scheme not in ("http", "https"):
         raise ValueError(f"Unsupported URL scheme: {url}")
@@ -222,13 +225,15 @@ def acquire_one(
 
     text_path = None
     if text and status_val != "needs_ocr":
-        tp = TEXT_DIR / f"{sha}.md"
+        out_dir = TEXT_DIR if redistribution_policy in ("public-open-gov", "cc-by-or-open") else TEXT_RESTRICTED_DIR
+        tp = out_dir / f"{sha}.md"
         header = (
             f"---\n"
             f"slug: {slug}\n"
             f"sha256: {sha}\n"
             f"canonical_url: {final_url}\n"
             f"source_tier: {source_tier}\n"
+            f"redistribution_policy: {redistribution_policy}\n"
             f"fetched_at_utc: {_now_utc()}\n"
             f"tls_verified: {str(tls_ok).lower()}\n"
             f"page_count: {page_count}\n"
@@ -255,6 +260,7 @@ def acquire_one(
         fetcher=fetcher,  # type: ignore[arg-type]
         tls_verified=tls_ok,
         source_tier=source_tier,
+        redistribution_policy=redistribution_policy,
         title=title,
         status=status_val,
         error_detail=extract_err,
@@ -276,6 +282,7 @@ def main() -> None:
     ap.add_argument("--slug")
     ap.add_argument("--url")
     ap.add_argument("--tier", default="primary-regulatory")
+    ap.add_argument("--redistribution", default="unknown-review-required")
     ap.add_argument("--playwright", action="store_true")
     ap.add_argument("--allow-insecure-tls", action="store_true")
     ap.add_argument("--timeout", type=float, default=60.0)
@@ -289,6 +296,7 @@ def main() -> None:
                 it["slug"],
                 it["url"],
                 it["tier"],
+                redistribution_policy=it.get("redistribution_policy", "unknown-review-required"),
                 use_playwright=it.get("playwright", False),
                 allow_insecure_tls=it.get("allow_insecure_tls", args.allow_insecure_tls),
                 timeout=it.get("timeout", args.timeout),
@@ -303,6 +311,7 @@ def main() -> None:
         args.slug,
         args.url,
         args.tier,
+        redistribution_policy=args.redistribution,
         use_playwright=args.playwright,
         allow_insecure_tls=args.allow_insecure_tls,
         timeout=args.timeout,

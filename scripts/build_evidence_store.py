@@ -134,6 +134,10 @@ def build() -> dict:
             unit=unit,
             raw_text=raw_text,
             measurement_basis=basis,  # type: ignore[arg-type]
+            document_revision=("unverified_draft" if "unverified" in slug else "ocr_scan" if ocr else "issued_or_signed"),
+            evidence_origin=("ocr_visually_verified" if visual_verified else "ocr_tesseract_unverified" if ocr else "script_extracted_span_verified"),
+            extractor_kind=("ocr" if ocr else "deterministic_pdf"),
+            verifier_kind=("visual_inspection" if visual_verified else "pymupdf_span_match"),
             extracted_by=GEN_CMD,
             verified_by_check=chk,
         )
@@ -160,12 +164,15 @@ def build() -> dict:
         add_obs(f"OBS-{tag}-COLL", slug, pg, f"page={pg},Table 1", util, geo, fy, "collection_efficiency_pct", coll_pct, "%", f"{coll_pct:.2f}%", "reported")
         o_atc = add_obs(f"OBS-{tag}-PATC", slug, pg, f"page={pg},Table 1", util, geo, fy, "printed_atc_loss_pct", patc, "%", f"{patc:.2f}%", "reported")
 
-        billing_eff = billed / net_in
-        computed_td = (1.0 - billing_eff) * 100.0
-        capped_coll = min(coll_pct, 100.0) / 100.0
-        capped_atc = (1.0 - billing_eff * capped_coll) * 100.0
-        uncapped_atc = (1.0 - billing_eff * (coll_pct / 100.0)) * 100.0
-        formula_violation = abs(capped_atc - patc) > 0.5
+        # Reconcile through canonical verify_evidence.check_atc_identity() (zero duplicated math!)
+        chk_cap = ve.check_atc_identity(
+            energy_input_mu=net_in,
+            energy_billed_mu=billed,
+            collection_efficiency_pct=coll_pct,
+            reported_atc_pct=patc,
+            cap_collection_efficiency=True,
+        )
+        formula_violation = not chk_cap["matches_capped"]
         annual_df_rows.append({
             "utility": util,
             "fy": fy,
@@ -177,25 +184,30 @@ def build() -> dict:
             "billed_mu": billed,
             "td_loss_mu": td_mu,
             "reported_td_loss_pct": td_pct,
-            "computed_td_loss_pct": round(computed_td, 2),
+            "computed_td_loss_pct": chk_cap["td_loss_pct"],
             "collection_efficiency_pct": coll_pct,
             "printed_atc_loss_pct": patc,
-            "capped_atc_loss_pct": round(capped_atc, 2),
-            "uncapped_atc_loss_pct": round(uncapped_atc, 2),
-            "atc_delta_capped_minus_printed_pp": round(capped_atc - patc, 2),
+            "capped_atc_loss_pct": chk_cap["capped_atc_loss_pct"],
+            "uncapped_atc_loss_pct": chk_cap["uncapped_atc_loss_pct"],
+            "atc_delta_capped_minus_printed_pp": chk_cap["delta_pp"],
+            "matches_capped_spec": chk_cap["matches_capped"],
+            "matches_uncapped_spec": chk_cap["matches_uncapped"],
             "formula_min_f_100_violated": formula_violation,
         })
         if formula_violation:
             clms.append(Claim(
                 id=f"CLM-{tag}-ATCBAD",
                 statement=(
-                    f"{util} {fy} printed AT&C loss ({patc:.2f}%) violates the table's own printed formula "
-                    f"G = 1 - {{(1-E) x Min(F,100%)}} because collection efficiency F={coll_pct:.2f}% (>100%) "
-                    f"was not capped. Capped formula yields {capped_atc:.2f}% (delta {capped_atc - patc:+.2f} pp)."
+                    f"{util} {fy} printed AT&C loss ({patc:.2f}%) differs from MOD-ATC-01-CAPPED "
+                    f"({chk_cap['capped_atc_loss_pct']:.2f}%, delta {chk_cap['delta_pp']:+.2f} pp) and matches "
+                    f"MOD-ATC-01-UNCAPPED ({chk_cap['uncapped_atc_loss_pct']:.2f}%) because F={coll_pct:.2f}% (>100%) "
+                    f"was not capped. Preserved as source-dependent formula-spec mismatch pending BEE/MoP ruling."
                 ),
                 claim_kind="derived",
                 epistemic_status="disputed",
-                evidence_refs=[o_in.id, o_atc.id, "MOD-ATC-01"],
+                evidence_origin="derived_verified",
+                conflict_class="formula-spec-mismatch",
+                evidence_refs=[o_in.id, o_atc.id, "MOD-ATC-01-CAPPED", "MOD-ATC-01-UNCAPPED"],
                 scope=f"{util} {fy}",
                 as_of_date=NOW,
             ))
@@ -395,22 +407,39 @@ def build() -> dict:
     # ── 7. Models, Assumptions, Claims & Typed Gaps ──────────────────────────
     mods.extend([
         MathematicalModel(
-            id="MOD-ATC-01",
-            name="Standard AT&C Loss Identity (with Collection Efficiency Cap)",
-            equations_latex=r"\text{AT\&C} = \left(1 - \frac{E_{\text{billed}}}{E_{\text{input}}} \cdot \min\left(\frac{R_{\text{collected}}}{R_{\text{billed}}}, 1\right)\right) \times 100\%",
-            code_ref="scripts/verify_evidence.py#check_atc_identity",
+            id="MOD-ATC-01-CAPPED",
+            name="AT&C Loss Identity — Capped Collection Efficiency Min(F, 100%)",
+            version="1.0.0",
+            equations_latex=r"\text{AT\&C}_{\text{cap}} = \left(1 - \frac{E_{\text{billed}}}{E_{\text{input}}} \cdot \min\left(\frac{R_{\text{collected}}}{R_{\text{billed}}}, 1\right)\right) \times 100\%",
+            code_ref="scripts/verify_evidence.py#check_atc_identity(cap_collection_efficiency=True)",
             inputs={"energy_input_mu": "MU", "energy_billed_mu": "MU", "collection_efficiency_pct": "%"},
-            outputs={"atc_loss_pct": "%", "td_loss_pct": "%"},
+            outputs={"capped_atc_loss_pct": "%", "td_loss_pct": "%"},
             assumptions=["ASM-ATC-CAP"],
-            validity_regime="Annual DISCOM energy-accounting cycle where arrears recovery can push F > 100%.",
+            validity_regime="Matches printed Table 1 formula text in KPDCL/JPDCL BEE Energy Audit Reports.",
+            source_dependence="Source-dependent: pending independent verification of authoritative BEE/MoP notification text.",
+            validation_status="identity",
+            unit_test_ref="tests/test_evidence_model.py#TestAccountingIdentities",
+        ),
+        MathematicalModel(
+            id="MOD-ATC-01-UNCAPPED",
+            name="AT&C Loss Identity — Uncapped Collection Efficiency (Raw F)",
+            version="1.0.0",
+            equations_latex=r"\text{AT\&C}_{\text{uncap}} = \left(1 - \frac{E_{\text{billed}}}{E_{\text{input}}} \cdot \frac{R_{\text{collected}}}{R_{\text{billed}}}\right) \times 100\%",
+            code_ref="scripts/verify_evidence.py#check_atc_identity(cap_collection_efficiency=False)",
+            inputs={"energy_input_mu": "MU", "energy_billed_mu": "MU", "collection_efficiency_pct": "%"},
+            outputs={"uncapped_atc_loss_pct": "%", "td_loss_pct": "%"},
+            assumptions=["ASM-ATC-CAP"],
+            validity_regime="Matches printed numerical AT&C values in KPDCL FY22-23, FY23-24, FY24-25 BEE Audit tables when F > 100%.",
+            source_dependence="Source-dependent: reflects arrears recovery offsetting current-year T&D losses.",
             validation_status="identity",
             unit_test_ref="tests/test_evidence_model.py#TestAccountingIdentities",
         ),
         MathematicalModel(
             id="MOD-DT-01",
             name="DT Failure Rate & Workshop Stock-Flow Balance",
+            version="1.0.0",
             equations_latex=r"r_{\text{DT}} = \frac{N_{\text{failed}}}{N_{\text{installed}}} \times 100\%, \quad B_{t+1} = B_t + N_{\text{failed},t} - N_{\text{repaired},t} - N_{\text{scrapped},t}",
-            code_ref="scripts/verify_evidence.py#check_dt_failure_rate",
+            code_ref="scripts/verify_evidence.py#check_dt_failure_rate,check_dt_stock_flow",
             inputs={"failed_count": "count", "installed_count": "count"},
             outputs={"dt_failure_rate_pct": "%"},
             assumptions=["ASM-DT-DENOM"],
@@ -428,7 +457,7 @@ def build() -> dict:
             status="contested",
             sensitivity_note="In KPDCL FY23-24 (F=123.61%), uncapped vs capped shifts AT&C by 11.33 pp.",
             falsification_test="Confirm whether BEE / MoP reporting guidelines require Min(F, 100%) in final Table 1.",
-            attached_to=["MOD-ATC-01"],
+            attached_to=["MOD-ATC-01-CAPPED", "MOD-ATC-01-UNCAPPED"],
         ),
         Assumption(
             id="ASM-DT-DENOM",
@@ -471,11 +500,12 @@ def build() -> dict:
         ),
         Claim(
             id="CLM-DT-ASSET-DIFF",
-            statement="KPDCL installed DT count is 48,716 as on 31 Mar 2026 (Audit Table 12) vs 49,935 in the Winter Preparedness Handbook 2026-27 (+1,219 DTs / +2.5%). Feeder counts also differ (33 kV: 187 vs 135; 11 kV: 1,291 vs 1,334).",
+            statement="KPDCL installed DT count is 48,716 as on 31 Mar 2026 (Audit Table 12) vs 49,935 in the Winter Preparedness Handbook 2026-27 (+1,219 DTs / +2.5%). Feeder counts also differ (33 kV: 187 vs 135; 11/22 kV vs 11 kV: 1,291 vs 1,334).",
             claim_kind="empirical",
-            epistemic_status="disputed",
+            epistemic_status="verified",
+            conflict_class="temporal-change",
             evidence_refs=["OBS-KPDCL-DT-AUDIT-26", "OBS-KPDCL-DT-HB-26", "OBS-KPDCL-FDR33-AUDIT", "OBS-KPDCL-FDR33-HB"],
-            scope="KPDCL 2026",
+            scope="KPDCL 2026 (Mar vs Nov snapshot)",
             as_of_date=NOW,
         ),
         Claim(
@@ -483,6 +513,7 @@ def build() -> dict:
             statement="JPDCL Oct 2026 feeder SAIFI/SAIDI values violate standard IEEE 1366 definitions (LAKHRI: 202 outages -> SAIFI=580,144, exact factor 2,872x).",
             claim_kind="derived",
             epistemic_status="disputed",
+            conflict_class="unit-or-definition-diff",
             evidence_refs=["OBS-JPDCL-LAKHRI-SAIFI", "OBS-JPDCL-LAKHRI-SAIDI"],
             scope="JPDCL Oct-2026",
             as_of_date=NOW,
@@ -501,6 +532,7 @@ def build() -> dict:
             statement="KPDCL FY2024-25 unverified audit Table 23 Q1-Q4 net input sums to 10,725.35 MU vs printed annual total 10,695.20 MU (+30.15 MU discrepancy).",
             claim_kind="derived",
             epistemic_status="disputed",
+            conflict_class="revision-update",
             evidence_refs=["OBS-KPDCL-FY2425-QSUM", "OBS-KPDCL-FY202425-NETIN"],
             scope="KPDCL FY2024-25",
             as_of_date=NOW,
@@ -520,10 +552,10 @@ def build() -> dict:
         ResearchGap(
             id="GAP-VOLT-LOSS",
             question_or_metric="KPDCL voltage-wise distribution losses (132/33/11 kV/LT) FY2024-25 & FY2025-26",
-            gap_type="unrecorded",
+            gap_type="not-in-pilot-corpus",
             impact="high",
             checked_urls=["https://kpdcl.jk.gov.in/uploads/content_manager/Final_Signed_KPDCL_Annual_Energy_Audit_Report_2025-26.pdf"],
-            next_acquisition_path="Request completed Table 24 annexures or smart-DT metered feeder balances from KPDCL.",
+            next_acquisition_path="Check RDSS/BEE portals and KPDCL annexures before declaring unrecorded.",
         ),
         ResearchGap(
             id="GAP-JPDCL-404",
@@ -540,30 +572,30 @@ def build() -> dict:
         ResearchGap(
             id="GAP-DT-CAUSES",
             question_or_metric="Cause-wise annual DT failure breakdown (overload, insulation, phase imbalance, oil, vandalism)",
-            gap_type="unrecorded",
+            gap_type="not-in-pilot-corpus",
             impact="high",
-            next_acquisition_path="Obtain KPDCL Central Workshop Pampore / divisional repair registers.",
+            next_acquisition_path="Search academic papers, JERC filings, and press first; else draft RTI for Central Workshop Pampore.",
         ),
         ResearchGap(
             id="GAP-UNRESTRICTED-MW",
             question_or_metric="Unrestricted hourly winter peak demand (MW) separated from curtailment/load shedding",
-            gap_type="unrecorded",
+            gap_type="not-in-pilot-corpus",
             impact="high",
-            next_acquisition_path="Acquire SLDC J&K daily/hourly demand & curtailment logs.",
+            next_acquisition_path="Search SLDC J&K / NRLDC / GRID-INDIA / CEA reports.",
         ),
         ResearchGap(
             id="GAP-KPDCL-QTR-SCANS",
             question_or_metric="KPDCL Q1-Q4 FY2025-26 quarterly source PDFs (image-only scans, 0 native chars)",
-            gap_type="unrecorded",
+            gap_type="unextracted-needs-ocr",
             impact="medium",
             next_acquisition_path="Run OCR + visual verification if monthly/quarterly annexure reconciliation is required.",
         ),
         ResearchGap(
             id="GAP-BACKUP-GEN",
             question_or_metric="Household diesel-generator and inverter electricity (MU) during winter curtailment",
-            gap_type="unrecorded",
+            gap_type="not-in-pilot-corpus",
             impact="medium",
-            next_acquisition_path="Search household energy surveys / academic field studies for Kashmir Valley.",
+            next_acquisition_path="Search household energy surveys / OpenAlex / academic field studies for Kashmir Valley.",
         ),
     ])
 

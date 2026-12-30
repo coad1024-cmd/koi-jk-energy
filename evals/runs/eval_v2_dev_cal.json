@@ -1,0 +1,329 @@
+{
+  "split": "dev_cal",
+  "timestamp_utc": "2026-12-30T14:20:07.602789+00:00",
+  "abstention_threshold_from_dev": 18.755,
+  "questions": 16,
+  "metrics": {
+    "any_doc_hit_at_5": 1.0,
+    "all_required_evidence_at_5": 0.9167,
+    "multi_doc_all_required_at_5": 0.5,
+    "answer_anchor_recall_at_5": 0.6667,
+    "citation_validity": 1.0,
+    "correct_abstention_rate": 1.0,
+    "incorrect_abstention_rate": 0.1667
+  },
+  "results": [
+    {
+      "id": "CAL-01",
+      "kind": "answerable",
+      "top_score": 15.324,
+      "abstained": true,
+      "incorrect_abstention": true,
+      "correct_abstention": null,
+      "any_doc_hit_at_5": true,
+      "all_required_evidence_at_5": true,
+      "anchor_recall_at_5": 0.0,
+      "citation_validity": true,
+      "required_slugs": [
+        "kpdcl_audit_fy25_26_signed"
+      ],
+      "retrieved_slugs": [
+        "jpdcl_audit_fy21_22",
+        "kpdcl_audit_fy21_22",
+        "kpdcl_audit_fy22_23",
+        "kpdcl_audit_fy23_24",
+        "kpdcl_audit_fy25_26_signed"
+      ]
+    },
+    {
+      "id": "CAL-02",
+      "kind": "answerable",
+      "top_score": 32.282,
+      "abstained": false,
+      "incorrect_abstention": false,
+      "correct_abstention": null,
+      "any_doc_hit_at_5": true,
+      "all_required_evidence_at_5": true,
+      "anchor_recall_at_5": 1.0,
+      "citation_validity": true,
+      "required_slugs": [
+        "kpdcl_winter_handbook_2026_27"
+      ],
+      "retrieved_slugs": [
+        "kpdcl_winter_handbook_2026_27"
+      ]
+    },
+    {
+      "id": "CAL-03",
+      "kind": "answerable",
+      "top_score": 20.275,
+      "abstained": false,
+      "incorrect_abstention": false,
+      "correct_abstention": null,
+      "any_doc_hit_at_5": true,
+      "all_required_evidence_at_5": true,
+      "anchor_recall_at_5": 1.0,
+      "citation_validity": true,
+      "required_slugs": [
+        "jpdcl_audit_fy21_22"
+      ],
+      "retrieved_slugs": [
+        "jpdcl_audit_fy21_22",
+        "kpdcl_audit_fy23_24"
+      ]
+    },
+    {
+      "id": "CAL-04",
+      "kind": "answerable",
+      "top_score": 32.367,
+      "abstained": false,
+      "incorrect_abstention": false,
+      "correct_abstention": null,
+      "any_doc_hit_at_5": true,
+      "all_required_evidence_at_5": true,
+      "anchor_recall_at_5": 0.5,
+      "citation_validity": true,
+      "required_slugs": [
+        "researchsquare_india_dt_benchmark_2026"
+      ],
+      "retrieved_slugs": [
+        "researchsquare_india_dt_benchmark_2026"
+      ]
+    },
+    {
+      "id": "CAL-05",
+      "kind": "answerable",
+      "top_score": 39.113,
+      "abstained": false,
+      "incorrect_abstention": false,
+      "correct_abstention": null,
+      "any_doc_hit_at_5": true,
+      "all_required_evidence_at_5": true,
+      "anchor_recall_at_5": 1.0,
+      "citation_validity": true,
+      "required_slugs": [
+        "kpdcl_winter_handbook_2026_27"
+      ],
+      "retrieved_slugs": [
+        "kpdcl_audit_fy24_25_unverified",
+        "kpdcl_winter_handbook_2026_27",
+        "researchsquare_india_dt_benchmark_2026"
+      ]
+    },
+    {
+      "id": "CAL-06",
+      "kind": "answerable",
+      "top_score": 16.099,
+      "abstained": true,
+      "incorrect_abstention": true,
+      "correct_abstention": null,
+      "any_doc_hit_at_5": true,
+      "all_required_evidence_at_5": true,
+      "anchor_recall_at_5": 0.0,
+      "citation_validity": true,
+      "required_slugs": [
+        "kpdcl_audit_fy25_26_signed"
+      ],
+      "retrieved_slugs": [
+        "kpdcl_audit_fy24_25_unverified",
+        "kpdcl_audit_fy25_26_signed"
+      ]
+    },
+    {
+      "id": "CAL-07",
+      "kind": "answerable",
+      "top_score": 26.273,
+      "abstained": false,
+      "incorrect_abstention": false,
+      "correct_abstention": null,
+      "any_doc_hit_at_5": true,
+      "all_required_evidence_at_5": true,
+      "anchor_recall_at_5": 1.0,
+      "citation_validity": true,
+      "required_slugs": [
+        "kpdcl_mop_q4_fy25_26"
+      ],
+      "retrieved_slugs": [
+        "cag_jk_psu_report_2020",
+        "jpdcl_mop_q4_fy25_26",
+        "kpdcl_mop_q4_fy25_26"
+      ]
+    },
+    {
+      "id": "CAL-08",
+      "kind": "answerable",
+      "top_score": 20.56,
+      "abstained": false,
+      "incorrect_abstention": false,
+      "correct_abstention": null,
+      "any_doc_hit_at_5": true,
+      "all_required_evidence_at_5": true,
+      "anchor_recall_at_5": 1.0,
+      "citation_validity": true,
+      "required_slugs": [
+        "kpdcl_audit_fy25_26_signed"
+      ],
+      "retrieved_slugs": [
+        "jpdcl_tariff_order_fy25_26",
+        "kpdcl_audit_fy25_26_signed"
+      ]
+    },
+    {
+      "id": "CAL-09",
+      "kind": "answerable",
+      "top_score": 20.912,
+      "abstained": false,
+      "incorrect_abstention": false,
+      "correct_abstention": null,
+      "any_doc_hit_at_5": true,
+      "all_required_evidence_at_5": true,
+      "anchor_recall_at_5": 0.75,
+      "citation_validity": true,
+      "required_slugs": [
+        "jpdcl_tariff_order_fy25_26"
+      ],
+      "retrieved_slugs": [
+        "jerc_tariff_order_fy26_27",
+        "jpdcl_tariff_order_fy25_26"
+      ]
+    },
+    {
+      "id": "CAL-10",
+      "kind": "answerable",
+      "top_score": 39.722,
+      "abstained": false,
+      "incorrect_abstention": false,
+      "correct_abstention": null,
+      "any_doc_hit_at_5": true,
+      "all_required_evidence_at_5": true,
+      "anchor_recall_at_5": 1.0,
+      "citation_validity": true,
+      "required_slugs": [
+        "jerc_sop_regulations_2015"
+      ],
+      "retrieved_slugs": [
+        "jerc_sop_regulations_2015",
+        "jpdcl_audit_fy21_22"
+      ]
+    },
+    {
+      "id": "CAL-11",
+      "kind": "multi_doc",
+      "top_score": 27.976,
+      "abstained": false,
+      "incorrect_abstention": false,
+      "correct_abstention": null,
+      "any_doc_hit_at_5": true,
+      "all_required_evidence_at_5": true,
+      "anchor_recall_at_5": 0.75,
+      "citation_validity": true,
+      "required_slugs": [
+        "jerc_tariff_order_fy26_27",
+        "jpdcl_tariff_order_fy25_26"
+      ],
+      "retrieved_slugs": [
+        "jerc_tariff_order_fy26_27",
+        "jpdcl_tariff_order_fy25_26"
+      ]
+    },
+    {
+      "id": "CAL-12",
+      "kind": "multi_doc",
+      "top_score": 20.188,
+      "abstained": false,
+      "incorrect_abstention": false,
+      "correct_abstention": null,
+      "any_doc_hit_at_5": true,
+      "all_required_evidence_at_5": false,
+      "anchor_recall_at_5": 0.0,
+      "citation_validity": true,
+      "required_slugs": [
+        "kpdcl_audit_fy25_26_signed",
+        "kpdcl_winter_handbook_2026_27"
+      ],
+      "retrieved_slugs": [
+        "jerc_tariff_order_fy26_27",
+        "kpdcl_winter_handbook_2026_27",
+        "researchsquare_india_dt_benchmark_2026"
+      ]
+    },
+    {
+      "id": "CAL-13",
+      "kind": "abstain_oos",
+      "top_score": 17.322,
+      "abstained": true,
+      "incorrect_abstention": null,
+      "correct_abstention": true,
+      "any_doc_hit_at_5": null,
+      "all_required_evidence_at_5": null,
+      "anchor_recall_at_5": null,
+      "citation_validity": true,
+      "required_slugs": [],
+      "retrieved_slugs": [
+        "cag_jk_psu_report_2020",
+        "jerc_tariff_order_fy26_27",
+        "jpdcl_audit_fy21_22",
+        "jpdcl_tariff_order_fy25_26",
+        "researchsquare_india_dt_benchmark_2026"
+      ]
+    },
+    {
+      "id": "CAL-14",
+      "kind": "abstain_oos",
+      "top_score": 9.346,
+      "abstained": true,
+      "incorrect_abstention": null,
+      "correct_abstention": true,
+      "any_doc_hit_at_5": null,
+      "all_required_evidence_at_5": null,
+      "anchor_recall_at_5": null,
+      "citation_validity": true,
+      "required_slugs": [],
+      "retrieved_slugs": [
+        "cag_jk_psu_report_2020",
+        "jpdcl_audit_fy21_22",
+        "kpdcl_audit_fy23_24",
+        "kpdcl_audit_fy24_25_unverified"
+      ]
+    },
+    {
+      "id": "CAL-15",
+      "kind": "abstain_oos",
+      "top_score": 12.459,
+      "abstained": true,
+      "incorrect_abstention": null,
+      "correct_abstention": true,
+      "any_doc_hit_at_5": null,
+      "all_required_evidence_at_5": null,
+      "anchor_recall_at_5": null,
+      "citation_validity": true,
+      "required_slugs": [],
+      "retrieved_slugs": [
+        "cag_jk_psu_report_2020",
+        "jerc_sop_regulations_2015",
+        "jerc_tariff_order_fy26_27",
+        "kpdcl_audit_fy21_22"
+      ]
+    },
+    {
+      "id": "CAL-16",
+      "kind": "abstain_oos",
+      "top_score": 10.035,
+      "abstained": true,
+      "incorrect_abstention": null,
+      "correct_abstention": true,
+      "any_doc_hit_at_5": null,
+      "all_required_evidence_at_5": null,
+      "anchor_recall_at_5": null,
+      "citation_validity": true,
+      "required_slugs": [],
+      "retrieved_slugs": [
+        "cag_jk_psu_report_2020",
+        "jerc_tariff_order_fy26_27",
+        "jpdcl_tariff_order_fy25_26",
+        "kpdcl_audit_fy21_22",
+        "kpdcl_mop_q4_fy25_26"
+      ]
+    }
+  ]
+}

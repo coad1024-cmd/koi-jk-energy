@@ -1,0 +1,13 @@
+{
+  "independent_parser_check": {
+    "checked_via_pdfplumber": 60,
+    "matched": 60,
+    "match_rate": 1.0,
+    "skipped_ocr": 0,
+    "mismatches": []
+  },
+  "scope_aware_conflict_summary": {
+    "temporal-change": 375
+  },
+  "conflicts_sample_non_temporal": []
+}

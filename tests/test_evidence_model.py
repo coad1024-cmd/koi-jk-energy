@@ -77,13 +77,13 @@ class TestSchemaValidation(unittest.TestCase):
         gap = ResearchGap(
             id="GAP-TEST-1",
             question_or_metric="Circle-wise DT failure causes",
-            gap_type="unrecorded",
+            gap_type="not-in-pilot-corpus",
             impact="high",
             next_acquisition_path="RTI or KPDCL workshop register",
         )
         self.assertEqual(obs.entity_ref, "KPDCL")
         self.assertEqual(asm.attached_to, ["CLM-TEST-1"])
-        self.assertEqual(gap.gap_type, "unrecorded")
+        self.assertEqual(gap.gap_type, "not-in-pilot-corpus")
 
 
 if __name__ == "__main__":

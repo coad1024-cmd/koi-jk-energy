@@ -1,0 +1,16 @@
+{"id":"CAL-01","kind":"answerable","question":"How many distribution transformers were unmetered in KPDCL at the end of FY 2025-26?","required_slugs":["kpdcl_audit_fy25_26_signed"],"anchors":["32333","48716"]}
+{"id":"CAL-02","kind":"answerable","question":"Total distribution transformer MVA capacity listed in Kashmir winter preparedness guide 2026-27?","required_slugs":["kpdcl_winter_handbook_2026_27"],"anchors":["49935","5901.610"]}
+{"id":"CAL-03","kind":"answerable","question":"What was JPDCL collection efficiency and AT&C loss in FY 2021-22?","required_slugs":["jpdcl_audit_fy21_22"],"anchors":["90.78","43.26"]}
+{"id":"CAL-04","kind":"answerable","question":"Which utility had the highest DT failure rate in the CEA 2020-21 Indian benchmark?","required_slugs":["researchsquare_india_dt_benchmark_2026"],"anchors":["27.14","KPDCL"]}
+{"id":"CAL-05","kind":"answerable","question":"How many fresh transformer oil barrels were issuable in KPDCL as on 01.11.2026?","required_slugs":["kpdcl_winter_handbook_2026_27"],"anchors":["343"]}
+{"id":"CAL-06","kind":"answerable","question":"What happened to KPDCL T&D loss from FY 2024-25 to FY 2025-26?","required_slugs":["kpdcl_audit_fy25_26_signed"],"anchors":["38.47","34.86"]}
+{"id":"CAL-07","kind":"answerable","question":"Subsidies and grants vs revenue from operations in KPDCL signed MoP Q4 FY 2025-26 P&L?","required_slugs":["kpdcl_mop_q4_fy25_26"],"anchors":["84162","117001.65"]}
+{"id":"CAL-08","kind":"answerable","question":"Compare KPDCL peak month and lowest month purchase energy in FY 2025-26 Table 22.","required_slugs":["kpdcl_audit_fy25_26_signed"],"anchors":["1290.62","680.55"]}
+{"id":"CAL-09","kind":"answerable","question":"JERC FY 2025-26 approved ARR and revenue gap for KPDCL and JPDCL?","required_slugs":["jpdcl_tariff_order_fy25_26"],"anchors":["4093.13","3865.89","1200.54","287.19"]}
+{"id":"CAL-10","kind":"answerable","question":"Statutory JERC SoP 2015 urban, rural, and remote failed transformer replacement hours?","required_slugs":["jerc_sop_regulations_2015"],"anchors":["24","48","60"]}
+{"id":"CAL-11","kind":"multi_doc","question":"How did JERC revenue gap at existing tariff change between FY 2025-26 and FY 2026-27 for KPDCL and JPDCL?","required_slugs":["jpdcl_tariff_order_fy25_26","jerc_tariff_order_fy26_27"],"anchors":["287.19","1142.85","1200.54","1779.99"]}
+{"id":"CAL-12","kind":"multi_doc","question":"Why do KPDCL installed distribution transformer counts differ between the FY 2025-26 audit and Winter Handbook 2026-27?","required_slugs":["kpdcl_audit_fy25_26_signed","kpdcl_winter_handbook_2026_27"],"anchors":["48716","49935"]}
+{"id":"CAL-13","kind":"abstain_oos","question":"What is the offshore wind LCOE projection for Tamil Nadu in 2030?","required_slugs":[],"anchors":[]}
+{"id":"CAL-14","kind":"abstain_oos","question":"What is the recommended urea dosage for paddy cultivation in Punjab?","required_slugs":[],"anchors":[]}
+{"id":"CAL-15","kind":"abstain_oos","question":"What is the metro rail fare structure in Mumbai suburban lines?","required_slugs":[],"anchors":[]}
+{"id":"CAL-16","kind":"abstain_oos","question":"What is the current natural gas pipeline tariff in Gujarat?","required_slugs":[],"anchors":[]}
