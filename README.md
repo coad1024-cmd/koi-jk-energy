@@ -1,28 +1,74 @@
-# koi-jk-energy
+# koi-jk-energy — J&K Electricity Distribution, Winter Demand & Transformer Failures
 
-Evidence-grounded research pilot investigating **Jammu & Kashmir electricity distribution (KPDCL / JPDCL), winter demand stress, and distribution transformer (DT) failures**.
+An **evidence-grounded, reproducible research pilot** investigating electricity distribution (**KPDCL** primary, **JPDCL** comparator), winter demand stress, and distribution transformer (**DT**) failures in Jammu & Kashmir.
 
-This project follows the approved Revision 2 plan (`skuast_architecture_retrospective.md`):
-- Both [`../koi-skuast`](../koi-skuast) and [`../koi-processor-node`](../koi-processor-node) remain **strictly unmodified** reference repositories.
-- Competing architectures are evaluated empirically on a frozen 15–25 document pilot corpus before committing to any database, KOI integration, UI, or SysML layer.
-- Every item in the research record belongs to one of six typed classes: `OBS`, `DS`, `CLM`, `MOD`, `ASM`, `GAP`.
+Built as a disciplined next iteration following our retrospective of the SKUAST-Kashmir KOI experiment — keeping both prior repositories (`koi-skuast`, `koi-processor-node`) **strictly unmodified** and empirically testing whether lightweight structured tools beat a zero-KOI baseline before adopting heavier infrastructure.
 
-## Conservative Phase 0 Defaults
+---
 
-- **Scope:** KPDCL primary focus + JPDCL comparator (winter-peak vs summer-peak contrast).
-- **Time horizon:** FY 2019-20 through FY 2025-26 (where published; missingness recorded as typed `GAP`).
-- **Arm 2 (unmodified KOI):** Conditional on an Arm 1 narrative-recall gap.
-- **Compute:** Local free tools (`uv`, `httpx`, `trafilatura`, `pdfplumber`, `pymupdf`, `openpyxl`, `duckdb`, `pandas`, `pytest`). No external LLM API spend.
-- **Data:** 100% public primary & secondary sources.
+## Pilot Verdict
 
-## Structure
+**Architecture B promoted** (immutable SHA-256 artifact ledger + typed scientific evidence model + DuckDB/Parquet + deterministic accounting verifiers). **Unmodified KOI (`Arm 2`) was not triggered** because plain lexical BM25 (`Arm 0`) already hit **`100%` doc recall@5** on `S1–S3` across the 25-document technical corpus in `112 ms`.
 
-- `data/pilot_sources.json` — curated canonical URLs for the frozen pilot corpus
-- `data/raw/` — immutable content-addressed raw blobs (`<sha256>.<ext>`, gitignored)
-- `data/text/` — deterministic markdown/page-marked text extracts (`<sha256>.md`)
-- `data/manifest.jsonl` — append-only provenance ledger (SHA-256, canonical URL, redirect chain, TLS flag, HTTP status)
-- `data/evidence/` — typed `OBS`/`DS`/`CLM`/`MOD`/`ASM`/`GAP` JSONL stores (Arm 1)
-- `data/derived/` — versioned Parquet/CSV datasets generated from observations (Arm 1)
-- `evals/jk_energy_pilot_v1.jsonl` — pre-registered 5-stratum benchmark suite
-- `evals/runs/` — timestamped scoring reports
-- `scripts/acquire.py`, `scripts/evidence_schema.py`, `scripts/verify_evidence.py`
+| Metric | Arm 0 (Zero-KOI BM25) | Arm 1 (Arch B: DuckDB + Evidence Store) |
+|---|---:|---:|
+| S1 doc hit@1 / hit@5 | 0.80 / **1.00** | Direct DB / `OBS` |
+| S1 numeric anchor recall@5 | 0.9833 | **1.0000** |
+| S2 identity reconciliation rate | 0.00 | **1.00** |
+| S3 conflict detection rate | 0.00 | **1.00** |
+| S4 typed gap reporting rate | 0.00 | **1.00** |
+| S5 out-of-scope abstention rate | 0.00 (max FP score: `16.17`) | **1.00** |
+| Provenance completeness | Page hit only | **1.00** |
+| Runtime (36 queries, 0 daemons, $0) | `112.4 ms` | **`29.4 ms`** |
+
+*Methodological note:* Arm 1 tests the structured evidence store, deterministic verifiers, and typed gap/abstention contracts via explicit query bindings (not an unseen NL-to-SQL router). See [`reports/architecture_decision_memo.md`](reports/architecture_decision_memo.md).
+
+---
+
+## Key Verified Findings
+
+1. **KPDCL AT&C formula violation (3 consecutive years):** FY 2022-23, FY 2023-24, and FY 2024-25 BEE Energy Audit tables print `G = 1 - {(1-E) × Min(F, 100%)}` yet fail to cap `F > 100%` — shifting headline AT&C by **−6.24 pp**, **−11.33 pp**, and **−4.82 pp**. As a result, FY 2025-26 (`43.97%`) *looks* worse than FY 2024-25 (`33.65%`) even though true T&D loss **improved** (`38.47% → 34.86%`).
+2. **Winter demand vs. billing gap (FY 2025-26):** Net input surged **+77.90%** from Jul-25 (`663.65 MU`) to Dec-25 (`1,180.66 MU`), while billed energy rose only **+20.85%** (`553.33 → 668.71 MU`), pushing monthly T&D loss from **16.62% → 43.36%**. `Mar-26` shows net input exceeding purchase by **+85.06 MU**.
+3. **DT failure benchmark (CEA FY 2020-21 preprint):** **KPDCL `27.14%` (rank 24/24, worst)** and **JPDCL `26.00%` (rank 23/24)** vs. 24-utility mean `9.85%` and neighboring **HPSEBL `3.03%`**. In Mar 2026, **66.4% (`32,333 / 48,716`)** of KPDCL's DTs remained unmetered.
+4. **Visual OCR catch on JERC SoP 2015:** DT replacement SLA is `24h` urban / `48h` rural / `60h` remote, penalty `₹150/day/consumer`, overall compliance target **`≥ 95%`** (Tesseract OCR misread as `93%`; corrected visually against the Gazette PDF).
+5. **Additional anomalies & gaps:** JPDCL Oct 2026 SAIFI/SAIDI values appear multiplied by consumer count (`2,872×` on `LAKHRI`); KPDCL FY24-25 Table 23 Q1–Q4 sum exceeds annual total by `+30.15 MU`; KPDCL Table 24 voltage-wise losses are blank; 3 JPDCL homepage audit/tariff PDF links return HTTP `404`.
+
+Full cited brief: [`reports/pilot_findings_jk_electricity.md`](reports/pilot_findings_jk_electricity.md)
+
+---
+
+## Scientific Evidence Model
+
+Every record belongs to one of six typed Pydantic classes stored in `data/evidence/`:
+- **`OBS`** (`observations.jsonl`, `103` records) — raw reported values verified against exact PDF page text (`span_ok` or `visual_verified`).
+- **`DS`** (`datasets.jsonl`, `5` Parquet datasets + `jk_energy.duckdb`) — versioned derived tables with SHA-256 & generator command.
+- **`CLM`** (`claims.jsonl`, `10` records) — falsifiable propositions with explicit `epistemic_status` (`verified` / `disputed` / etc.).
+- **`MOD`** (`models.jsonl`, `2` records) — formal accounting identities linked to executable unit tests.
+- **`ASM`** (`assumptions.jsonl`, `3` records) — explicit contested/untested premises attached to models/claims.
+- **`GAP`** (`gaps.jsonl`, `6` records) — typed missingness (`unrecorded`, `dead-end`, etc.) with next acquisition paths.
+
+---
+
+## Reproduce Locally
+
+```bash
+uv sync
+uv run pytest -v                              # schema, identity, referential-integrity & DuckDB tests
+uv run python scripts/verify_evidence.py      # SHA-256 + redirect-URL provenance check
+uv run python scripts/build_evidence_store.py # rebuild Parquet, DuckDB & evidence JSONL
+uv run python scripts/arm0_baseline.py        # zero-KOI BM25 baseline
+uv run python scripts/arm1_query.py           # Arch B query evaluation
+uv run python scripts/eval_harness.py         # side-by-side comparison + Arm 2 trigger check
+```
+
+Raw PDFs (`189 MB`) are excluded from git; every canonical URL and SHA-256 hash lives in [`data/manifest.jsonl`](data/manifest.jsonl). Re-acquire with `uv run python scripts/acquire.py --batch data/pilot_sources.json`.
+
+---
+
+## Reports & Artifacts
+
+- [`reports/pilot_findings_jk_electricity.md`](reports/pilot_findings_jk_electricity.md) — full public research brief with tables & citations
+- [`reports/architecture_decision_memo.md`](reports/architecture_decision_memo.md) — Arm 0 vs Arm 1 decision & Arm 2/Arch D triggers
+- [`reports/phase0_corpus_and_eval.md`](reports/phase0_corpus_and_eval.md) — frozen corpus & pre-registered eval lock
+- [`evals/jk_energy_pilot_v1.jsonl`](evals/jk_energy_pilot_v1.jsonl) — 36-question 5-stratum benchmark suite
+- [`evals/runs/comparison_arm0_vs_arm1.json`](evals/runs/comparison_arm0_vs_arm1.json) — machine-readable comparison report
