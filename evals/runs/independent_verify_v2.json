@@ -1,9 +1,9 @@
 {
   "independent_parser_check": {
-    "checked_via_pdfplumber": 60,
-    "matched": 60,
+    "checked_via_pdfplumber": 108,
+    "matched": 108,
     "match_rate": 1.0,
-    "skipped_ocr": 0,
+    "skipped_ocr": 15,
     "mismatches": []
   },
   "scope_aware_conflict_summary": {

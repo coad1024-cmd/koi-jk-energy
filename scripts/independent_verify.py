@@ -31,10 +31,13 @@ def _norm(s: str) -> str:
 
 def _extract_page_num(locator: str) -> int | None:
     m = re.search(r"page=(\d+)", locator or "")
-    return int(m.group(1)) if m else None
+    if m:
+        return int(m.group(1))
+    m2 = re.search(r"\bp\.(\d+)\b", locator or "")
+    return int(m2.group(1)) if m2 else None
 
 
-def cross_check_pdfplumber(sample_limit: int = 40) -> dict:
+def cross_check_pdfplumber(sample_limit: int = 200) -> dict:
     """Independently verify native-PDF observations via pdfplumber (separate parser from PyMuPDF)."""
     obs_list = [
         Observation.model_validate_json(l)
@@ -127,7 +130,7 @@ def main() -> None:
         for l in (EV_DIR / "observations.jsonl").read_text(encoding="utf-8").splitlines()
         if l.strip()
     ]
-    xchk = cross_check_pdfplumber(sample_limit=60)
+    xchk = cross_check_pdfplumber(sample_limit=200)
     conflicts = detect_scope_aware_conflicts(obs_list)
     by_class: dict[str, int] = {}
     for c in conflicts:
