@@ -1,0 +1,25 @@
+# Frozen inputs, interim dispositions and disagreements
+
+| Research input | Pinned commit and entry point |
+| --- | --- |
+| AGY investigation | [`b1b3ccf90f4d982c6eb870d38ec99cb5167adf2d`](https://github.com/coad1024-cmd/koi-jk-energy/tree/b1b3ccf90f4d982c6eb870d38ec99cb5167adf2d) |
+| Codex investigation | [`7410059d3ff96d7b58cb79513648f6f5a01279e1`](https://github.com/coad1024-cmd/koi-jk-energy/tree/7410059d3ff96d7b58cb79513648f6f5a01279e1/independent) |
+| AGY comparative review | [`7c9544c00404d05239947e3bad517b297a81f1bf`](https://github.com/coad1024-cmd/koi-jk-energy/blob/7c9544c00404d05239947e3bad517b297a81f1bf/comparative_review/agy_vs_codex_comparative_review.md), including `UD-01–UD-07` |
+| Codex comparative review and workstream base | [`f4268a6a791456e4fac147b7aefb7a2d953c5361`](../review/README.md), including [`D01–D12`](../review/DISAGREEMENTS.md) |
+
+The interim uses below apply to this workstream. Classifications and observations remain in their originating records. The provenance labels in the specifications distinguish physical laws, externally tested models, local reports, modelling assumptions and hypotheses. AGY IDs referenced below resolve against its pinned store. `CAT-CODEX-*`, `INV-CODEX-*` and `SRC-CODEX-*` resolve against the inherited independent catalogue. Use the existing store as a reference. Proposed specifications have no executable model verifier and therefore are described in Markdown without creating Architecture B `MathematicalModel` records.
+
+| Codex IDs | AGY cross-reference | Interim modelling use and unresolved evidence |
+| --- | --- | --- |
+| D01–D02 | UD-01 | Retain reported, capped and uncapped AT&C with scope and effective dates. AGY classifies the KPDCL parliamentary discrepancy as genuine, while Codex classifies it as apparent pending the return’s calculation and accounting scope. JPDCL’s difference has a different diagnostic since the audited collection efficiency is below the cap. Require the submitted worksheets and CEA ledger components to assign a rule. See `CLM-MOP-RS4148-CONFLICT` and `ATC-01–05`. |
+| D03 | Related accounting findings | Retain conflicting monthly, quarterly and circle figures. Treat the voltage-level allocation as unverified for physical loss calibration. Resolve with dated meters, circuit boundaries and original workbooks. See `ATC-06–09`. |
+| D04–D05 | UD-04 and UD-07 | Keep supplied energy, served MW and latent unrestricted demand separate. Require observed constraint states before a censored likelihood. Retain raw and corrected Hunt release versions and both metric variants. Keep the random-test winter subset descriptive pending a chronological holdout. See `DEM-01–07` and `DS-CODEX-hunt-release-audit`. |
+| D06 | UD-05 | Keep CEA, REC and CAG percentages with their denominator and scope. Preserve the historical CAG display of 44.50% and the count ratio rounded to 44.51%. Require a local risk set, repeat-event definitions and verified labels for hazard estimation. See `DT-01–06`. |
+| D07 | UD-02 | Carry the signed audit’s two metering counts. AGY favors the lower communicable count and an annex transcription explanation. Codex confirms incompatible printed values but leaves the cause and authority unresolved. Distinguish installed, commissioned, communicating and retrievable devices. Require dated exports and lineage. See `MON-01–03`. |
+| D08 | AGY performance-standard and reliability findings | Use the local 2023 JERC text as the starting scope, distinguishing guaranteed replacement, temporary restoration and aggregate performance measures. Verify operative amendments and transition orders before use. JPDCL feeder-row weights reproduce, with denominator, aggregation and export purpose unresolved. See `DT-07` and `MON-04–05`. |
+| D09 | UD-06 | Retain standard-based loading-guide and Roslan-type thermal alternatives. External temperature and condition studies supply benchmarks. Local loss and heat-run data, synchronized current and temperature, and diagnosed events are needed to connect ageing to failures. See `MOD-02–04`. |
+| D10 | Retrieval and extraction critiques | Keep parser/extraction and retrieval results scoped to those tasks. Signed-scan arithmetic, model verification, empirical validation and intervention causality require separate tests. See `MOD-05–06`. |
+| D11 | UD-02 and programme outcome gaps | Treat archive failures, MoU outcomes and AMI/SCADA joinability as acquisition questions. Access, retention and cadence must be confirmed by custodians before empirical model design is promoted. See `DAT-01, DAT-03`. |
+| D12 | UD-03–UD-04 | Preserve different operational priorities pending data access and decision-owner priorities. Audited costs, credible comparison policies and observable outcomes are needed for commercial value. The press-based repair benefit is a sensitivity illustration. See `DAT-02, OPP-01–02`. |
+
+[Codex evidence matrix](../review/EVIDENCE_MATRIX.md) · [AGY source manifest and evidence ledgers](https://github.com/coad1024-cmd/koi-jk-energy/tree/b1b3ccf90f4d982c6eb870d38ec99cb5167adf2d/data)
