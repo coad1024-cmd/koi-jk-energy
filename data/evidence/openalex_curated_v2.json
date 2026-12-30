@@ -1,0 +1,1300 @@
+[
+  {
+    "track": "jk_distribution_exact",
+    "srch_id": "SRCH-OA-13",
+    "openalex_id": "https://openalex.org/W4388787900",
+    "doi": "https://doi.org/10.1016/j.jclepro.2023.139799",
+    "title": "Simultaneous enhanced generation of reactive oxygen species and H2 over Pd-(Cu-s-Fe0) trimetal for bifunctional catalytic degradation of refractory combined pollutants",
+    "year": 2023,
+    "cited_by_count": 14,
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0959652623039574",
+    "venue": "Journal of Cleaner Production",
+    "authors": [
+      "Jing Yang",
+      "Yongming Ju",
+      "Fangfang Li",
+      "Shibo Yan",
+      "Yu Gong"
+    ],
+    "institutions": [
+      "Macau University of Science and Technology",
+      "Nanjing Institute of Environmental Sciences",
+      "National Observation and Research Station of Coastal Ecological Environments in Macao",
+      "South China Institute Of Environmental Sciences",
+      "Xiangtan University"
+    ]
+  },
+  {
+    "track": "jk_distribution_exact",
+    "srch_id": "SRCH-OA-13",
+    "openalex_id": "https://openalex.org/W7240251903",
+    "doi": "https://doi.org/10.1109/tdei.2026.3757810",
+    "title": "A Hybrid GRA-AHP Artificial Intelligence Framework for Assessing the Overall Health Index for Outdoor Power Transformers in Cold Climatic Environments",
+    "year": 2026,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE Transactions on Dielectrics and Electrical Insulation",
+    "authors": [
+      "Nasir Ul Islam Wani",
+      "Chilaka Ranga",
+      "Neeraj Gupta",
+      "Aluri Aiswarya"
+    ],
+    "institutions": [
+      "National Institute of Technology Raipur",
+      "National Institute of Technology Srinagar"
+    ]
+  },
+  {
+    "track": "jk_distribution_exact",
+    "srch_id": "SRCH-OA-13",
+    "openalex_id": "https://openalex.org/W2896757532",
+    "doi": "https://doi.org/10.26438/ijcse/v6i8.747751",
+    "title": "Rural Electrification Using Gram Jyoti Doot, Mobile, And Web-Based Application",
+    "year": 2018,
+    "cited_by_count": 0,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://ijcseonline.org/index.php/j/article/download/3230/3222",
+    "venue": "International Journal of Computer Sciences and Engineering",
+    "authors": [
+      "Bhawna Sharma",
+      "Akshay Sharma",
+      "Akash Rajput",
+      "Parnika Gupta",
+      "Rohit Dhiman"
+    ],
+    "institutions": []
+  },
+  {
+    "track": "jk_winter_demand_exact",
+    "srch_id": "SRCH-OA-14",
+    "openalex_id": "https://openalex.org/W4399041393",
+    "doi": "https://doi.org/10.1016/j.segan.2024.101436",
+    "title": "Mining latent patterns with multi-scale decomposition for electricity demand and price forecasting using modified deep graph convolutional neural networks",
+    "year": 2024,
+    "cited_by_count": 23,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Sustainable Energy, Grids and Networks",
+    "authors": [
+      "Keerti Rawal",
+      "Aijaz Ahmad"
+    ],
+    "institutions": [
+      "National Institute of Technology Srinagar"
+    ]
+  },
+  {
+    "track": "jk_winter_demand_exact",
+    "srch_id": "SRCH-OA-14",
+    "openalex_id": "https://openalex.org/W4404909988",
+    "doi": "https://doi.org/10.1016/j.prime.2024.100872",
+    "title": "Innovative solutions for sustainable space heating: Integrating solar air heaters and low-cost retrofitting windows for hilly region of Kashmir",
+    "year": 2024,
+    "cited_by_count": 7,
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S2772671124004492/pdf",
+    "venue": "e-Prime - Advances in Electrical Engineering Electronics and Energy",
+    "authors": [
+      "Ahmed Sharique Anees",
+      "Salman Ahmad",
+      "Rayes Ahmad Lone",
+      "Zahoor Ahmad Ganie"
+    ],
+    "institutions": [
+      "Islamic University of Science and Technology",
+      "Islamic University of Science and Technology, Kashmir"
+    ]
+  },
+  {
+    "track": "jk_winter_demand_exact",
+    "srch_id": "SRCH-OA-14",
+    "openalex_id": "https://openalex.org/W4406263163",
+    "doi": "https://doi.org/10.1109/iceee62185.2024.10779321",
+    "title": "Comparative Design Analysis of a 1 MW Islanded and Non-Islanded Floating Solar Power System at Mangla Hydro Reservoir",
+    "year": 2024,
+    "cited_by_count": 5,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "National Conference on Electrical and Electronics Engineering (ELECO)",
+    "authors": [
+      "Arshida Paramel",
+      "Geetika Aggarwal",
+      "Khursheed Sabeel",
+      "Huda Dawood"
+    ],
+    "institutions": [
+      "Teesside University"
+    ]
+  },
+  {
+    "track": "jk_winter_demand_exact",
+    "srch_id": "SRCH-OA-14",
+    "openalex_id": "https://openalex.org/W1975333864",
+    "doi": "https://doi.org/10.1080/01430750.2008.9675060",
+    "title": "Financial evaluation of different space heating options used in the Kashmir valley",
+    "year": 2008,
+    "cited_by_count": 4,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "International Journal of Ambient Energy",
+    "authors": [
+      "Hilal Ahmad Bhat",
+      "Seemin Rubab"
+    ],
+    "institutions": [
+      "National Institute of Technology Srinagar"
+    ]
+  },
+  {
+    "track": "jk_winter_demand_exact",
+    "srch_id": "SRCH-OA-14",
+    "openalex_id": "https://openalex.org/W2066545182",
+    "doi": "https://doi.org/10.1080/01430750.2009.9675798",
+    "title": "A study of domestic energy usage patterns in the Kashmir valley: pilot survey of households",
+    "year": 2009,
+    "cited_by_count": 3,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "International Journal of Ambient Energy",
+    "authors": [
+      "Hilal Ahmad Bhat",
+      "Seemin Rubab"
+    ],
+    "institutions": [
+      "National Institute of Technology Srinagar"
+    ]
+  },
+  {
+    "track": "jk_winter_demand_exact",
+    "srch_id": "SRCH-OA-14",
+    "openalex_id": "https://openalex.org/W426574648",
+    "doi": null,
+    "title": "Computation of Space Heating Energy Requirements and Comparative Analysis of Three Cold Desert Region of Jammu and Kashmir (India) : A Case Study for Solar System Designs",
+    "year": 2009,
+    "cited_by_count": 3,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Sabaku kenky\u016b/Sabaku kenkyu",
+    "authors": [
+      "Hilal Ahmad Bhat",
+      "Seemin Rubab",
+      "Syed Haneef Balkhi",
+      "Sanjay Kumar"
+    ],
+    "institutions": []
+  },
+  {
+    "track": "jk_winter_demand_exact",
+    "srch_id": "SRCH-OA-14",
+    "openalex_id": "https://openalex.org/W4362545041",
+    "doi": "https://doi.org/10.1109/piecon56912.2023.10085784",
+    "title": "Green Technology Based Space Heating Solutions for Cold Weather Condition: A Case Study of Kashmir Valley",
+    "year": 2023,
+    "cited_by_count": 2,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "International Conference on Power, Instrumentation, Energy and Control (PIECON)",
+    "authors": [
+      "Ahmed Sharique Anees",
+      "Salman Ahmad",
+      "Rayes Ahmad Lone"
+    ],
+    "institutions": [
+      "Islamic University of Science and Technology",
+      "Islamic University of Science and Technology, Kashmir"
+    ]
+  },
+  {
+    "track": "jk_winter_demand_exact",
+    "srch_id": "SRCH-OA-14",
+    "openalex_id": "https://openalex.org/W3152587651",
+    "doi": "https://doi.org/10.1007/978-981-33-4080-0_31",
+    "title": "Space Heating for Kashmir Valley: Issues, Challenges and Remedies",
+    "year": 2021,
+    "cited_by_count": 2,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Lecture Notes in Electrical Engineering",
+    "authors": [
+      "Ahmed Sharique Anees",
+      "Salman Ahmad",
+      "Zahoor Ahmad Ganie"
+    ],
+    "institutions": [
+      "Islamic University of Science and Technology",
+      "Islamic University of Science and Technology, Kashmir"
+    ]
+  },
+  {
+    "track": "jk_winter_demand_exact",
+    "srch_id": "SRCH-OA-14",
+    "openalex_id": "https://openalex.org/W4415934166",
+    "doi": "https://doi.org/10.1109/iacis65746.2025.11211287",
+    "title": "Hybrid Self-Attention-Long Short-Term Memory with GCNN for Electricity Demand Forecasting",
+    "year": 2025,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "International Conference on Intelligent Algorithms for Computational Intelligence Systems (IACIS)",
+    "authors": [
+      "E. G. Satish",
+      "Babu Rajendra Prasad",
+      "Taqy Aleobahaey",
+      "Diganta Sengupta",
+      "D. Gurupandi"
+    ],
+    "institutions": [
+      "Islamic University of Najaf",
+      "Nitte Meenakshi Institute of Technology",
+      "Vidyavardhaka College of Engineering"
+    ]
+  },
+  {
+    "track": "jk_winter_demand_exact",
+    "srch_id": "SRCH-OA-14",
+    "openalex_id": "https://openalex.org/W4411448424",
+    "doi": "https://doi.org/10.1201/9781003638377-9",
+    "title": "Application of Magnetotelluric (MT) for Geothermal Exploration",
+    "year": 2025,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "CRC Press eBooks",
+    "authors": [
+      "Om Prakash Mishra",
+      "D.C. Naskar"
+    ],
+    "institutions": []
+  },
+  {
+    "track": "jk_winter_demand_exact",
+    "srch_id": "SRCH-OA-14",
+    "openalex_id": "https://openalex.org/W4407677492",
+    "doi": "https://doi.org/10.1201/9781003606208-68",
+    "title": "Energy-efficient space heating systems using solar thermal collectors: A focus on Kashmir",
+    "year": 2025,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "CRC Press eBooks",
+    "authors": [
+      "Raja Owais Ahmad",
+      "Himani Goyal Sharma",
+      "Ilya Mikhaylov"
+    ],
+    "institutions": []
+  },
+  {
+    "track": "jk_winter_demand_exact",
+    "srch_id": "SRCH-OA-14",
+    "openalex_id": "https://openalex.org/W4285174823",
+    "doi": "https://doi.org/10.1007/978-981-16-8270-4_20",
+    "title": "Impact of Global Warming on Indian Electricity Demand",
+    "year": 2022,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Springer eBooks",
+    "authors": [
+      "Madhu Sharma",
+      "M. R. Ayyappadas",
+      "D. E. Dhinesh Raj"
+    ],
+    "institutions": [
+      "University of Petroleum and Energy Studies"
+    ]
+  },
+  {
+    "track": "dt_failure_survival",
+    "srch_id": "SRCH-OA-15",
+    "openalex_id": "https://openalex.org/W2125930110",
+    "doi": "https://doi.org/10.1109/tia.2005.858310",
+    "title": "Development of Probabilistic Models for Computing Optimal Distribution Substation Spare Transformers",
+    "year": 2005,
+    "cited_by_count": 60,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE Transactions on Industry Applications",
+    "authors": [
+      "A.A. Chowdhury",
+      "Don O. Koval"
+    ],
+    "institutions": [
+      "University of Alberta"
+    ]
+  },
+  {
+    "track": "dt_failure_survival",
+    "srch_id": "SRCH-OA-15",
+    "openalex_id": "https://openalex.org/W2173766461",
+    "doi": "https://doi.org/10.1109/61.400854",
+    "title": "Reduction in distribution transformer failure rates and nuisance outages using improved lightning protection concepts",
+    "year": 1995,
+    "cited_by_count": 41,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE Transactions on Power Delivery",
+    "authors": [
+      "C.W. Plummer",
+      "G.L. Goedde",
+      "E.L. Pettit",
+      "J.S. Godbee",
+      "M.G. Hennessey"
+    ],
+    "institutions": []
+  },
+  {
+    "track": "dt_failure_survival",
+    "srch_id": "SRCH-OA-15",
+    "openalex_id": "https://openalex.org/W2792318517",
+    "doi": "https://doi.org/10.1016/j.swevo.2018.01.007",
+    "title": "Multi objective evolutionary algorithm for designing energy efficient distribution transformers",
+    "year": 2018,
+    "cited_by_count": 33,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Swarm and Evolutionary Computation",
+    "authors": [
+      "Selvaraj Tamilselvi",
+      "S.S. Baskar",
+      "L. Anandapadmanaban",
+      "V. Karthikeyan",
+      "S. Rajasekar"
+    ],
+    "institutions": [
+      "Motilal Nehru National Institute of Technology",
+      "Sri Sivasubramaniya Nadar College of Engineering",
+      "Thiagarajar College of Engineering"
+    ]
+  },
+  {
+    "track": "dt_failure_survival",
+    "srch_id": "SRCH-OA-15",
+    "openalex_id": "https://openalex.org/W2323871988",
+    "doi": "https://doi.org/10.1109/tpwrd.2014.2335253",
+    "title": "Lightning Performance of Distribution Transformer Feeding GSM Base Station",
+    "year": 2014,
+    "cited_by_count": 30,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE Transactions on Power Delivery",
+    "authors": [
+      "Pantelis N. Mikropoulos",
+      "Thomas E. Tsovilis",
+      "Sotiria G. Koutoula"
+    ],
+    "institutions": [
+      "Aristotle University of Thessaloniki"
+    ]
+  },
+  {
+    "track": "dt_failure_survival",
+    "srch_id": "SRCH-OA-15",
+    "openalex_id": "https://openalex.org/W2567206029",
+    "doi": "https://doi.org/10.1109/61.25590",
+    "title": "Lightning protection of pole mounted transformers",
+    "year": 1989,
+    "cited_by_count": 26,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE Transactions on Power Delivery",
+    "authors": [
+      "Mat Darveniza",
+      "D.R. Mercer"
+    ],
+    "institutions": []
+  },
+  {
+    "track": "dt_failure_survival",
+    "srch_id": "SRCH-OA-15",
+    "openalex_id": "https://openalex.org/W4317931971",
+    "doi": "https://doi.org/10.3390/fi15020045",
+    "title": "Digitalization of Distribution Transformer Failure Probability Using Weibull Approach towards Digital Transformation of Power Distribution Systems",
+    "year": 2023,
+    "cited_by_count": 23,
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.mdpi.com/1999-5903/15/2/45/pdf?version=1674895841",
+    "venue": "Future Internet",
+    "authors": [
+      "A. M. Sakura R. H. Attanayake",
+      "R. M. Chandima Ratnayake"
+    ],
+    "institutions": [
+      "University of Stavanger"
+    ]
+  },
+  {
+    "track": "dt_failure_survival",
+    "srch_id": "SRCH-OA-15",
+    "openalex_id": "https://openalex.org/W4312082878",
+    "doi": "https://doi.org/10.1016/j.ress.2022.109043",
+    "title": "A restoration-clustering-decomposition learning framework for aging-related failure rate estimation of distribution transformers",
+    "year": 2022,
+    "cited_by_count": 23,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0951832022006585/pdf",
+    "venue": "Reliability Engineering & System Safety",
+    "authors": [
+      "Wei Huang",
+      "Changzheng Shao",
+      "Bo Hu",
+      "Weizhan Li",
+      "Yue Sun"
+    ],
+    "institutions": [
+      "Centre de Recherche sur les Risques et les Crises",
+      "China Yangtze Power Co., Ltd. (China)",
+      "Chongqing University",
+      "Kyung Hee University",
+      "Politecnico di Milano"
+    ]
+  },
+  {
+    "track": "dt_failure_survival",
+    "srch_id": "SRCH-OA-15",
+    "openalex_id": "https://openalex.org/W2080039818",
+    "doi": "https://doi.org/10.1109/t-pas.1977.32488",
+    "title": "Gas Bubbles In Distribution Transformers",
+    "year": 1977,
+    "cited_by_count": 22,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE Transactions on Power Apparatus and Systems",
+    "authors": [
+      "G.H. Kaufmann"
+    ],
+    "institutions": [
+      "General Electric (United States)"
+    ]
+  },
+  {
+    "track": "dt_failure_survival",
+    "srch_id": "SRCH-OA-15",
+    "openalex_id": "https://openalex.org/W2007490642",
+    "doi": "https://doi.org/10.1109/61.131148",
+    "title": "Lightning-caused distribution transformer outages on a Florida distribution system",
+    "year": 1991,
+    "cited_by_count": 21,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE Transactions on Power Delivery",
+    "authors": [
+      "Dee E. Parrish"
+    ],
+    "institutions": [
+      "CH2M (United States)"
+    ]
+  },
+  {
+    "track": "dt_failure_survival",
+    "srch_id": "SRCH-OA-15",
+    "openalex_id": "https://openalex.org/W2147109396",
+    "doi": "https://doi.org/10.1109/rams.2003.1182043",
+    "title": "Failure analysis and replacement strategies of distribution transformers using proportional hazard modeling",
+    "year": 2003,
+    "cited_by_count": 18,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Annual Reliability and Maintainability Symposium (RAMS)",
+    "authors": [
+      "P.V.N. Prasad",
+      "K.R.M. Rao"
+    ],
+    "institutions": [
+      "Osmania University"
+    ]
+  },
+  {
+    "track": "dt_failure_survival",
+    "srch_id": "SRCH-OA-15",
+    "openalex_id": "https://openalex.org/W4392370759",
+    "doi": "https://doi.org/10.18280/jesa.570128",
+    "title": "A Solution to Investigate Uncertainties in Reliability Analysis of Distribution System Based on Fuzzy Logic Method",
+    "year": 2024,
+    "cited_by_count": 17,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://iieta.org/download/file/fid/123697",
+    "venue": "Journal Europ\u00e9en des Syst\u00e8mes Automatis\u00e9s",
+    "authors": [
+      "Giulio Lorenzini",
+      "Mehrdad Ahmadi Kamarposhti",
+      "Mohammad A. Kanan",
+      "Ahmed Solyman",
+      "Mohammad Hafez Ahmed"
+    ],
+    "institutions": [
+      "Dhofar University",
+      "Glasgow Caledonian University",
+      "INTI International University",
+      "Islamic Azad University",
+      "University of Business and Technology"
+    ]
+  },
+  {
+    "track": "dt_failure_survival",
+    "srch_id": "SRCH-OA-15",
+    "openalex_id": "https://openalex.org/W2905904941",
+    "doi": "https://doi.org/10.1109/ei2.2018.8581984",
+    "title": "Analysis of Heavy Load and Overload Distribution Transformer in Regional Power Grid",
+    "year": 2018,
+    "cited_by_count": 17,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE Conference on Energy Internet and Energy System Integration (EI2)",
+    "authors": [
+      "Defu Cai",
+      "Wenna Wang",
+      "Xianiun Ma",
+      "Min Xu",
+      "Zhenting He"
+    ],
+    "institutions": [
+      "State Grid Corporation of China (China)",
+      "State Grid Hubei Electric Power Company Electric Power Research Institute"
+    ]
+  },
+  {
+    "track": "cold_climate_hi_exact",
+    "srch_id": "SRCH-OA-16",
+    "openalex_id": "https://openalex.org/W2184257306",
+    "doi": null,
+    "title": "Transformer health assessment and techno-economic end of life evaluation",
+    "year": 2011,
+    "cited_by_count": 11,
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://uwspace.uwaterloo.ca/bitstreams/98096e35-e5a6-4681-b4f8-758f04b909c3/download",
+    "venue": "UWSpace (University of Waterloo)",
+    "authors": [
+      "Ahmed Elsayed Bayoumy Abu Elanien"
+    ],
+    "institutions": [
+      "University of Waterloo"
+    ]
+  },
+  {
+    "track": "cold_climate_hi_exact",
+    "srch_id": "SRCH-OA-16",
+    "openalex_id": "https://openalex.org/W2995819151",
+    "doi": null,
+    "title": "Substitui\u00e7\u00e3o de transformadores de pot\u00eancia em subesta\u00e7\u00f5es de energia: uma estrat\u00e9gia global",
+    "year": 2019,
+    "cited_by_count": 5,
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "http://repositorio.ufsm.br/handle/1/19151",
+    "venue": "Manancial - Reposit\u00f3rio Digital da UFSM (Universidade Federal de Santa Maria)",
+    "authors": [
+      "Dion Lenon Prediger Feil"
+    ],
+    "institutions": [
+      "Universidade Federal de Santa Maria"
+    ]
+  },
+  {
+    "track": "cold_climate_hi_exact",
+    "srch_id": "SRCH-OA-16",
+    "openalex_id": "https://openalex.org/W7118625621",
+    "doi": "https://doi.org/10.1016/j.jastp.2026.106730",
+    "title": "Long-term air quality forecasting in Korba, India (2025\u20132047): A hybrid model using 44-year satellite data",
+    "year": 2026,
+    "cited_by_count": 1,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Journal of Atmospheric and Solar-Terrestrial Physics",
+    "authors": [
+      "Abhimanyu Kumar Gond",
+      "Aarif Jamal",
+      "Tarun Verma"
+    ],
+    "institutions": [
+      "Indian Institute of Technology BHU"
+    ]
+  },
+  {
+    "track": "cold_climate_hi_exact",
+    "srch_id": "SRCH-OA-16",
+    "openalex_id": "https://openalex.org/W7226017414",
+    "doi": "https://doi.org/10.1109/icces70397.2026.11762700",
+    "title": "Intelligent Grid Network for Transformer Health Monitoring, Life Prediction, and Environmental-Risk-Aware Maintenance using Edge AI and LoRa Telemetry",
+    "year": 2026,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "International Conference on Communication and Electronics Systems (ICCES)",
+    "authors": [
+      "R. Dhivya",
+      "Nandha Kumar S",
+      "Sathyaseelan K",
+      "Sasikumar S"
+    ],
+    "institutions": [
+      "M. Kumarasamy College of Engineering"
+    ]
+  },
+  {
+    "track": "cold_climate_hi_exact",
+    "srch_id": "SRCH-OA-16",
+    "openalex_id": "https://openalex.org/W7214791727",
+    "doi": "https://doi.org/10.1016/j.compeleceng.2026.111570",
+    "title": "An interpretable fuzzy inference framework for transformer health assessment and remaining useful life estimation",
+    "year": 2026,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Computers & Electrical Engineering",
+    "authors": [
+      "\u00d6nder C\u0131velek"
+    ],
+    "institutions": [
+      "Karadeniz Technical University"
+    ]
+  },
+  {
+    "track": "cold_climate_hi_exact",
+    "srch_id": "SRCH-OA-16",
+    "openalex_id": "https://openalex.org/W7211970106",
+    "doi": "https://doi.org/10.2139/ssrn.7411425",
+    "title": "Mitigating the Cold-Start Problem in Digital Phenotyping: Idiographic Calibration of Deep Learning Models for Continuous Mental Health Index (MHI) Prediction",
+    "year": 2026,
+    "cited_by_count": 0,
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://papers.ssrn.com/sol3/Delivery.cfm/1699302b-9fbd-4435-8eeb-2533efff9e63-MECA.pdf?abstractid=7411425&mirid=1",
+    "venue": "SSRN Electronic Journal",
+    "authors": [
+      "Desy Iba Ricoida",
+      "Retno Aulia Vinarti",
+      "Ahmad Muklason",
+      "Djoko Purwanto"
+    ],
+    "institutions": [
+      "Institut Teknologi Sepuluh Nopember"
+    ]
+  },
+  {
+    "track": "cold_climate_hi_exact",
+    "srch_id": "SRCH-OA-16",
+    "openalex_id": "https://openalex.org/W7240251903",
+    "doi": "https://doi.org/10.1109/tdei.2026.3757810",
+    "title": "A Hybrid GRA-AHP Artificial Intelligence Framework for Assessing the Overall Health Index for Outdoor Power Transformers in Cold Climatic Environments",
+    "year": 2026,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE Transactions on Dielectrics and Electrical Insulation",
+    "authors": [
+      "Nasir Ul Islam Wani",
+      "Chilaka Ranga",
+      "Neeraj Gupta",
+      "Aluri Aiswarya"
+    ],
+    "institutions": [
+      "National Institute of Technology Raipur",
+      "National Institute of Technology Srinagar"
+    ]
+  },
+  {
+    "track": "cold_climate_hi_exact",
+    "srch_id": "SRCH-OA-16",
+    "openalex_id": "https://openalex.org/W4415214393",
+    "doi": "https://doi.org/10.1784/insi.2025.67.10.620",
+    "title": "Adaptive fuzzy logic expert system for predictive maintenance of transformers installed in cold climatic conditions",
+    "year": 2025,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Insight - Non-Destructive Testing and Condition Monitoring",
+    "authors": [
+      "Nasir Ul Islam Wani",
+      "Chilaka Ranga",
+      "N Gupta"
+    ],
+    "institutions": [
+      "National Institute of Technology Raipur",
+      "National Institute of Technology Srinagar"
+    ]
+  },
+  {
+    "track": "cold_climate_hi_exact",
+    "srch_id": "SRCH-OA-16",
+    "openalex_id": "https://openalex.org/W4414704650",
+    "doi": "https://doi.org/10.32657/10356/202031",
+    "title": "Power asset health condition assessment and corresponding maintenance",
+    "year": 2025,
+    "cited_by_count": 0,
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://dr.ntu.edu.sg/bitstreams/eab252fd-3cd8-45b2-b748-467c2dd5cbfa/download",
+    "venue": "DR-NTU (Nanyang Technological University)",
+    "authors": [
+      "Lingfeng Luo"
+    ],
+    "institutions": [
+      "Nanyang Technological University"
+    ]
+  },
+  {
+    "track": "iec_ieee_thermal_cold",
+    "srch_id": "SRCH-OA-17",
+    "openalex_id": "https://openalex.org/W2171567616",
+    "doi": "https://doi.org/10.1109/mei.2004.1283259",
+    "title": "Risk assessment using transformer loss of life data",
+    "year": 2004,
+    "cited_by_count": 41,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE Electrical Insulation Magazine",
+    "authors": [
+      "Tony Weekes",
+      "Tom Molinski",
+      "Xin Li",
+      "Glenn W. Swift"
+    ],
+    "institutions": [
+      "Manitoba Hydro"
+    ]
+  },
+  {
+    "track": "iec_ieee_thermal_cold",
+    "srch_id": "SRCH-OA-17",
+    "openalex_id": "https://openalex.org/W2789450790",
+    "doi": "https://doi.org/10.1049/iet-gtd.2017.1334",
+    "title": "Thermal aging test for transformer oil\u2013paper insulation under over\u2010load condition temperature",
+    "year": 2018,
+    "cited_by_count": 33,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IET Generation, Transmission & Distribution",
+    "authors": [
+      "Li Jun Yang",
+      "Weidong Sun",
+      "Sihang Gao",
+      "Jian Hao"
+    ],
+    "institutions": [
+      "Chongqing University"
+    ]
+  },
+  {
+    "track": "iec_ieee_thermal_cold",
+    "srch_id": "SRCH-OA-17",
+    "openalex_id": "https://openalex.org/W2767497041",
+    "doi": "https://doi.org/10.3390/en10111843",
+    "title": "A Simplified Top-Oil Temperature Model for Transformers Based on the Pathway of Energy Transfer Concept and the Thermal-Electrical Analogy",
+    "year": 2017,
+    "cited_by_count": 27,
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.mdpi.com/1996-1073/10/11/1843/pdf?version=1510400661",
+    "venue": "Energies",
+    "authors": [
+      "Muhammad Hakirin Roslan",
+      "Norhafiz B. Azis",
+      "Mohd Zainal Abidin Ab Kadir",
+      "Jasronita Jasni",
+      "Zulkifli Ibrahim"
+    ],
+    "institutions": [
+      "Institut Nanosains dan Nanoteknologi",
+      "National Defence University of Malaysia",
+      "Universiti Putra Malaysia",
+      "Universiti Teknikal Malaysia Melaka"
+    ]
+  },
+  {
+    "track": "iec_ieee_thermal_cold",
+    "srch_id": "SRCH-OA-17",
+    "openalex_id": "https://openalex.org/W4205325785",
+    "doi": "https://doi.org/10.1049/icp.2021.1919",
+    "title": "Expanding EV Charging Capacity in Distribution Networks: A Case Study for Charging EVs at Work",
+    "year": 2021,
+    "cited_by_count": 17,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IET Conference Proceedings",
+    "authors": [
+      "Olayiwola M. Alatise",
+      "Anton Karlsson",
+      "Arkadeep Deb",
+      "Rong\u2010Ching Wu",
+      "Jose Angel Ortiz Gonzalez"
+    ],
+    "institutions": [
+      "University of Warwick"
+    ]
+  },
+  {
+    "track": "iec_ieee_thermal_cold",
+    "srch_id": "SRCH-OA-17",
+    "openalex_id": "https://openalex.org/W4312035997",
+    "doi": "https://doi.org/10.1109/ceidp55452.2022.9985327",
+    "title": "Impact of Insulation Degradation on the Thermal and Moisture Models of Oil Filled Power Transformers",
+    "year": 2022,
+    "cited_by_count": 8,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE Conference on Electrical Insulation and Dielectric Phenomena (CEIDP)",
+    "authors": [
+      "Ghada Gmati",
+      "Patrick Picher",
+      "Oscar Henry Arroyo-Fern\u00e0ndez",
+      "Issouf Fofana",
+      "Djamal Reba\u00efne"
+    ],
+    "institutions": [
+      "Institut de recherche d'Hydro-Qu\u00e9bec",
+      "Universit\u00e9 du Qu\u00e9bec \u00e0 Chicoutimi"
+    ]
+  },
+  {
+    "track": "iec_ieee_thermal_cold",
+    "srch_id": "SRCH-OA-17",
+    "openalex_id": "https://openalex.org/W2945292523",
+    "doi": "https://doi.org/10.1109/icees.2019.8719319",
+    "title": "Aging performance of Natural Ester Impregnated Nomex Paper Insulation",
+    "year": 2019,
+    "cited_by_count": 8,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "International Conference on Electrical Energy Systems (ICEES)",
+    "authors": [
+      "V. Sivaramalakshmi",
+      "M. Ravindran",
+      "M. Willjuice Iruthayarajan",
+      "M. Bakrutheen"
+    ],
+    "institutions": [
+      "National Engineering College"
+    ]
+  },
+  {
+    "track": "iec_ieee_thermal_cold",
+    "srch_id": "SRCH-OA-17",
+    "openalex_id": "https://openalex.org/W4406138090",
+    "doi": "https://doi.org/10.1109/esars-itec60450.2024.10819931",
+    "title": "Impact Assessment of Electric Vehicles Charging on the Loss of Life of Distribution Transformers",
+    "year": 2024,
+    "cited_by_count": 3,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE International Conference on Electrical Systems for Aircraft, Railway, Ship Propulsion and Road Vehicles & International Transportation Electrification Conference (ESARS-ITEC)",
+    "authors": [
+      "Rasmane Bande",
+      "David Toquica",
+      "Sousso K\u00e9louwani",
+      "Kodjo Agbossou",
+      "Follivi Kloutse Ayevide"
+    ],
+    "institutions": [
+      "Hydro-Qu\u00e9bec",
+      "Institut de recherche d'Hydro-Qu\u00e9bec",
+      "Universit\u00e9 du Qu\u00e9bec \u00e0 Trois-Rivi\u00e8res"
+    ]
+  },
+  {
+    "track": "iec_ieee_thermal_cold",
+    "srch_id": "SRCH-OA-17",
+    "openalex_id": "https://openalex.org/W3138194567",
+    "doi": "https://doi.org/10.1109/isgt49243.2021.9372154",
+    "title": "On Ambient Temperature of Transformer Substations in Desert Climates",
+    "year": 2021,
+    "cited_by_count": 3,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT)",
+    "authors": [
+      "Javier Hernandez Fernandez",
+      "Bo Wang",
+      "Ahmed Mohamed Massoud",
+      "Salem Talib",
+      "Mazher Shhaab"
+    ],
+    "institutions": [
+      "Hamad bin Khalifa University",
+      "Iberdrola (Qatar)",
+      "Qatar University"
+    ]
+  },
+  {
+    "track": "iec_ieee_thermal_cold",
+    "srch_id": "SRCH-OA-17",
+    "openalex_id": "https://openalex.org/W7204807532",
+    "doi": "https://doi.org/10.1109/access.2026.3729126",
+    "title": "Study of Transformer Insulation Life Under Distributed Generation Insertion and Harmonic Distortions: Technical, Economic, and Environmental Assessment",
+    "year": 2026,
+    "cited_by_count": 2,
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.1109/access.2026.3729126",
+    "venue": "IEEE Access",
+    "authors": [
+      "F\u00e1bio de Oliveira Carvalho",
+      "Andr\u00e9 Gifalli",
+      "Andre Nunes De Souza",
+      "Welson Bassi"
+    ],
+    "institutions": [
+      "Federal Institute of S\u00e3o Paulo",
+      "Universidade Estadual Paulista (Unesp)",
+      "Universidade Federal do Par\u00e1",
+      "Universidade de Mar\u00edlia",
+      "Universidade de S\u00e3o Paulo"
+    ]
+  },
+  {
+    "track": "iec_ieee_thermal_cold",
+    "srch_id": "SRCH-OA-17",
+    "openalex_id": "https://openalex.org/W4417169121",
+    "doi": "https://doi.org/10.1109/naps66256.2025.11272217",
+    "title": "Enhancing Flexible Solar Interconnection Capacity via Dynamic Transformer Rating",
+    "year": 2025,
+    "cited_by_count": 2,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "North American Power Symposium (NAPS)",
+    "authors": [
+      "Md Shakil Anwar",
+      "Yazhou \u201cLeo\u201d Jiang"
+    ],
+    "institutions": [
+      "Clarkson University"
+    ]
+  },
+  {
+    "track": "iec_ieee_thermal_cold",
+    "srch_id": "SRCH-OA-17",
+    "openalex_id": "https://openalex.org/W7203893821",
+    "doi": "https://doi.org/10.1109/icpies69888.2026.11650987",
+    "title": "A Physics-Informed Neural Network Framework for Transformer Insulation Aging Assessment Under Load Fluctuations",
+    "year": 2026,
+    "cited_by_count": 1,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "IEEE International Conference on Power and Integrated Energy Systems (ICPIES)",
+    "authors": [
+      "Yu Lu",
+      "Shengwen Shu",
+      "Guobin Wang",
+      "Xiaolin Xu",
+      "Jinglan Zeng"
+    ],
+    "institutions": [
+      "Fuzhou University",
+      "State Grid Fujian Electric Power Company (China)"
+    ]
+  },
+  {
+    "track": "iec_ieee_thermal_cold",
+    "srch_id": "SRCH-OA-17",
+    "openalex_id": "https://openalex.org/W4417405171",
+    "doi": "https://doi.org/10.1109/icvee66651.2025.11281438",
+    "title": "Modeling the Impact of Photovoltaic Penetration on Load Curve Dynamics for Distribution Transformer Lifetime Estimation",
+    "year": 2025,
+    "cited_by_count": 1,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "International Conference on Vocational Education and Electrical Engineering (ICVEE)",
+    "authors": [
+      "Rohmanita Duanaputri",
+      "Rahman Azis Prasojo",
+      "Khusnul Islamia",
+      "Muhammad Fahmi Hakim",
+      "Hanifiyah Darna Fidya Amaral"
+    ],
+    "institutions": [
+      "Politeknik Negeri Malang"
+    ]
+  },
+  {
+    "track": "curtailment_unrestricted",
+    "srch_id": "SRCH-OA-18",
+    "openalex_id": "https://openalex.org/W2144188763",
+    "doi": "https://doi.org/10.1017/s0003055413000014",
+    "title": "How Censorship in China Allows Government Criticism but Silences Collective Expression",
+    "year": 2013,
+    "cited_by_count": 2979,
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://dash.harvard.edu/bitstreams/7312037c-af3b-6bd4-e053-0100007fdf3b/download",
+    "venue": "American Political Science Review",
+    "authors": [
+      "Gary King",
+      "Jennifer Pan",
+      "Molly Roberts"
+    ],
+    "institutions": [
+      "Harvard University"
+    ]
+  },
+  {
+    "track": "curtailment_unrestricted",
+    "srch_id": "SRCH-OA-18",
+    "openalex_id": "https://openalex.org/W2118878320",
+    "doi": "https://doi.org/10.1093/biostatistics/kxn013",
+    "title": "Case series analysis for censored, perturbed, or curtailed post-event exposures",
+    "year": 2008,
+    "cited_by_count": 195,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Biostatistics",
+    "authors": [
+      "Paddy Farrington",
+      "Heather Whitaker",
+      "Mounia N. Hocine"
+    ],
+    "institutions": [
+      "The Open University"
+    ]
+  },
+  {
+    "track": "curtailment_unrestricted",
+    "srch_id": "SRCH-OA-18",
+    "openalex_id": "https://openalex.org/W2121176525",
+    "doi": "https://doi.org/10.1177/0276146705281094",
+    "title": "Vulnerability in the Marketplace: Concepts, Caveats, and Possible Solutions",
+    "year": 2005,
+    "cited_by_count": 133,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Journal of Macromarketing",
+    "authors": [
+      "Debra Jones Ringold"
+    ],
+    "institutions": [
+      "Willamette University"
+    ]
+  },
+  {
+    "track": "curtailment_unrestricted",
+    "srch_id": "SRCH-OA-18",
+    "openalex_id": "https://openalex.org/W1988527244",
+    "doi": "https://doi.org/10.1080/00036840500214322",
+    "title": "Zero observations and gender differences in cigarette consumption",
+    "year": 2005,
+    "cited_by_count": 100,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Applied Economics",
+    "authors": [
+      "Steven T. Yen"
+    ],
+    "institutions": []
+  },
+  {
+    "track": "curtailment_unrestricted",
+    "srch_id": "SRCH-OA-18",
+    "openalex_id": "https://openalex.org/W2792612761",
+    "doi": "https://doi.org/10.1093/ije/dyy013",
+    "title": "Data maturity and follow-up in time-to-event analyses",
+    "year": 2018,
+    "cited_by_count": 84,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "International Journal of Epidemiology",
+    "authors": [
+      "Val J Gebski",
+      "Val\u00e9rie Gar\u00e8s",
+      "Emma Gibbs",
+      "Karen Byth"
+    ],
+    "institutions": [
+      "National Health and Medical Research Council",
+      "The University of Sydney"
+    ]
+  },
+  {
+    "track": "curtailment_unrestricted",
+    "srch_id": "SRCH-OA-18",
+    "openalex_id": "https://openalex.org/W1830741683",
+    "doi": "https://doi.org/10.48550/arxiv.1307.1144",
+    "title": "The Anatomy of Web Censorship in Pakistan",
+    "year": 2013,
+    "cited_by_count": 72,
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://arxiv.org/pdf/1307.1144",
+    "venue": "arXiv",
+    "authors": [
+      "Zubair Nabi"
+    ],
+    "institutions": [
+      "Information Technology University"
+    ]
+  },
+  {
+    "track": "curtailment_unrestricted",
+    "srch_id": "SRCH-OA-18",
+    "openalex_id": "https://openalex.org/W333177081",
+    "doi": "https://doi.org/10.31274/rtd-180813-14137",
+    "title": "Estimation of the parameters of a population from a multi-censored sample",
+    "year": 1956,
+    "cited_by_count": 68,
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://dr.lib.iastate.edu/server/api/core/bitstreams/83d01fb2-31dc-47ee-ad20-4fc0af263b2f/content",
+    "venue": "Iowa State University Digital Repository (Iowa State University)",
+    "authors": [
+      "G. Ronald Herd"
+    ],
+    "institutions": [
+      "Iowa State University"
+    ]
+  },
+  {
+    "track": "curtailment_unrestricted",
+    "srch_id": "SRCH-OA-18",
+    "openalex_id": "https://openalex.org/W2119328379",
+    "doi": "https://doi.org/10.2307/2288440",
+    "title": "Acceptance Sampling in Quality Control.",
+    "year": 1984,
+    "cited_by_count": 53,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Journal of the American Statistical Association",
+    "authors": [
+      "Syed N. U. A. Kirmani",
+      "Edward G. Schilling"
+    ],
+    "institutions": [
+      "Corning (United States)"
+    ]
+  },
+  {
+    "track": "curtailment_unrestricted",
+    "srch_id": "SRCH-OA-18",
+    "openalex_id": "https://openalex.org/W2889623421",
+    "doi": null,
+    "title": "Authoritarian Practices in the Digital Age| Transforming Threats to Power: The International Politics of Authoritarian Internet Control in Iran",
+    "year": 2018,
+    "cited_by_count": 44,
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://ijoc.org/index.php/ijoc/article/download/8544/2462",
+    "venue": "International journal of communication",
+    "authors": [
+      "Marcus Michaelsen"
+    ],
+    "institutions": [
+      "University of Amsterdam"
+    ]
+  },
+  {
+    "track": "curtailment_unrestricted",
+    "srch_id": "SRCH-OA-18",
+    "openalex_id": "https://openalex.org/W3122847979",
+    "doi": "https://doi.org/10.2139/ssrn.3214572",
+    "title": "Regulating Bot Speech",
+    "year": 2018,
+    "cited_by_count": 44,
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://doi.org/10.2139/ssrn.3214572",
+    "venue": "SSRN Electronic Journal",
+    "authors": [
+      "Madeline Lamo",
+      "Ryan Calo"
+    ],
+    "institutions": [
+      "Stanford University",
+      "University of Washington",
+      "Yale University"
+    ]
+  },
+  {
+    "track": "curtailment_unrestricted",
+    "srch_id": "SRCH-OA-18",
+    "openalex_id": "https://openalex.org/W4361224167",
+    "doi": "https://doi.org/10.1016/j.energy.2023.127351",
+    "title": "Determinants of electricity consumption from decentralized solar PV mini-grids in rural East Africa: An econometric analysis",
+    "year": 2023,
+    "cited_by_count": 40,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1016/j.energy.2023.127351",
+    "venue": "Energy",
+    "authors": [
+      "Yibeltal T. Wassie",
+      "Erik O. Ahlgren"
+    ],
+    "institutions": [
+      "Chalmers University of Technology"
+    ]
+  },
+  {
+    "track": "curtailment_unrestricted",
+    "srch_id": "SRCH-OA-18",
+    "openalex_id": "https://openalex.org/W2057120188",
+    "doi": "https://doi.org/10.1002/sim.4120",
+    "title": "A modified self\u2010controlled case series method to examine association between multidose vaccinations and death",
+    "year": 2010,
+    "cited_by_count": 39,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "venue": "Statistics in Medicine",
+    "authors": [
+      "Ronny Kuhnert",
+      "Hartmut Hecker",
+      "Christina Poethko\u2010M\u00fcller",
+      "Martin Schlaud",
+      "Mechtild M. Vennemann"
+    ],
+    "institutions": [
+      "Medizinische Hochschule Hannover",
+      "Robert Koch Institute",
+      "The Open University",
+      "University of M\u00fcnster"
+    ]
+  }
+]

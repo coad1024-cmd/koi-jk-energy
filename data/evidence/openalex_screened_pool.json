@@ -1,0 +1,3763 @@
+[
+  {
+    "id": "https://openalex.org/W7127103936",
+    "doi": "https://doi.org/10.5281/zenodo.18454715",
+    "title": "Comparative Analysis of Uttarakhand Power Corporation Limited (UPCL) with Other Northern India Distribution Companies (DISCOMs)",
+    "year": 2026,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://zenodo.org/records/18454716/files/IJSRED-V9I1P42.pdf",
+    "source": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      "Varsha Gupta Ms. Shruti Pasricha"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7240251903",
+    "doi": "https://doi.org/10.1109/tdei.2026.3757810",
+    "title": "A Hybrid GRA-AHP Artificial Intelligence Framework for Assessing the Overall Health Index for Outdoor Power Transformers in Cold Climatic Environments",
+    "year": 2026,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Transactions on Dielectrics and Electrical Insulation",
+    "authors": [
+      "Nasir Ul Islam Wani",
+      "Chilaka Ranga",
+      "Neeraj Gupta",
+      "Aluri Aiswarya"
+    ],
+    "institutions": [
+      "National Institute of Technology Raipur",
+      "National Institute of Technology Srinagar"
+    ],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4388787900",
+    "doi": "https://doi.org/10.1016/j.jclepro.2023.139799",
+    "title": "Simultaneous enhanced generation of reactive oxygen species and H2 over Pd-(Cu-s-Fe0) trimetal for bifunctional catalytic degradation of refractory combined pollutants",
+    "year": 2023,
+    "cited_by_count": 14,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0959652623039574",
+    "source": "Journal of Cleaner Production",
+    "authors": [
+      "Jing Yang",
+      "Yongming Ju",
+      "Fangfang Li",
+      "Shibo Yan",
+      "Yu Gong"
+    ],
+    "institutions": [
+      "Macau University of Science and Technology",
+      "Nanjing Institute of Environmental Sciences",
+      "National Observation and Research Station of Coastal Ecological Environments in Macao",
+      "South China Institute Of Environmental Sciences",
+      "Xiangtan University"
+    ],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7254439354",
+    "doi": "https://doi.org/10.21203/rs.3.rs-12216936/v1",
+    "title": "Benchmarking Distribution Transformer Failure Rates in India: A Secondary-Data Analysis with Implications for Reliability Improvement",
+    "year": 2026,
+    "cited_by_count": 0,
+    "type": "preprint",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://www.researchsquare.com/article/rs-12216936/v1.pdf?c=1798182495000",
+    "source": "Research Square",
+    "authors": [
+      "Maina Gam"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_distribution",
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7161715422",
+    "doi": "https://doi.org/10.5281/zenodo.20287723",
+    "title": "A Hybrid K-Means-LSTM-XGBoost Framework for Low False-Positive Electricity Theft Detection in Power Distribution Networks",
+    "year": 2026,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://zenodo.org/records/20287724/files/Energy_Theft_Detection_in_Power_Distribution_Networks.pdf",
+    "source": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      "Rohit Anil Nawale",
+      "Pritish P. Bisne",
+      "Sameer L. Karpe",
+      "Ratnesh A. Patil",
+      "Bhavesh A. Manekar"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2122871577",
+    "doi": "https://doi.org/10.1074/jbc.m206924200",
+    "title": "Escherichia coli Glutamyl-tRNA Reductase. Trapping the thioester intermediate",
+    "year": 2002,
+    "cited_by_count": 69,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://www.jbc.org/article/S0021925819331047/pdf",
+    "source": "Journal of Biological Chemistry",
+    "authors": [
+      "Stefan Schauer",
+      "Shalini Chaturvedi",
+      "Lennart Randau",
+      "J\u00fcrgen Moser",
+      "Makoto Kitabatake"
+    ],
+    "institutions": [
+      "Helmholtz Centre for Infection Research",
+      "Kyoto University",
+      "Technische Universit\u00e4t Braunschweig",
+      "Yale University"
+    ],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W819528532",
+    "doi": null,
+    "title": "ADDITION TO COORDINATED ISOCYANIDES: STRUCTURAL STUDIES",
+    "year": 1972,
+    "cited_by_count": 0,
+    "type": "dissertation",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://repository.arizona.edu/bitstreams/8cb3c8f6-8a41-4026-a803-6cb3e56d6825/download",
+    "source": "UA Campus Repository (The University of Arizona)",
+    "authors": [
+      "William M. Butler"
+    ],
+    "institutions": [
+      "University of Arizona"
+    ],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7254845612",
+    "doi": "https://doi.org/10.62823/ijgrit.9829",
+    "title": "Reassessing Asset Quality in Indian Commercial Banks: Convergence or Compression?",
+    "year": 2026,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://cag.gov.in/webroot/uploads/download_audit_report/2020/Report-No.-1-of-2020_PSUs_2017-18_JK-05f92d99df0c7e9.54012703.pdf",
+    "source": "International Journal of Global Research Innovations & Technology (IJGRIT)",
+    "authors": [
+      "Jigyasa Sharma",
+      "Arvind Kumar"
+    ],
+    "institutions": [
+      "University of Delhi",
+      "University of Lucknow"
+    ],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4379056744",
+    "doi": "https://doi.org/10.1039/d3nj01000g",
+    "title": "A linear free-energy relationship for the prediction of metal ion complexing properties in hybrid carbon-based scavengers",
+    "year": 2023,
+    "cited_by_count": 7,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://pubs.rsc.org/en/content/articlepdf/2023/nj/d3nj01000g",
+    "source": "New Journal of Chemistry",
+    "authors": [
+      "Antonio Pe\u00f1as",
+      "Rub\u00e9n Cruz-S\u00e1nchez",
+      "Celeste Garc\u00eda-Gallar\u00edn",
+      "Manuel J. P\u00e9rez-Mendoza",
+      "Rafael L\u00f3pez-Garz\u00f3n"
+    ],
+    "institutions": [
+      "Universidad de Granada",
+      "Universidad de Ja\u00e9n"
+    ],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1485234960",
+    "doi": "https://doi.org/10.6028/nbs.tn.270-8",
+    "title": "Selected values of chemical thermodynamic properties : Part 8 Compounds of Uranium, Protactinium, Thorium, Actinium, and the Alkali Metals",
+    "year": 1981,
+    "cited_by_count": 636,
+    "type": "report",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.6028/nbs.tn.270-8",
+    "source": null,
+    "authors": [
+      "Frederick D. Rossini",
+      "Donald D Wagman"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W3045507781",
+    "doi": "https://doi.org/10.1039/d0ta05183g",
+    "title": "Challenges and opportunities in the bottom-up mechanochemical synthesis of noble metal nanoparticles",
+    "year": 2020,
+    "cited_by_count": 295,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://pubs.rsc.org/en/content/articlepdf/2020/ta/d0ta05183g",
+    "source": "Journal of Materials Chemistry A",
+    "authors": [
+      "Paulo F. M. de Oliveira",
+      "Roberto Manuel Torresi",
+      "Franziska Emmerling",
+      "Pedro H. C. Camargo"
+    ],
+    "institutions": [
+      "Federal Institute For Materials Research and Testing",
+      "Universidade de S\u00e3o Paulo",
+      "University of Helsinki"
+    ],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2334358065",
+    "doi": "https://doi.org/10.9790/3021-031050713",
+    "title": "Status of Power Distribution In Jammu And Kashmir- A Critical Appraisal",
+    "year": 2013,
+    "cited_by_count": 1,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://doi.org/10.9790/3021-031050713",
+    "source": "IOSR Journal of Engineering",
+    "authors": [
+      "Fayaz Ahmad Mir"
+    ],
+    "institutions": [
+      "University of Kashmir"
+    ],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2797683848",
+    "doi": "https://doi.org/10.24355/dbbs.084-200511080100-473",
+    "title": "Die Glutamyl-tRNA Reduktase aus Escherichia coli: Rekombinante Produktion, Enzymmechanismus und biochemische Charakterisierung",
+    "year": 2003,
+    "cited_by_count": 2,
+    "type": "dissertation",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://doi.org/10.24355/dbbs.084-200511080100-473",
+    "source": "Digitale Bibliothek Braunschweig (Verbundzentrale G\u00f6ttingen (VZG))",
+    "authors": [
+      "Stefan Schauer"
+    ],
+    "institutions": [
+      "Technische Universit\u00e4t Braunschweig"
+    ],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4206318056",
+    "doi": "https://doi.org/10.33516/maj.v56i10.10-14p",
+    "title": "President\u2019s Communiqu\u00e9",
+    "year": 2021,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://icmai-rnj.in/index.php/maj/article/download/167295/114638",
+    "source": "The Management Accountant Journal",
+    "authors": [
+      "Biswarup Basu"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4200118661",
+    "doi": "https://doi.org/10.3389/ftox.2021.752296",
+    "title": "Development and Application of Nanoparticle-Nanopolymer Composite Spheres for the Study of Environmental Processes",
+    "year": 2021,
+    "cited_by_count": 21,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.frontiersin.org/articles/10.3389/ftox.2021.752296/pdf",
+    "source": "Frontiers in Toxicology",
+    "authors": [
+      "Robert J. Rauschendorfer",
+      "Kyle M. Whitham",
+      "Star Summer",
+      "Samantha A. Patrick",
+      "Aliandra E. Pierce"
+    ],
+    "institutions": [
+      "Postnova Analytics (United States)",
+      "Western Washington University"
+    ],
+    "tracks": [
+      "jk_distribution"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W3006800178",
+    "doi": "https://doi.org/10.1007/978-981-32-9174-4_6",
+    "title": "Jammu and Kashmir State: An Overview",
+    "year": 2020,
+    "cited_by_count": 90,
+    "type": "book-chapter",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Topics in Biodiversity and Conservation",
+    "authors": [
+      "Shakil Ahmad Romshoo",
+      "Irfan Rashid",
+      "Sadaff Altaf",
+      "Ghulam Hassan Dar"
+    ],
+    "institutions": [
+      "University of Kashmir"
+    ],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4285174823",
+    "doi": "https://doi.org/10.1007/978-981-16-8270-4_20",
+    "title": "Impact of Global Warming on Indian Electricity Demand",
+    "year": 2022,
+    "cited_by_count": 0,
+    "type": "book-chapter",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Springer eBooks",
+    "authors": [
+      "Madhu Sharma",
+      "M. R. Ayyappadas",
+      "D. E. Dhinesh Raj"
+    ],
+    "institutions": [
+      "University of Petroleum and Energy Studies"
+    ],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2735630090",
+    "doi": "https://doi.org/10.1007/978-94-011-9231-6",
+    "title": "Jammu and Kashmir",
+    "year": 1968,
+    "cited_by_count": 56,
+    "type": "book",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Springer eBooks",
+    "authors": [
+      "Jyoti Bhusan Das Gupta"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4254912410",
+    "doi": "https://doi.org/10.1007/978-981-32-9174-4",
+    "title": "Biodiversity of the Himalaya: Jammu and Kashmir State",
+    "year": 2020,
+    "cited_by_count": 129,
+    "type": "book",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Topics in Biodiversity and Conservation",
+    "authors": [
+      "Ghulam Hassan Dar",
+      "Anzar Ahmad Khuroo"
+    ],
+    "institutions": [
+      "University of Kashmir"
+    ],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4232040496",
+    "doi": "https://doi.org/10.1093/acprof:oso/9780198074083.001.0001",
+    "title": "Article 370: A Constitutional History of Jammu and Kashmir",
+    "year": 2011,
+    "cited_by_count": 139,
+    "type": "book",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Oxford University Press eBooks",
+    "authors": [
+      "A.G. Noorani"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2790886196",
+    "doi": "https://doi.org/10.1016/j.ijdrr.2018.02.007",
+    "title": "Disaster diplomacy in Jammu and Kashmir",
+    "year": 2018,
+    "cited_by_count": 40,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S2212420918301572/pdf",
+    "source": "International Journal of Disaster Risk Reduction",
+    "authors": [
+      "Ilan Kelman",
+      "Jessica Field",
+      "Kavita Suri",
+      "Ghulam Mohd Bhat"
+    ],
+    "institutions": [
+      "O. P. Jindal Global University",
+      "University College London",
+      "University of Agder",
+      "University of Jammu"
+    ],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W3008716002",
+    "doi": "https://doi.org/10.1007/978-981-32-9174-4_8",
+    "title": "Forest Ecosystems of Jammu and Kashmir State",
+    "year": 2020,
+    "cited_by_count": 62,
+    "type": "book-chapter",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Topics in Biodiversity and Conservation",
+    "authors": [
+      "Shiekh Marifatul Haq",
+      "Anzar Ahmad Khuroo",
+      "Akhtar H. Malik",
+      "Irfan Rashid",
+      "Rameez Ahmad"
+    ],
+    "institutions": [
+      "University of Kashmir"
+    ],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W607469391",
+    "doi": "https://doi.org/10.2307/2645738",
+    "title": "The Rise and Fall of Democracy in Jammu and Kashmir",
+    "year": 1997,
+    "cited_by_count": 45,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Asian Survey",
+    "authors": [
+      "Sten Widmalm"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4250193268",
+    "doi": "https://doi.org/10.4324/9781315686073",
+    "title": "Jammu and Kashmir: Politics of identity and separatism",
+    "year": 2015,
+    "cited_by_count": 45,
+    "type": "book",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Routledge eBooks",
+    "authors": [
+      "Rekha Chowdhary"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W582489848",
+    "doi": null,
+    "title": "Geography of Jammu and Kashmir",
+    "year": 1998,
+    "cited_by_count": 15,
+    "type": "book",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Rajesh Publications eBooks",
+    "authors": [
+      "Majid Husain"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4200453717",
+    "doi": "https://doi.org/10.1201/9781003177159-15",
+    "title": "Jammu and Kashmir",
+    "year": 2021,
+    "cited_by_count": 5,
+    "type": "book-chapter",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "CRC Press eBooks",
+    "authors": [
+      "Falak Zahoor",
+      "Bashir Ahmed Mir"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1518933417",
+    "doi": "https://doi.org/10.1177/0971344120090113",
+    "title": "Land-use Dynamics in Jammu and Kashmir",
+    "year": 2009,
+    "cited_by_count": 36,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://ageconsearch.umn.edu/record/57390/files/13-MH-Wa.pdf",
+    "source": "Agricultural Economics Research Review",
+    "authors": [
+      "Masudul Haq Wani",
+      "S.H. Baba",
+      "Shahid Yousuf"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W649036576",
+    "doi": null,
+    "title": "Jammu and Kashmir",
+    "year": 1977,
+    "cited_by_count": 4,
+    "type": "book",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "National Book Trust, India",
+    "authors": [
+      "Somnath Dhar"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2796522916",
+    "doi": "https://doi.org/10.2307/3516587",
+    "title": "Land Reforms in Jammu and Kashmir",
+    "year": 1977,
+    "cited_by_count": 25,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Social Scientist",
+    "authors": [
+      "M K Muhammed Aslam"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2198655033",
+    "doi": "https://doi.org/10.1525/as.2014.54.5.941",
+    "title": "\u201cDalits\u201d in Jammu and Kashmir",
+    "year": 2014,
+    "cited_by_count": 15,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Asian Survey",
+    "authors": [
+      "Mohita Bhatia"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_winter_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2112155428",
+    "doi": "https://doi.org/10.1017/s0031819100027169",
+    "title": "Fairness, Utility and Survival",
+    "year": 1977,
+    "cited_by_count": 4,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Philosophy",
+    "authors": [
+      "Richard Louis Trammell",
+      "Thomas E. Wren"
+    ],
+    "institutions": [
+      "Grove City College",
+      "Loyola University Chicago"
+    ],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2607515010",
+    "doi": "https://doi.org/10.1016/c2015-0-00987-x",
+    "title": "Future of Utilities Utilities of the Future",
+    "year": 2016,
+    "cited_by_count": 30,
+    "type": "book",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Elsevier eBooks",
+    "authors": [
+      "Fereidoon P. Sioshansi"
+    ],
+    "institutions": [],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2149383848",
+    "doi": "https://doi.org/10.1017/s0031819100023172",
+    "title": "Utility and the Survival Lottery",
+    "year": 1977,
+    "cited_by_count": 84,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B5A7A1F0AF344BD1EA8C1FC55C557819/S0031819100023172a.pdf/div-class-title-utility-and-the-survival-lottery-div.pdf",
+    "source": "Philosophy",
+    "authors": [
+      "Peter A. Singer"
+    ],
+    "institutions": [
+      "Monash University"
+    ],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4390300118",
+    "doi": "https://doi.org/10.35222/ihsu.2023.42.4.73",
+    "title": "The Unprovability of Utility and Utility as a Moral Feeling",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "\uc21c\ucc9c\ud5a5 \uc778\ubb38\uacfc\ud559\ub17c\ucd1d",
+    "authors": [
+      "Gwangyeon Kim"
+    ],
+    "institutions": [],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1588115571",
+    "doi": "https://doi.org/10.2172/862333",
+    "title": "Potential Benefits from Improved Energy Efficiency of KeyElectrical Products: The Case of India",
+    "year": 2005,
+    "cited_by_count": 12,
+    "type": "report",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://digital.library.unt.edu/ark:/67531/metadc794050/m2/1/high_res_d/862333.pdf",
+    "source": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "authors": [
+      "Michael A. McNeil",
+      "Maithili Iyer",
+      "Stephen Meyers",
+      "Virginie E. Letschert",
+      "James E. McMahon"
+    ],
+    "institutions": [
+      "Lawrence Berkeley National Laboratory",
+      "University of California, Berkeley"
+    ],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4240034838",
+    "doi": "https://doi.org/10.4135/9781412994064.n306",
+    "title": "Utilities",
+    "year": 2011,
+    "cited_by_count": 0,
+    "type": "reference-entry",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Sage eBooks",
+    "authors": [
+      "Bill Kte'pi"
+    ],
+    "institutions": [],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4232741711",
+    "doi": "https://doi.org/10.1017/isbn-9780511132971.dh.ess.03",
+    "title": "Utilities",
+    "year": 2010,
+    "cited_by_count": 0,
+    "type": "dataset",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Historical Statistics of the United States: Millennial Edition Online",
+    "authors": [
+      "Susan B. Carter"
+    ],
+    "institutions": [],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4391276471",
+    "doi": "https://doi.org/10.4135/cqresrre1975031400",
+    "title": "Future of Utilities",
+    "year": 1975,
+    "cited_by_count": 0,
+    "type": "book",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "CQ Press eBooks",
+    "authors": [
+      "John Hamer"
+    ],
+    "institutions": [],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4377832410",
+    "doi": "https://doi.org/10.3280/ep2023-001008",
+    "title": "The digitalization and the Utilities",
+    "year": 2023,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "ECONOMIA PUBBLICA",
+    "authors": [
+      "Francesca Mazzarella"
+    ],
+    "institutions": [],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4378444705",
+    "doi": "https://doi.org/10.1515/9780773591547-009",
+    "title": "The Politics of Utility",
+    "year": 1978,
+    "cited_by_count": 0,
+    "type": "book-chapter",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "McGill-Queen's University Press eBooks",
+    "authors": [
+      "Peter C. Newman"
+    ],
+    "institutions": [],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7204432824",
+    "doi": null,
+    "title": "Utilities - 1945.",
+    "year": null,
+    "cited_by_count": 0,
+    "type": "book",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "http://hdl.handle.net/2027/uiug.30112108089068",
+    "source": "University of Michigan Library Repository",
+    "authors": [
+      "Merrill Lynch, Pierce, Fenner & Smith, inc."
+    ],
+    "institutions": [],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W5746712",
+    "doi": null,
+    "title": "Utilities: The next generation",
+    "year": 1994,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Fortnightly; (United States)",
+    "authors": [
+      "J. DelRoccili",
+      "R.W. Moisan"
+    ],
+    "institutions": [],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4244380172",
+    "doi": "https://doi.org/10.1016/b978-0-08-023269-0.50023-4",
+    "title": "Utilities and Other Organisations",
+    "year": 1980,
+    "cited_by_count": 0,
+    "type": "book-chapter",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Elsevier eBooks",
+    "authors": [],
+    "institutions": [],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4291142862",
+    "doi": "https://doi.org/10.4324/9781003331506",
+    "title": "Utilities and Industrial History",
+    "year": 2022,
+    "cited_by_count": 0,
+    "type": "book",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Routledge eBooks",
+    "authors": [
+      "John F. Wilson",
+      "Ian G. Jones",
+      "Steven A. Toms"
+    ],
+    "institutions": [],
+    "tracks": [
+      "dt_failure_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4388264586",
+    "doi": "https://doi.org/10.1016/j.oceaneng.2023.116090",
+    "title": "Effects of low temperature overload and cycling temperature on fatigue crack growth behavior of ship steels in Arctic environments",
+    "year": 2023,
+    "cited_by_count": 44,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://doi.org/10.2139/ssrn.4517607",
+    "source": "Ocean Engineering",
+    "authors": [
+      "Kaiqing Qiao",
+      "Zhijie Liu",
+      "Zhenyu Sun",
+      "Xiaobang Wang"
+    ],
+    "institutions": [
+      "Dalian Maritime University"
+    ],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2161256662",
+    "doi": "https://doi.org/10.1111/j.1365-3040.1995.tb00345.x",
+    "title": "The xanthophyll cycle and sustained thermal energy dissipation activity in Vinca minor and Euonymus kiautschovicus in winter",
+    "year": 1995,
+    "cited_by_count": 187,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Plant, Cell & Environment",
+    "authors": [
+      "William W. Adams",
+      "Barbara Demmig\u2010Adams"
+    ],
+    "institutions": [
+      "University of Colorado Boulder"
+    ],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2009374766",
+    "doi": "https://doi.org/10.1016/j.jacc.2006.02.065",
+    "title": "Seasonality and Daily Weather Conditions in Relation to Myocardial Infarction and Sudden Cardiac Death in Olmsted County, Minnesota, 1979 to 2002",
+    "year": 2006,
+    "cited_by_count": 213,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0735109706011247/pdf",
+    "source": "Journal of the American College of Cardiology",
+    "authors": [
+      "Yariv Gerber",
+      "Steven J. Jacobsen",
+      "Jill M. Killian",
+      "Susan A. Weston",
+      "Veronique Lee Roger"
+    ],
+    "institutions": [
+      "Mayo Clinic"
+    ],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2013219952",
+    "doi": "https://doi.org/10.1111/j.1399-3054.1991.tb02472.x",
+    "title": "Photoinhibition of holly (Ilex aquifolium) in the field during the winter",
+    "year": 1991,
+    "cited_by_count": 62,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Physiologia Plantarum",
+    "authors": [
+      "Quentin John Groom",
+      "Neil R. Baker",
+      "Steve P. Long"
+    ],
+    "institutions": [
+      "University of Essex"
+    ],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2558060557",
+    "doi": "https://doi.org/10.1016/j.scitotenv.2016.11.122",
+    "title": "Assessing membrane fouling and the performance of pilot-scale membrane bioreactor (MBR) to treat real municipal wastewater during winter season in Nordic regions",
+    "year": 2016,
+    "cited_by_count": 101,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "The Science of The Total Environment",
+    "authors": [
+      "Khum Gurung",
+      "Mohamed Chaker Ncibi",
+      "Mika E. T. Sillanp\u00e4\u00e4"
+    ],
+    "institutions": [
+      "Florida International University",
+      "Lappeenranta-Lahti University of Technology"
+    ],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2060510093",
+    "doi": "https://doi.org/10.1093/treephys/24.9.981",
+    "title": "Winter photoinhibition in the field involves different processes in four co-occurring Mediterranean tree species",
+    "year": 2004,
+    "cited_by_count": 95,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Tree Physiology",
+    "authors": [
+      "Elsa Mart\u00ednez-Ferri",
+      "Esteban Manrique",
+      "Fernando Valladares",
+      "Lu\u00eds Balaguer"
+    ],
+    "institutions": [
+      "Consejo Superior de Investigaciones Cient\u00edficas",
+      "Universidad Complutense de Madrid"
+    ],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2801845198",
+    "doi": "https://doi.org/10.29271/jcpsp.2018.05.378",
+    "title": "Relationship Of Low Temperature With Testicular Torsion",
+    "year": 2018,
+    "cited_by_count": 15,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://earsiv.hitit.edu.tr/handle/11491/1991",
+    "source": "Journal of College of Physicians And Surgeons Pakistan",
+    "authors": [
+      "Musa Ek\u0131c\u0131",
+      "Berat Cem \u00d6zg\u00fcr",
+      "Aykut Bu\u011fra \u015eent\u00fcrk",
+      "\u0130smail Nalbant"
+    ],
+    "institutions": [
+      "Ankara E\u011fitim ve Ara\u015ft\u0131rma Hastanesi",
+      "Hitit \u00dcniversitesi",
+      "Hitit \u00dcniversitesi \u00c7orum E\u011fitim ve Ara\u015ft\u0131rma Hastanesi",
+      "Ordu University"
+    ],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2434177927",
+    "doi": null,
+    "title": "Association Between Low Temperature During Winter Season and Hospitalizations for Ischemic Heart Diseases in New York State.",
+    "year": 2016,
+    "cited_by_count": 28,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "PubMed",
+    "authors": [
+      "Shao Lin",
+      "Aida S. Soim",
+      "Kevin A Gleason",
+      "Syni\u2010An Hwang"
+    ],
+    "institutions": [],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4319072019",
+    "doi": "https://doi.org/10.1016/j.isci.2023.106128",
+    "title": "Microhabitat-specific diurnal metabolomic responses of the intertidal limpet Cellana toreuma to winter low temperature",
+    "year": 2023,
+    "cited_by_count": 15,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.1016/j.isci.2023.106128",
+    "source": "iScience",
+    "authors": [
+      "Yongxu Sun",
+      "Lisha Hu",
+      "Yun\u2010Wei Dong"
+    ],
+    "institutions": [
+      "Ocean University of China",
+      "Qingdao National Laboratory for Marine Science and Technology",
+      "State Key Laboratory of Marine Environmental Science",
+      "Xiamen University"
+    ],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W3136479727",
+    "doi": null,
+    "title": "Effect of Low Temperature and Single Overload on Fatigue Crack Growth Behavior of Cr-Mo Steel Weldments",
+    "year": 1996,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Journal of Welding and Joining",
+    "authors": [
+      "\uc784\uc7ac\uaddc",
+      "\uae40\uc5f0\uc9c1"
+    ],
+    "institutions": [],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2427365313",
+    "doi": null,
+    "title": "Effects of low temperatures on the concentration of erythrocytes in newts during winter",
+    "year": 1984,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "PubMed",
+    "authors": [
+      "Giuliano Frangioni",
+      "Gianfranco Borgioli"
+    ],
+    "institutions": [],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2024940169",
+    "doi": "https://doi.org/10.2134/agronj1955.00021962004700090005x",
+    "title": "The Effect of Low Temperatures on Available Soil Moisture During Winters on the Canadian Prairies",
+    "year": 1955,
+    "cited_by_count": 6,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Agronomy Journal",
+    "authors": [
+      "J. Wilner"
+    ],
+    "institutions": [],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1517899043",
+    "doi": "https://doi.org/10.14912/jswmepac.19.0.319.0",
+    "title": "Effect of shock loading on anaerobic reactor treating livestock wastewater and food wastes at low temperature",
+    "year": 2008,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": null,
+    "authors": [
+      "Tae-Kyu Eom",
+      "Jinseok Lee",
+      "Jonghyun Choi"
+    ],
+    "institutions": [
+      "Kyungsung University"
+    ],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2625754155",
+    "doi": null,
+    "title": "Farmers' Response And Strategies To Manage Rainstorms And Low Temperature During Winter",
+    "year": 2008,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": null,
+    "authors": [
+      "Malharimartand J. Kaledhonkar",
+      "Deepika Sharma",
+      "Shobha Gupta",
+      "D. S. Bundela",
+      "Gurbachan Singh"
+    ],
+    "institutions": [],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2340267896",
+    "doi": null,
+    "title": "A role of low temperature in autumn and winter for ontogenesis of plants in temperate climate zone",
+    "year": 2010,
+    "cited_by_count": 2,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "\ud55c\uad6d\uc790\uc6d0\uc2dd\ubb3c\ud559\ud68c\uc9c0",
+    "authors": [
+      "E. A. Miroslavov",
+      "E. M. Barmicheva",
+      "O. E. Mirgorodskaya"
+    ],
+    "institutions": [],
+    "tracks": [
+      "cold_climate_hi"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4417405171",
+    "doi": "https://doi.org/10.1109/icvee66651.2025.11281438",
+    "title": "Modeling the Impact of Photovoltaic Penetration on Load Curve Dynamics for Distribution Transformer Lifetime Estimation",
+    "year": 2025,
+    "cited_by_count": 1,
+    "type": "conference-paper",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "International Conference on Vocational Education and Electrical Engineering (ICVEE)",
+    "authors": [
+      "Rohmanita Duanaputri",
+      "Rahman Azis Prasojo",
+      "Khusnul Islamia",
+      "Muhammad Fahmi Hakim",
+      "Hanifiyah Darna Fidya Amaral"
+    ],
+    "institutions": [
+      "Politeknik Negeri Malang"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4417198742",
+    "doi": "https://doi.org/10.3390/en18246469",
+    "title": "Quantifying Overload Risk: A Parametric Comparison of IEC 60076-7 and IEEE C57.91 Standards for Power Transformers",
+    "year": 2025,
+    "cited_by_count": 9,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.mdpi.com/1996-1073/18/24/6469/pdf",
+    "source": "Energies",
+    "authors": [
+      "\u0141ukasz Staszewski",
+      "Waldemar Rebizant"
+    ],
+    "institutions": [
+      "Wroc\u0142aw University of Science and Technology"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7254885658",
+    "doi": "https://doi.org/10.1049/itr2.70404",
+    "title": "Impact of Electric Vehicle Charging on Distribution Transformers Aging: Forecasting Model Selection and Uncertainty Analysis",
+    "year": 2026,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/itr2.70404",
+    "source": "IET Intelligent Transport Systems",
+    "authors": [
+      "Rasmane Bande",
+      "Sousso K\u00e9louwani",
+      "Kodjo Agbossou",
+      "David Toquica",
+      "Nilson Henao"
+    ],
+    "institutions": [
+      "Hydro-Qu\u00e9bec",
+      "Universit\u00e9 du Qu\u00e9bec \u00e0 Trois-Rivi\u00e8res"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1847686993",
+    "doi": "https://doi.org/10.1002/etep.1631",
+    "title": "IEC 60076-7 loading guide thermal model constants estimation",
+    "year": 2012,
+    "cited_by_count": 48,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "International Transactions on Electrical Energy Systems",
+    "authors": [
+      "Dejan Susa",
+      "Hasse Nordman"
+    ],
+    "institutions": [
+      "ABB (Finland)",
+      "SINTEF Energy Research"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W3083112503",
+    "doi": "https://doi.org/10.1049/iet-gtd.2020.0155",
+    "title": "Top\u2010oil temperature modelling by calibrating oil time constant for an oil natural air natural distribution transformer",
+    "year": 2020,
+    "cited_by_count": 20,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/iet-gtd.2020.0155",
+    "source": "IET Generation, Transmission & Distribution",
+    "authors": [
+      "Lujia Wang",
+      "Xiang Zhang",
+      "Rafael Villarroel",
+      "Qiang Liu",
+      "Zhongdong Wang"
+    ],
+    "institutions": [
+      "Southwest Jiaotong University",
+      "University of Manchester"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7253846646",
+    "doi": "https://doi.org/10.31004/anthor.v5i6.1929",
+    "title": "Operating Envelope Termal Kapasitas PCS terhadap THDi pada Transformator Distribusi 630 kVA untuk Integrasi BESS Berbasis Data Uji Pabrik",
+    "year": 2026,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://anthor.org/anthor/article/download/1929/1569",
+    "source": "ANTHOR: Education and Learning Journal",
+    "authors": [
+      "Dwi Selviani",
+      "Ignatius Rendroyoko",
+      "Joko Muslim"
+    ],
+    "institutions": [
+      "Institut Teknologi PLN"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W3065992371",
+    "doi": "https://doi.org/10.5815/ijem.2020.01.01",
+    "title": "Optimal Capacity Determination For Electrical Distribution Transformers Based On IEC 60076-7 And Practical Load Data",
+    "year": 2020,
+    "cited_by_count": 11,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://www.mecs-press.org/ijem/ijem-v10-n1/IJEM-V10-N1-1.pdf",
+    "source": "International Journal of Engineering and Manufacturing",
+    "authors": [
+      "Iranian Northern DSO, Nowshahr",
+      "Keyvan Farahzad",
+      "Aliakbar Shahbahrami",
+      "Iranian Northern DSO, Nowshahr",
+      "Mani Ashouri"
+    ],
+    "institutions": [
+      "Aalborg University"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2995016865",
+    "doi": null,
+    "title": "Failure in the frostbelt : the city in winter",
+    "year": 2007,
+    "cited_by_count": 1,
+    "type": "dissertation",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://knowledgecommons.lakeheadu.ca/bitstream/2453/3830/1/LozowyA2007m-1b.pdf",
+    "source": "Knowledge Commons (Lakehead University)",
+    "authors": [
+      "Andriko Lozowy"
+    ],
+    "institutions": [
+      "Lakehead University"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4352980922",
+    "doi": "https://doi.org/10.1109/npsc57038.2022.10069054",
+    "title": "Controlled Charging of Electric Vehicles to Reduce the Aging of Distribution Transformers",
+    "year": 2022,
+    "cited_by_count": 3,
+    "type": "conference-paper",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "National Power Systems Conference",
+    "authors": [
+      "Arjun Visakh",
+      "Babu Thomas",
+      "Manickavasagam Parvathy Selvan"
+    ],
+    "institutions": [
+      "National Institute of Technology Tiruchirappalli"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7211869836",
+    "doi": "https://doi.org/10.3390/en19174224",
+    "title": "Ambient Temperature-Dependent Parameterization of the IEC 60076-7 Top-Oil Thermal Model",
+    "year": 2026,
+    "cited_by_count": 3,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.3390/en19174224",
+    "source": "Energies",
+    "authors": [
+      "Jo\u00e3o Pedro Da Costa Souza",
+      "Patrick Picher",
+      "Issouf Fofana",
+      "Arnaud Zinflou"
+    ],
+    "institutions": [
+      "Hydro-Qu\u00e9bec",
+      "Universit\u00e9 du Qu\u00e9bec \u00e0 Chicoutimi"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W3112742641",
+    "doi": "https://doi.org/10.1016/j.matpr.2020.10.290",
+    "title": "A review on status monitoring techniques of transformer and a case study on loss of life calculation of distribution transformers",
+    "year": 2020,
+    "cited_by_count": 36,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Materials Today: Proceedings",
+    "authors": [
+      "Lekshmi R. Chandran",
+      "G.S. Ajith Babu",
+      "Manjula G. Nair",
+      "Ilango Karuppasamy"
+    ],
+    "institutions": [
+      "Amrita Vishwa Vidyapeetham"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2944763837",
+    "doi": null,
+    "title": "Development of top-oil temperature thermal models for transformer",
+    "year": 2017,
+    "cited_by_count": 0,
+    "type": "dissertation",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "http://psasir.upm.edu.my/id/eprint/67914/1/FK%202018%2048%20IR.pdf",
+    "source": "Universiti Putra Malaysia Institutional Repository (Universiti Putra Malaysia)",
+    "authors": [
+      "Muhammad Hakirin Roslan"
+    ],
+    "institutions": [
+      "Universiti Putra Malaysia"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4387856409",
+    "doi": "https://doi.org/10.1186/s44147-023-00301-w",
+    "title": "Fuzzy logic applied to the diagnosis of technical conditions of distribution transformers",
+    "year": 2023,
+    "cited_by_count": 4,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://jeas.springeropen.com/counter/pdf/10.1186/s44147-023-00301-w",
+    "source": "Journal of Engineering and Applied Science",
+    "authors": [
+      "Eduardo Sierra Gil",
+      "Jos\u00e9 Eduardo. Montejo Sivilla",
+      "Amaury Sedano Gonz\u00e1lez",
+      "Yaima Filiberto"
+    ],
+    "institutions": [
+      "Universidad de Camag\u00fcey"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2976328844",
+    "doi": null,
+    "title": "Analysis of reliability improvements of transformers after application of dynamic rating",
+    "year": 2017,
+    "cited_by_count": 11,
+    "type": "dissertation",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-217289",
+    "source": "KTH Publication Database DiVA (KTH Royal Institute of Technology)",
+    "authors": [
+      "Tahereh Zarei"
+    ],
+    "institutions": [
+      "KTH Royal Institute of Technology"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4285103622",
+    "doi": "https://doi.org/10.1109/isgt50606.2022.9817534",
+    "title": "Overloading Analysis of Distribution Transformers using Smart Meter Data",
+    "year": 2022,
+    "cited_by_count": 7,
+    "type": "conference-paper",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT)",
+    "authors": [
+      "Valliappan Muthukaruppan",
+      "Mesut E. Baran",
+      "Ning L\u00fc",
+      "PJ Rehm",
+      "Edmond Miller"
+    ],
+    "institutions": [
+      "North Carolina State University"
+    ],
+    "tracks": [
+      "dt_thermal_aging"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7162642324",
+    "doi": "https://doi.org/10.5281/zenodo.20424874",
+    "title": "COMPARATIVE STUDY OF GOVERNMENT DISCOMs VS PRIVATE DISCOMs IN INDIA: A FIVE-YEAR PERFORMANCE ANALYSIS BASED ON PFC/REC INTEGRATED RATINGS, DUR FRAMEWORK, OPERATIONAL EFFICIENCY AND FINANCIAL SUSTAINABILITY (2020\u20132025)",
+    "year": 2026,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://zenodo.org/records/20424875/files/COMPARATIVE%20STUDY%20OF%20GOVERNMENT%20DISCOMs%20VS%20PRIVATE%20DISCOMs%20IN%20INDIA.pdf",
+    "source": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      "Prabhat Kumar Pandey Ajit Vikram Singh"
+    ],
+    "institutions": [],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7140100304",
+    "doi": "https://doi.org/10.22617/tcs260061-2",
+    "title": "A Study of Subsidies and Transfers in India",
+    "year": 2026,
+    "cited_by_count": 0,
+    "type": "report",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.adb.org/sites/default/files/publication/1134436/subsidies-transfers-india.pdf",
+    "source": null,
+    "authors": [
+      "Asian Development Bank"
+    ],
+    "institutions": [
+      "Asian Development Bank"
+    ],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7214164566",
+    "doi": "https://doi.org/10.56975/ijrti.v11i9.300660",
+    "title": "Trend Analysis of DISCOM Performance in India",
+    "year": 2026,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://ijrti.org/papers/IJRTI2609280.pdf",
+    "source": "International Journal for Research Trends and Innovation",
+    "authors": [
+      "AJIT VIKRAM SINGH",
+      "Umang Verma"
+    ],
+    "institutions": [
+      "Swami Vivekanand Subharti University"
+    ],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2153678837",
+    "doi": "https://doi.org/10.1016/s0304-3878(99)00042-5",
+    "title": "The role of subsidies in microfinance: evidence from the Grameen Bank",
+    "year": 1999,
+    "cited_by_count": 520,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Journal of Development Economics",
+    "authors": [
+      "Jonathan J. Morduch"
+    ],
+    "institutions": [
+      "Princeton University"
+    ],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2115077681",
+    "doi": "https://doi.org/10.1016/j.worlddev.2009.10.017",
+    "title": "On the Efficiency Effects of Subsidies in Microfinance: An Empirical Inquiry",
+    "year": 2011,
+    "cited_by_count": 299,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "http://hdl.handle.net/2013/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/9239",
+    "source": "World Development",
+    "authors": [
+      "Marek Hudon",
+      "Daniel A. Traca"
+    ],
+    "institutions": [
+      "NOVA School of Business and Economics",
+      "Universit\u00e9 libre de Bruxelles"
+    ],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1573062591",
+    "doi": "https://doi.org/10.1016/s0047-2727(01)00104-9",
+    "title": "Inducing human capital formation: migration as a substitute for subsidies",
+    "year": 2002,
+    "cited_by_count": 438,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=350002",
+    "source": "Journal of Public Economics",
+    "authors": [
+      "Oded Stark",
+      "Wang Yong"
+    ],
+    "institutions": [
+      "City University of Hong Kong",
+      "University of Oslo",
+      "University of Vienna"
+    ],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2130085467",
+    "doi": "https://doi.org/10.1257/mic.5.1.1",
+    "title": "Set-Asides and Subsidies in Auctions",
+    "year": 2013,
+    "cited_by_count": 167,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/mic.5.1.1",
+    "source": "American Economic Journal: Microeconomics",
+    "authors": [
+      "Susan Carleton Athey",
+      "Dominic Coey",
+      "Jonathan Levin"
+    ],
+    "institutions": [
+      "National Bureau of Economic Research",
+      "Stanford University",
+      "eBay (Ireland)"
+    ],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2025918288",
+    "doi": "https://doi.org/10.1016/0022-1996(86)90041-3",
+    "title": "Tariffs, subsidies, and welfare with endogenous policy",
+    "year": 1986,
+    "cited_by_count": 196,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Journal of International Economics",
+    "authors": [
+      "Dani Rodrik"
+    ],
+    "institutions": [
+      "Harvard University"
+    ],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1987314351",
+    "doi": "https://doi.org/10.1016/s0047-2727(97)00028-5",
+    "title": "Optimal policies for solid waste disposal Taxes, subsidies, and standards",
+    "year": 1997,
+    "cited_by_count": 293,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Journal of Public Economics",
+    "authors": [
+      "Karen L. Palmer",
+      "Margaret A. Walls"
+    ],
+    "institutions": [
+      "Victoria University of Wellington"
+    ],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1555399438",
+    "doi": null,
+    "title": "The Use of Protection and Subsidies for Entry Promotion and Deterrence",
+    "year": 1985,
+    "cited_by_count": 198,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "American Economic Review",
+    "authors": [
+      "Avinash K. Dixit",
+      "Albert S. Kyle"
+    ],
+    "institutions": [],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2972474670",
+    "doi": "https://doi.org/10.1007/978-3-030-30473-7_25",
+    "title": "Fair Division with Subsidy",
+    "year": 2019,
+    "cited_by_count": 86,
+    "type": "conference-paper",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Lecture Notes in Computer Science",
+    "authors": [
+      "Daniel M. Halpern",
+      "Nisarg Shah"
+    ],
+    "institutions": [
+      "University of Toronto"
+    ],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2168382388",
+    "doi": "https://doi.org/10.1162/002081899550823",
+    "title": "Asset Specificity and the Political Behavior of Firms: Lobbying for Subsidies in Norway",
+    "year": 1999,
+    "cited_by_count": 213,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "International Organization",
+    "authors": [
+      "James \u0395. Alt",
+      "Fredrik Carlsen",
+      "Per Heum",
+      "K\u00e5re Johansen"
+    ],
+    "institutions": [],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2171276150",
+    "doi": "https://doi.org/10.2471/blt.08.057422",
+    "title": "Shame or subsidy revisited: social mobilization for sanitation in Orissa, India",
+    "year": 2009,
+    "cited_by_count": 226,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://doi.org/10.2471/blt.08.057422",
+    "source": "Bulletin of the World Health Organization",
+    "authors": [
+      "Subhrendu K. Pattanayak",
+      "Jui\u2010Chen Yang",
+      "Katherine L. Dickinson",
+      "Christine M. Poulos",
+      "Sumeet R. Patil"
+    ],
+    "institutions": [
+      "Duke University",
+      "RTI International",
+      "Tata Institute of Social Sciences",
+      "University of Wisconsin\u2013Madison"
+    ],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2550663123",
+    "doi": "https://doi.org/10.1145/3038912.3052564",
+    "title": "Prices and Subsidies in the Sharing Economy",
+    "year": 2017,
+    "cited_by_count": 89,
+    "type": "conference-paper",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1145/3038912.3052564",
+    "source": "International World Wide Web Conference (WWW)",
+    "authors": [
+      "Zhixuan Fang",
+      "Longbo Huang",
+      "Adam Wierman"
+    ],
+    "institutions": [
+      "California Institute of Technology",
+      "Tsinghua University"
+    ],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2043046131",
+    "doi": "https://doi.org/10.1016/j.ecolecon.2006.09.019",
+    "title": "Taxes, subsidies, and insurance as drivers of United States coastal development",
+    "year": 2006,
+    "cited_by_count": 181,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Ecological Economics",
+    "authors": [
+      "Kenneth J. Bagstad",
+      "Kevin Stapleton",
+      "John R. D'Agostino"
+    ],
+    "institutions": [
+      "University of Vermont"
+    ],
+    "tracks": [
+      "discom_atc_india"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1510252230",
+    "doi": "https://doi.org/10.1016/b978-012722442-8/50035-5",
+    "title": "Load Shedding in a Data Stream Manager",
+    "year": 2003,
+    "cited_by_count": 622,
+    "type": "conference-paper",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Elsevier eBooks",
+    "authors": [
+      "Nesime Tatbul",
+      "U\u011fur \u00c7etintemel",
+      "Stan Zdonik",
+      "Mitch Cherniack",
+      "Michael R Stonebraker"
+    ],
+    "institutions": [
+      "Brandeis University",
+      "Brown University",
+      "Massachusetts Institute of Technology"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2141557169",
+    "doi": "https://doi.org/10.1109/tpwrs.2007.907390",
+    "title": "Load Shedding: A New Proposal",
+    "year": 2007,
+    "cited_by_count": 181,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://iris.cnr.it/handle/20.500.14243/40623",
+    "source": "IEEE Transactions on Power Systems",
+    "authors": [
+      "Roberto Sebastiano Faranda",
+      "Antonio Pievatolo",
+      "Enrico Tironi"
+    ],
+    "institutions": [
+      "National Research Council",
+      "Politecnico di Milano"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2106990403",
+    "doi": "https://doi.org/10.1109/icde.2004.1320010",
+    "title": "Load shedding for aggregation queries over data streams",
+    "year": 2004,
+    "cited_by_count": 356,
+    "type": "conference-paper",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE International Conference on Data Engineering (ICDE)",
+    "authors": [
+      "Brian Babcock",
+      "Mayur Datar",
+      "Rajeev Motwani"
+    ],
+    "institutions": [
+      "Stanford University"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2079099530",
+    "doi": "https://doi.org/10.1109/mias.2010.939814",
+    "title": "Intelligent Load Shedding",
+    "year": 2011,
+    "cited_by_count": 54,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Industry Applications Magazine",
+    "authors": [
+      "Farrokh Shokooh",
+      "J.J. Dai",
+      "Shervin Shokooh",
+      "Jacques Tastet",
+      "Hugo Castro"
+    ],
+    "institutions": [
+      "TechnipFMC (France)"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2043921314",
+    "doi": "https://doi.org/10.1109/59.141798",
+    "title": "Fast acting load shedding",
+    "year": 1992,
+    "cited_by_count": 65,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Transactions on Power Systems",
+    "authors": [
+      "S. A. Nirenberg",
+      "D.A. McInnis",
+      "K.D. Sparks"
+    ],
+    "institutions": [
+      "HistoryMiami",
+      "Miami Hand Center",
+      "Zoo Miami"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2115385597",
+    "doi": "https://doi.org/10.1109/tpas.1979.319510",
+    "title": "A Generation Reallocation and Load Shedding Algorithm",
+    "year": 1979,
+    "cited_by_count": 91,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Transactions on Power Apparatus and Systems",
+    "authors": [
+      "Steve Chan",
+      "Fred C. Schweppe"
+    ],
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2144689554",
+    "doi": "https://doi.org/10.1109/tpwrs.2011.2120631",
+    "title": "Stable Multi-Agent-Based Load Shedding Algorithm for Power Systems",
+    "year": 2011,
+    "cited_by_count": 205,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Transactions on Power Systems",
+    "authors": [
+      "Yinliang Xu",
+      "Wenxin Liu",
+      "Jun Gong"
+    ],
+    "institutions": [
+      "New Mexico State University",
+      "Northeastern University"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2171145370",
+    "doi": null,
+    "title": "Staying FIT: Efficient Load Shedding Techniques for Distributed Stream Processing",
+    "year": null,
+    "cited_by_count": 214,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": null,
+    "authors": [
+      "Nesime Tatbul"
+    ],
+    "institutions": [
+      "ETH Zurich"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2563914474",
+    "doi": "https://doi.org/10.1016/j.rser.2016.12.049",
+    "title": "Microgrid and load shedding scheme during islanded mode: A review",
+    "year": 2016,
+    "cited_by_count": 152,
+    "type": "review",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Renewable and Sustainable Energy Reviews",
+    "authors": [
+      "Nur Najihah Abu Bakar",
+      "Mohammad Yusri Hassan",
+      "Mohamad Fani Sulaima",
+      "Mohamad Na\u2019im Mohd Nasir",
+      "Aziah Khamis"
+    ],
+    "institutions": [
+      "Universiti Malaysia Perlis",
+      "Universiti Teknikal Malaysia Melaka",
+      "University of Technology Malaysia"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2151872780",
+    "doi": "https://doi.org/10.1109/tpwrd.2006.886772",
+    "title": "New Criteria of Voltage Stability Margin for the Purpose of Load Shedding",
+    "year": 2007,
+    "cited_by_count": 150,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Transactions on Power Delivery",
+    "authors": [
+      "Andrzej Wiszniewski"
+    ],
+    "institutions": [
+      "Wroc\u0142aw University of Science and Technology"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2156524785",
+    "doi": "https://doi.org/10.1109/tsg.2014.2316197",
+    "title": "Optimal ESS Allocation and Load Shedding for Improving Distribution System Reliability",
+    "year": 2014,
+    "cited_by_count": 193,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Transactions on Smart Grid",
+    "authors": [
+      "Ahmed S. A. Awad",
+      "Tarek H. M. EL-Fouly",
+      "Magdy M. A. Salama"
+    ],
+    "institutions": [
+      "Natural Resources Canada",
+      "University of Waterloo"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2050412844",
+    "doi": "https://doi.org/10.1016/j.enconman.2013.06.010",
+    "title": "Application of computational intelligence techniques for load shedding in power systems: A review",
+    "year": 2013,
+    "cited_by_count": 197,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Energy Conversion and Management",
+    "authors": [
+      "J.A. Laghari",
+      "Hazlie Mokhlis",
+      "A.H.A. Bakar",
+      "Hasmaini Mohamad"
+    ],
+    "institutions": [
+      "Quaid-e-Awam University of Engineering, Science and Technology",
+      "Universiti Teknologi MARA",
+      "Universiti Teknologi MARA System",
+      "University of Malaya"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2138669410",
+    "doi": "https://doi.org/10.1109/tpwrs.2002.805023",
+    "title": "Adaptation in load shedding under vulnerable operating conditions",
+    "year": 2002,
+    "cited_by_count": 127,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Transactions on Power Systems",
+    "authors": [
+      "J. Jung",
+      "Chen\u2010Ching Liu",
+      "Steven L. Tanimoto",
+      "Vijay Vittal"
+    ],
+    "institutions": [
+      "Iowa State University",
+      "LG (South Korea)",
+      "University of Washington"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2011481046",
+    "doi": "https://doi.org/10.1109/tpas.1979.319366",
+    "title": "Generation Rescheduling and Load Shedding to Alleviate Line Overloads-Analysis",
+    "year": 1979,
+    "cited_by_count": 143,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Transactions on Power Apparatus and Systems",
+    "authors": [
+      "T.K.P. Medicherla",
+      "Roy Billinton",
+      "Manoj Sachdev"
+    ],
+    "institutions": [
+      "University of Saskatchewan"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2051673657",
+    "doi": "https://doi.org/10.1109/tpas.1982.317125",
+    "title": "A New FFT-Based Digital Frequency Relay for Load Shedding",
+    "year": 1982,
+    "cited_by_count": 139,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Transactions on Power Apparatus and Systems",
+    "authors": [
+      "A.A. Girgis",
+      "Fredric Marvin Ham"
+    ],
+    "institutions": [
+      "Harris (United States)",
+      "Iowa State University"
+    ],
+    "tracks": [
+      "curtailed_demand"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2134326065",
+    "doi": "https://doi.org/10.3390/en6042262",
+    "title": "Energy Management and Smart Grids",
+    "year": 2013,
+    "cited_by_count": 164,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.mdpi.com/1996-1073/6/4/2262/pdf?version=1426590676",
+    "source": "Energies",
+    "authors": [
+      "Rosario Miceli"
+    ],
+    "institutions": [
+      "University of Palermo"
+    ],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1568685199",
+    "doi": "https://doi.org/10.1201/9781003151524",
+    "title": "The Smart Grid: Enabling Energy Efficiency and Demand Response",
+    "year": 2009,
+    "cited_by_count": 185,
+    "type": "book",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "River Publishers eBooks",
+    "authors": [
+      "Clark W. Gellings"
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2914242653",
+    "doi": "https://doi.org/10.1016/j.jclepro.2019.01.229",
+    "title": "Energy meters evolution in smart grids: A review",
+    "year": 2019,
+    "cited_by_count": 389,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Journal of Cleaner Production",
+    "authors": [
+      "Danielly B. Avancini",
+      "Joel J. P. C. Rodrigues",
+      "Simion G.B. Martins",
+      "Ricardo A. L. Rab\u00ealo",
+      "Jalal F. Al-Muhtadi"
+    ],
+    "institutions": [
+      "Instituto de Telecomunica\u00e7\u00f5es",
+      "King Saud University",
+      "National Institute of Telecommunications",
+      "Universidade Federal do Piau\u00ed",
+      "University of Split"
+    ],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2072963278",
+    "doi": "https://doi.org/10.1109/iecon.2010.5675310",
+    "title": "An overview on the smart grid concept",
+    "year": 2010,
+    "cited_by_count": 167,
+    "type": "conference-paper",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Annual Conference of the IEEE Industrial Electronics Society (IECON)",
+    "authors": [
+      "Carlo Cecati",
+      "Geev Mokryani",
+      "Antonio Piccolo",
+      "Pierluigi Siano"
+    ],
+    "institutions": [
+      "University of L'Aquila",
+      "University of Salerno"
+    ],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2032451196",
+    "doi": "https://doi.org/10.1109/compsac.2014.75",
+    "title": "Analysis of Reliability and Resilience for Smart Grids",
+    "year": 2014,
+    "cited_by_count": 94,
+    "type": "conference-paper",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Annual International Computer Software and Applications Conference (COMPSAC)",
+    "authors": [
+      "Murtadha N. Albasrawi",
+      "Natasha Jarus",
+      "Kamlesh Ashok Joshi",
+      "Sahra Sedigh"
+    ],
+    "institutions": [
+      "Missouri University of Science and Technology"
+    ],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2586632721",
+    "doi": "https://doi.org/10.1109/tnet.2017.2655462",
+    "title": "Smart Grid Enabled Mobile Networks: Jointly Optimizing BS Operation and Power Distribution",
+    "year": 2017,
+    "cited_by_count": 59,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE/ACM Transactions on Networking",
+    "authors": [
+      "Xueqing Huang",
+      "Tao Han",
+      "Nirwan Ansari"
+    ],
+    "institutions": [
+      "New Jersey Institute of Technology",
+      "University of North Carolina at Charlotte"
+    ],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2007623221",
+    "doi": "https://doi.org/10.1109/tsg.2013.2265264",
+    "title": "Smart Grid Infrastructure Using a Hybrid Network Architecture",
+    "year": 2013,
+    "cited_by_count": 120,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Transactions on Smart Grid",
+    "authors": [
+      "Fabiano Salvadori",
+      "Camila Seibel Gehrke",
+      "Adriano Costa de Oliveira",
+      "Maur\u00edcio De Campos",
+      "Paulo S\u00e9rgio Sausen"
+    ],
+    "institutions": [
+      "Universidade Federal da Para\u00edba",
+      "Universidade Federal de Campina Grande",
+      "Universidade Regional do Noroeste do Estado do Rio Grande do Sul"
+    ],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4383105359",
+    "doi": "https://doi.org/10.3390/smartcities6040079",
+    "title": "DC Microgrids: A Propitious Smart Grid Paradigm for Smart Cities",
+    "year": 2023,
+    "cited_by_count": 113,
+    "type": "review",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.mdpi.com/2624-6511/6/4/79/pdf?version=1688374072",
+    "source": "Smart Cities",
+    "authors": [
+      "Shriram Srinivasarangan Rangarajan",
+      "Rahul Raman",
+      "Amritpal Singh",
+      "Chandan Kumar Shiva",
+      "Ritesh Kumar"
+    ],
+    "institutions": [
+      "Clemson University",
+      "Indian Institute of Technology Dhanbad",
+      "SR University",
+      "University of the Ryukyus",
+      "Western Carolina University"
+    ],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2004126529",
+    "doi": "https://doi.org/10.1145/2425248.2425260",
+    "title": "Survivability analysis of power distribution in smart grids with active and reactive power modeling",
+    "year": 2012,
+    "cited_by_count": 25,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://dl.acm.org/doi/pdf/10.1145/2425248.2425260?download=true",
+    "source": "ACM SIGMETRICS Performance Evaluation Review",
+    "authors": [
+      "Daniel Sadoc Menasch\u00e9",
+      "Rosa M. M. Le\u00e3o",
+      "Edmundo de Souza e Silva",
+      "Alberto Avritzer",
+      "Sindhu Suresh"
+    ],
+    "institutions": [
+      "Centre Inria de l'Universit\u00e9 de Rennes",
+      "Duke University",
+      "Institut de Recherche en Informatique et Syst\u00e8mes Al\u00e9atoires",
+      "Institut national de recherche en sciences et technologies du num\u00e9rique",
+      "Karlsruhe Institute of Technology",
+      "Siemens (United States)"
+    ],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2520762790",
+    "doi": "https://doi.org/10.1002/9781118755471",
+    "title": "Smart Grid Handbook",
+    "year": 2016,
+    "cited_by_count": 55,
+    "type": "book",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Wiley eBooks",
+    "authors": [],
+    "institutions": [],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2588049901",
+    "doi": null,
+    "title": "Optimization of power load for the power distribution in the smart grids",
+    "year": 2013,
+    "cited_by_count": 0,
+    "type": "report",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "DR-NTU (Nanyang Technological University)",
+    "authors": [
+      "Chen, Su."
+    ],
+    "institutions": [],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2120335318",
+    "doi": "https://doi.org/10.1109/cdc.2011.6160539",
+    "title": "Exact power constraints in smart grid control",
+    "year": 2011,
+    "cited_by_count": 38,
+    "type": "conference-paper",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Conference on Decision and Control (CDC)",
+    "authors": [
+      "Klaus Trangb\u00e6k",
+      "Mette Petersen",
+      "Jan Dimon Bendtsen",
+      "Jakob Stoustrup"
+    ],
+    "institutions": [
+      "Aalborg University"
+    ],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1985558427",
+    "doi": "https://doi.org/10.1109/mpe.2008.931392",
+    "title": "The evolution of distribution",
+    "year": 2009,
+    "cited_by_count": 280,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE Power and Energy Magazine",
+    "authors": [
+      "Jiyuan Fan",
+      "Stuart Borlase"
+    ],
+    "institutions": [
+      "General Electric (United States)"
+    ],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1965776754",
+    "doi": "https://doi.org/10.1109/icems.2011.6073290",
+    "title": "Smart grid and renewable energy systems",
+    "year": 2011,
+    "cited_by_count": 62,
+    "type": "conference-paper",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://vbn.aau.dk/files/58638178/PREPRINT_smart_grid_and_renewable_energy_systems.pdf",
+    "source": "International Conference on Electrical Machines and Systems (ICEMS)",
+    "authors": [
+      "Frede Blaabjerg",
+      "Josep Maria Guerrero"
+    ],
+    "institutions": [
+      "Aalborg University",
+      "Universitat Polit\u00e8cnica de Catalunya"
+    ],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2078301664",
+    "doi": "https://doi.org/10.1109/ciced.2012.6508661",
+    "title": "A novel mechanism of channel allocation for power distribution in smart grid",
+    "year": 2012,
+    "cited_by_count": 1,
+    "type": "conference-paper",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "China International Conference on Electricity Distribution (CICED)",
+    "authors": [
+      "Chong Boon Tan",
+      "Kai Yu",
+      "Shi Chen",
+      "Han Su",
+      "Haifeng F. Wang"
+    ],
+    "institutions": [
+      "Chinese Academy of Sciences",
+      "Shanghai Institute of Microsystem and Information Technology"
+    ],
+    "tracks": [
+      "jk_grid_faculty"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2038269367",
+    "doi": "https://doi.org/10.1016/j.proeng.2012.06.123",
+    "title": "Potential Reduction in CO2 Emission and Saving in Electricity by Ground Source Heat Pump System for Space Heating Applications-A Study on Northern Part of India",
+    "year": 2012,
+    "cited_by_count": 49,
+    "type": "conference-paper",
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S187770581202036X/pdf",
+    "source": "Procedia Engineering",
+    "authors": [
+      "Sivasakthivel Thangavel",
+      "K. Murugesan",
+      "PK Sahoo"
+    ],
+    "institutions": [
+      "Indian Institute of Technology Roorkee"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1973607880",
+    "doi": "https://doi.org/10.1016/j.apenergy.2014.06.048",
+    "title": "Forecasting household consumer electricity load profiles with a combined physical and behavioral approach",
+    "year": 2014,
+    "cited_by_count": 135,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Applied Energy",
+    "authors": [
+      "Claes Sandels",
+      "Joakim Wid\u00e9n",
+      "Lars Nordstr\u00f6m"
+    ],
+    "institutions": [
+      "KTH Royal Institute of Technology",
+      "Uppsala University"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2040451577",
+    "doi": "https://doi.org/10.1016/j.enconman.2010.12.008",
+    "title": "Impact of energy storage in buildings on electricity demand side management",
+    "year": 2011,
+    "cited_by_count": 227,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Energy Conversion and Management",
+    "authors": [
+      "Waqar A. Qureshi",
+      "Nirmal\u2010Kumar C. Nair",
+      "Mohammed Mehdi Farid"
+    ],
+    "institutions": [
+      "University of Auckland"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4414956926",
+    "doi": "https://doi.org/10.1109/powertech59965.2025.11180634",
+    "title": "Impact of Space Heating Technologies on the Electricity Demand in Norwegian Detached Houses",
+    "year": 2025,
+    "cited_by_count": 2,
+    "type": "conference-paper",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "IEEE PowerTech Conference",
+    "authors": [
+      "Benjam\u00edn Manrique Delgado",
+      "Daniel Bjerkehagen",
+      "Harald Taxt Walnum",
+      "\u00c5se Lekang S\u00f8rensen"
+    ],
+    "institutions": [
+      "SINTEF Community",
+      "SINTEF Energy Research"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2004882910",
+    "doi": "https://doi.org/10.1016/j.buildenv.2006.07.023",
+    "title": "Application of latent heat thermal energy storage in buildings: State-of-the-art and outlook",
+    "year": 2006,
+    "cited_by_count": 802,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Building and Environment",
+    "authors": [
+      "Yinping Zhang",
+      "Guobing Zhou",
+      "Kunping Lin",
+      "Qunli Zhang",
+      "Hongfa Di"
+    ],
+    "institutions": [
+      "Tsinghua University"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2897404470",
+    "doi": "https://doi.org/10.1016/j.enbuild.2018.10.014",
+    "title": "Does heat pumps perform energy efficiently as we expected: Field tests and evaluations on various kinds of heat pump systems for space heating",
+    "year": 2018,
+    "cited_by_count": 113,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Energy and Buildings",
+    "authors": [
+      "Jiewen Deng",
+      "Qingpeng Wei",
+      "Mei Liang",
+      "He Shi",
+      "Hui Zhang"
+    ],
+    "institutions": [
+      "Tsinghua University"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4386130897",
+    "doi": "https://doi.org/10.1016/j.seta.2023.103405",
+    "title": "Ground and solar assisted heat pump systems for space heating and cooling applications in the northern region of India \u2013 A study on energy and CO2 saving potential",
+    "year": 2023,
+    "cited_by_count": 55,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Sustainable Energy Technologies and Assessments",
+    "authors": [
+      "Vikas Verma",
+      "Chandan Swaroop Meena",
+      "Sivasakthivel Thangavel",
+      "Ashwani Kumar",
+      "Tushar Choudhary"
+    ],
+    "institutions": [
+      "Central Building Research Institute",
+      "Indian Institute of Information Technology Design and Manufacturing Jabalpur",
+      "Maulana Azad National Institute of Technology",
+      "Tezpur University",
+      "University of the West of England"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2145955112",
+    "doi": null,
+    "title": "INTEGRATING WIND GENERATED ELECTRICITY WITH SPACE HEATING AND STORAGE BATTERIES",
+    "year": 2011,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "http://hdl.handle.net/10222/13181",
+    "source": "DalSpace (Dalhousie University)",
+    "authors": [
+      "Anirudh Muralidhar"
+    ],
+    "institutions": [
+      "Dalhousie University"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2892965478",
+    "doi": "https://doi.org/10.1016/j.apenergy.2018.09.181",
+    "title": "Model predictive control strategy applied to different types of building for space heating",
+    "year": 2018,
+    "cited_by_count": 97,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://repositori.udl.cat/server/api/core/bitstreams/836897a3-9b35-4de9-ab80-74c83bf0d7b2/content",
+    "source": "Applied Energy",
+    "authors": [
+      "Gohar Gholamibozanjani",
+      "Joan Tarragona",
+      "\u00c1lvaro de Gracia",
+      "C\u00e9sar C. Fern\u00e1ndez",
+      "Luisa F. Cabeza"
+    ],
+    "institutions": [
+      "Universitat de Lleida",
+      "University of Auckland",
+      "University of Perugia"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2996532609",
+    "doi": "https://doi.org/10.1016/j.joule.2019.11.011",
+    "title": "Electricity Load Implications of Space Heating Decarbonization Pathways",
+    "year": 2019,
+    "cited_by_count": 188,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://www.cell.com/article/S2542435119305781/pdf",
+    "source": "Joule",
+    "authors": [
+      "Michael B. Waite",
+      "Vijay Modi"
+    ],
+    "institutions": [
+      "Columbia University"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2020873643",
+    "doi": "https://doi.org/10.1016/0165-0572(87)90025-9",
+    "title": "Comparison of a weather-adjustment method with end-use load data for residential electricity use",
+    "year": 1987,
+    "cited_by_count": 3,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Resources and Energy",
+    "authors": [
+      "Richard Goelzt",
+      "Eric Hirst"
+    ],
+    "institutions": [
+      "Oak Ridge National Laboratory"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2956127089",
+    "doi": "https://doi.org/10.1016/j.enbuild.2019.07.013",
+    "title": "Estimating country-specific space heating threshold temperatures from national gas and electricity consumption data",
+    "year": 2019,
+    "cited_by_count": 35,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://arxiv.org/pdf/1904.02080",
+    "source": "Energy and Buildings",
+    "authors": [
+      "Smail Kozarcanin",
+      "Gorm Bruun Andresen",
+      "Iain Staffell"
+    ],
+    "institutions": [
+      "Aarhus University",
+      "Imperial College London"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2044849910",
+    "doi": "https://doi.org/10.1016/j.enbuild.2003.11.003",
+    "title": "Evaluation of fuel-switching opportunities in the residential sector",
+    "year": 2003,
+    "cited_by_count": 24,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://estudogeral.uc.pt/bitstream/10316/4068/1/file80f668f2b6a6486e9b784b8575039711.pdf",
+    "source": "Energy and Buildings",
+    "authors": [
+      "An\u00edbal T. de Almeida",
+      "Ana Lopes",
+      "Anabela Carvalho",
+      "Jorge Mariano",
+      "Catarina Nunes"
+    ],
+    "institutions": [
+      "Universidade Polit\u00e9cnica de Tomar",
+      "University of Coimbra"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1975833804",
+    "doi": "https://doi.org/10.1016/j.enbuild.2012.06.030",
+    "title": "Influence of residents on energy use in 57 Swedish houses measured during four winter days",
+    "year": 2012,
+    "cited_by_count": 28,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Energy and Buildings",
+    "authors": [
+      "Carolina Hiller"
+    ],
+    "institutions": [
+      "RISE Research Institutes of Sweden"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2052023280",
+    "doi": "https://doi.org/10.3390/en4030504",
+    "title": "Building Space Heating with a Solar-Assisted Heat Pump Using Roof-Integrated Solar Collectors",
+    "year": 2011,
+    "cited_by_count": 20,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.mdpi.com/1996-1073/4/3/504/pdf?version=1426592212",
+    "source": "Energies",
+    "authors": [
+      "Zhiyong Yang",
+      "Yiping Wang",
+      "Li Zhu"
+    ],
+    "institutions": [
+      "Tianjin University"
+    ],
+    "tracks": [
+      "himalayan_heating"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1994495052",
+    "doi": "https://doi.org/10.1016/j.plefa.2003.04.002",
+    "title": "Prostaglandin synthases: recent developments and a novel hypothesis",
+    "year": 2003,
+    "cited_by_count": 251,
+    "type": "review",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Prostaglandins, Leukotrienes and Essential Fatty Acids",
+    "authors": [
+      "Rachel J. A. Helliwell",
+      "Linda F. Adams",
+      "Murray David Mitchell"
+    ],
+    "institutions": [
+      "University of Auckland"
+    ],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4414648669",
+    "doi": "https://doi.org/10.1109/eeeic/icpseurope64998.2025.11169264",
+    "title": "Additive Weibull Survival Analysis of Distribution Transformers in the Presence of Censoring and Truncation",
+    "year": 2025,
+    "cited_by_count": 4,
+    "type": "conference-paper",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pure.tue.nl/ws/files/368812933/IEEE_EEEIC_N_Brekelmans_v7.pdf",
+    "source": "IEEE International Conference on Environment and Electrical Engineering and IEEE Industrial and Commercial Power Systems Europe (EEEIC / I&CPS Europe)",
+    "authors": [
+      "Niek Brekelmans",
+      "Yifan Zhang",
+      "Phuong Hong Nguyen",
+      "Anne van der Molen",
+      "Peter C. J. M. van der Wielen"
+    ],
+    "institutions": [
+      "Eindhoven University of Technology"
+    ],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2126853519",
+    "doi": "https://doi.org/10.1146/annurev.biochem.69.1.145",
+    "title": "Cyclooxygenases: Structural, Cellular, and Molecular Biology",
+    "year": 2000,
+    "cited_by_count": 3335,
+    "type": "review",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Annual Review of Biochemistry",
+    "authors": [
+      "William L. Smith",
+      "David L. DeWitt",
+      "R. Michael Garavito"
+    ],
+    "institutions": [
+      "Michigan State University"
+    ],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2398568392",
+    "doi": null,
+    "title": "Characteristics of prostaglandin H synthase.",
+    "year": 1983,
+    "cited_by_count": 17,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "PubMed",
+    "authors": [
+      "Richard J. Kulmacz",
+      "William E.M. Lands"
+    ],
+    "institutions": [],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1881833519",
+    "doi": "https://doi.org/10.1111/j.1432-1033.1992.tb16730.x",
+    "title": "Target size analysis of prostaglandin endoperoxide synthase: Radiation inactivation of both cyclooxygenase and peroxidase correlated with the monomer of 72 kDa",
+    "year": 1992,
+    "cited_by_count": 5,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "European Journal of Biochemistry",
+    "authors": [
+      "Hans Heinrich Ruf",
+      "Dietmar SCHUHN",
+      "Reiner DIETZ",
+      "Wolfgang Nastainczyk",
+      "M Nielsen"
+    ],
+    "institutions": [
+      "Fraunhofer-Gesellschaft",
+      "Saarland University",
+      "Sankt Hans Hospital"
+    ],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2146605723",
+    "doi": "https://doi.org/10.1172/jci115591",
+    "title": "In vivo cyclooxygenase expression in synovial tissues of patients with rheumatoid arthritis and osteoarthritis and rats with adjuvant and streptococcal cell wall arthritis.",
+    "year": 1992,
+    "cited_by_count": 371,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "http://www.jci.org/articles/view/115591/files/pdf",
+    "source": "Journal of Clinical Investigation",
+    "authors": [
+      "Hajime Sano",
+      "Timothy Hla",
+      "Jeanette A.M. Maier",
+      "Leslie J. Crofford",
+      "John P. Case"
+    ],
+    "institutions": [
+      "American Red Cross",
+      "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+      "National Institutes of Health",
+      "University of California San Diego"
+    ],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2418660555",
+    "doi": null,
+    "title": "Characterization of prostaglandin H2 synthetase.",
+    "year": 1980,
+    "cited_by_count": 9,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "PubMed",
+    "authors": [
+      "Frans J. van der Ouderaa",
+      "M. Buytenhek",
+      "D. A. van Dorp"
+    ],
+    "institutions": [],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1963878759",
+    "doi": "https://doi.org/10.1111/j.1460-9592.2008.02764.x",
+    "title": "Paracetamol (Acetaminophen): mechanisms of action",
+    "year": 2008,
+    "cited_by_count": 651,
+    "type": "review",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Pediatric Anesthesia",
+    "authors": [
+      "Brian Joseph Anderson"
+    ],
+    "institutions": [
+      "University of Auckland"
+    ],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4241195519",
+    "doi": "https://doi.org/10.1007/3-540-30439-8_28",
+    "title": "Prostaglandin-endoperoxide synthase",
+    "year": 2008,
+    "cited_by_count": 0,
+    "type": "book-chapter",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Springer eBooks",
+    "authors": [],
+    "institutions": [],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1553107571",
+    "doi": "https://doi.org/10.1016/s1054-3589(08)60669-9",
+    "title": "Inducible Cyclooxygenase and Nitric Oxide Synthase",
+    "year": 1995,
+    "cited_by_count": 235,
+    "type": "book-chapter",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Advances in pharmacology",
+    "authors": [
+      "Kenneth K. Wu"
+    ],
+    "institutions": [
+      "The University of Texas Health Science Center at Houston"
+    ],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2099620796",
+    "doi": "https://doi.org/10.1002/sim.4780111409",
+    "title": "The accelerated failure time model: A useful alternative to the cox regression model in survival analysis",
+    "year": 1992,
+    "cited_by_count": 1070,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Statistics in Medicine",
+    "authors": [
+      "L. J. Wei"
+    ],
+    "institutions": [
+      "Harvard University"
+    ],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2044003876",
+    "doi": "https://doi.org/10.1074/jbc.m100429200",
+    "title": "Coupling between Cyclooxygenase, Terminal Prostanoid Synthase, and Phospholipase A2",
+    "year": 2001,
+    "cited_by_count": 213,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://www.jbc.org/article/S0021925819770847/pdf",
+    "source": "Journal of Biological Chemistry",
+    "authors": [
+      "Noriko Ueno",
+      "Makoto Murakami",
+      "Toshihiro Tanioka",
+      "Ko Fujimori",
+      "Tadashi Tanabe"
+    ],
+    "institutions": [
+      "Japan Science and Technology Agency",
+      "National Cerebral and Cardiovascular Center Research Institute",
+      "SHOWA Medical University"
+    ],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W3194040044",
+    "doi": "https://doi.org/10.3389/fmolb.2021.711227",
+    "title": "Role of Copper on Mitochondrial Function and Metabolism",
+    "year": 2021,
+    "cited_by_count": 620,
+    "type": "review",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.frontiersin.org/articles/10.3389/fmolb.2021.711227/pdf",
+    "source": "Frontiers in Molecular Biosciences",
+    "authors": [
+      "Lina Mar\u00eda Ru\u00edz",
+      "Allan Libedinsky",
+      "\u00c1lvaro A. Elorza"
+    ],
+    "institutions": [
+      "Millennium Institute on Immunology and Immunotherapy",
+      "Universidad Andr\u00e9s Bello",
+      "Universidad Aut\u00f3noma de Chile"
+    ],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2070386995",
+    "doi": "https://doi.org/10.1016/0005-2760(91)90032-d",
+    "title": "Prostaglandin endoperoxide synthase: regulation of enzyme expression",
+    "year": 1991,
+    "cited_by_count": 691,
+    "type": "review",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "Biochimica et Biophysica Acta (BBA) - Lipids and Lipid Metabolism",
+    "authors": [
+      "David L. DeWitt"
+    ],
+    "institutions": [
+      "Michigan State University"
+    ],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2149729810",
+    "doi": "https://doi.org/10.1096/fj.04-2582fje",
+    "title": "ABAD enhances A\u03b2\u2010induced cell stress via mitochondrial dysfunction",
+    "year": 2005,
+    "cited_by_count": 293,
+    "type": "article",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "source": "The FASEB Journal",
+    "authors": [
+      "Kazuhiro Takuma",
+      "Jun Yao",
+      "Jianmin Huang",
+      "Hongwei Xu",
+      "Xi Chen"
+    ],
+    "institutions": [
+      "Augusta University",
+      "Columbia University",
+      "Columbia University Irving Medical Center",
+      "Kobe Gakuin University",
+      "Nathan Kline Institute for Psychiatric Research",
+      "New York University"
+    ],
+    "tracks": [
+      "dt_survival_ml"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4404339291",
+    "doi": "https://doi.org/10.37256/jeee.3220245582",
+    "title": "Optimal Design of an Off-Grid Solar Energy System Integrated with a Diesel Generator for Urban Areas in Pakistan",
+    "year": 2024,
+    "cited_by_count": 2,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://ojs.wiserpub.com/index.php/JEEE/article/download/5582/2713",
+    "source": "Journal of Electronics and Electrical Engineering",
+    "authors": [
+      "Muhammad Kashif",
+      "M. Tariq Iqbal",
+      "Mohsin Jamil"
+    ],
+    "institutions": [
+      "Memorial University of Newfoundland"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4280636616",
+    "doi": "https://doi.org/10.3390/su14105757",
+    "title": "Optimization of On-Grid Hybrid Renewable Energy System: A Case Study on Azad Jammu and Kashmir",
+    "year": 2022,
+    "cited_by_count": 30,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.mdpi.com/2071-1050/14/10/5757/pdf?version=1652175708",
+    "source": "Sustainability",
+    "authors": [
+      "Mohsin Shahzad",
+      "Arsalan Qadir",
+      "Noman Ullah",
+      "Zahid Mahmood",
+      "Mohamad Naufal Mohamad Saad"
+    ],
+    "institutions": [
+      "COMSATS University Islamabad",
+      "Universiti Teknologi Petronas"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4407223922",
+    "doi": "https://doi.org/10.62225/2583049x.2025.5.1.3720",
+    "title": "Techno-Economic Feasibility Analysis of PM Surya Ghar - Muft Bijli Yojana in Jammu & Kashmir, India: A GIS-Based and Financial Modeling Approach",
+    "year": 2025,
+    "cited_by_count": 5,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://www.multiresearchjournal.com/admin/uploads/archives/archive-1738850419.pdf",
+    "source": "International Journal of Advanced Multidisciplinary Research and Studies",
+    "authors": [
+      "Ward Ul Hijaz Paul",
+      "Raof Ahmad Khan",
+      "Danish Hamid"
+    ],
+    "institutions": [],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4205104671",
+    "doi": "https://doi.org/10.24112/jaes.060001",
+    "title": "Indian Electricity System Transition and Its Challenges: A Review",
+    "year": 2022,
+    "cited_by_count": 16,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://ejournals.lib.hkbu.edu.hk/index.php/jaes/article/download/1938/1938",
+    "source": "Journal of Asian Energy Studies",
+    "authors": [
+      "Balasubramanian Sambasivam",
+      "P. Balachandra"
+    ],
+    "institutions": [
+      "Indian Institute of Science Bangalore"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4221058582",
+    "doi": "https://doi.org/10.3390/en15062141",
+    "title": "Economic Integration of Renewable and Conventional Power Sources\u2014A Case Study",
+    "year": 2022,
+    "cited_by_count": 43,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.mdpi.com/1996-1073/15/6/2141/pdf?version=1647502362",
+    "source": "Energies",
+    "authors": [
+      "Muhammad Mateen Afzal Awan",
+      "Muhammad Yaqoob Javed",
+      "Aamer Bilal Asghar",
+      "Krzysztof Ejsmont",
+      "Zia-ur-Rehman"
+    ],
+    "institutions": [
+      "COMSATS University Islamabad",
+      "Mirpur University of Science and Technology",
+      "University of Management and Technology",
+      "Warsaw University of Technology"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7249944232",
+    "doi": "https://doi.org/10.71317/kjard.2.12.2026.1233",
+    "title": "AI-Optimized Hybrid Solar\u2013Wind\u2013Battery Microgrids for Reliable Renewable Electricity Supply in Remote and Off-Grid Regions of Pakistan",
+    "year": 2026,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://rjsaonline.org/index.php/KJARD/article/download/1233/1711",
+    "source": "Kashmir Journal of Academic Research and Development",
+    "authors": [
+      "Abdul Rehman",
+      "Muhammad Mahboob Elahi",
+      "Tehreem Rafique"
+    ],
+    "institutions": [
+      "University of Agriculture Faisalabad"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2602980131",
+    "doi": "https://doi.org/10.18510/ijsrtm.2015.321",
+    "title": "Energy Conservation in Households in Urban Areas in India",
+    "year": 2015,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "http://www.cs.columbia.edu/~mdavies/energy/ncei.pdf",
+    "source": "International Journal of Students' Research in Technology & Management",
+    "authors": [
+      "Aashee Garg",
+      "Anusha Agarwal"
+    ],
+    "institutions": [],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2808758385",
+    "doi": "https://doi.org/10.25560/58881",
+    "title": "Assessing the potential for photovoltaic technology to mitigate greenhouse gas emissions:life cycle analysis and energy systems modelling for electricity access in rural India",
+    "year": 2017,
+    "cited_by_count": 6,
+    "type": "dissertation",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://doi.org/10.25560/58881",
+    "source": "Spiral (Imperial College London)",
+    "authors": [
+      "Philip Sandwell"
+    ],
+    "institutions": [
+      "Imperial College London"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4410742706",
+    "doi": "https://doi.org/10.1080/14786451.2025.2509021",
+    "title": "Optimised sustainable energy supply alternatives for Libyan utilities under unsubsidised tariff conditions",
+    "year": 2025,
+    "cited_by_count": 2,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/14786451.2025.2509021?needAccess=true",
+    "source": "International Journal of Sustainable Energy",
+    "authors": [
+      "Feras Alasali",
+      "Mohamed Almaktar",
+      "William Holderbaum"
+    ],
+    "institutions": [
+      "College of Electrical and Electronics Technology",
+      "Hashemite University",
+      "University of Salford"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7133516895",
+    "doi": "https://doi.org/10.48336/177",
+    "title": "Design, analysis, simulation, and control of a cost-optimized hybrid power system for urban Pakistan",
+    "year": 2025,
+    "cited_by_count": 0,
+    "type": "dissertation",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://memorial.scholaris.ca/bitstreams/dc64cc10-7aaf-433e-aba9-9374a2fad0f2/download",
+    "source": "Memorial University Research Repository (Memorial University)",
+    "authors": [
+      "Muhammad Kashif"
+    ],
+    "institutions": [
+      "Memorial University of Newfoundland"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4392908605",
+    "doi": "https://doi.org/10.1109/access.2024.3376409",
+    "title": "Techno-Economic Feasibility of Hybrid Energy Systems Installation in Pakistan",
+    "year": 2024,
+    "cited_by_count": 41,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10468593.pdf",
+    "source": "IEEE Access",
+    "authors": [
+      "Osamah Khaled",
+      "Muhammad Zahid",
+      "Tausif Zahid",
+      "Tehseen Ilahi"
+    ],
+    "institutions": [
+      "Riphah International University"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W7238810157",
+    "doi": "https://doi.org/10.3390/biomimetics11110846",
+    "title": "Bio-Inspired Multi-Objective Optimization for Engineering Systems: Development and Application to Hybrid Renewable Energy System Design",
+    "year": 2026,
+    "cited_by_count": 0,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.3390/biomimetics11110846",
+    "source": "Biomimetics",
+    "authors": [
+      "Arturo-C\u00e9sar Mart\u00ednez-Arellano",
+      "Hern\u00e1n Peraza-V\u00e1zquez",
+      "Adri\u00e1n Ferm\u00edn Pe\u00f1a-Delgado"
+    ],
+    "institutions": [
+      "Centro de Investigaci\u00f3n en Ciencia Aplicada y Tecnolog\u00eda Avanzada, Unidad Altamira",
+      "Instituto Polit\u00e9cnico Nacional",
+      "Universidad Tecnol\u00f3gica de Altamira, Tamaulipas"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2259437558",
+    "doi": "https://doi.org/10.2172/1052904",
+    "title": "Opportunities and Challenges for Solar Minigrid Development in Rural India",
+    "year": 2012,
+    "cited_by_count": 31,
+    "type": "report",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://www.osti.gov/servlets/purl/1052904",
+    "source": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "authors": [
+      "Nisha Thirumurthy",
+      "Laura Harrington",
+      "Daniel Mart\u00edn",
+      "Leena Thomas",
+      "Jigmet Takpa"
+    ],
+    "institutions": [
+      "National Laboratory of the Rockies"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4382751269",
+    "doi": "https://doi.org/10.1109/access.2023.3291010",
+    "title": "Optimization, Design, and Feasibility Analysis of a Grid-Integrated Hybrid AC/DC Microgrid System for Rural Electrification",
+    "year": 2023,
+    "cited_by_count": 127,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10168892.pdf",
+    "source": "IEEE Access",
+    "authors": [
+      "Nallolla Chinna Alluraiah",
+      "P. Vijayapriya"
+    ],
+    "institutions": [
+      "Vellore Institute of Technology University"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4413226117",
+    "doi": "https://doi.org/10.1007/s43621-025-01745-1",
+    "title": "Optimization and techno-economic-environmental analysis of a grid-tied hybrid renewable energy system for a subtropical Indian University",
+    "year": 2025,
+    "cited_by_count": 14,
+    "type": "article",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s43621-025-01745-1.pdf",
+    "source": "Discover Sustainability",
+    "authors": [
+      "Akhlaque Ahmad Khan",
+      "Ahmad Faiz Minai",
+      "Abdullatif Hakami",
+      "Mohammed Alkahtani",
+      "Hasmat Malik"
+    ],
+    "institutions": [
+      "Graphic Era University",
+      "Integral University",
+      "University of Bisha",
+      "University of Technology Malaysia"
+    ],
+    "tracks": [
+      "backup_gen_kashmir"
+    ]
+  }
+]

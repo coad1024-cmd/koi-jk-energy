@@ -1,0 +1,106 @@
+{
+  "wani_2026_tdei": {
+    "doi": "10.1109/tdei.2026.3757810",
+    "year": 2026,
+    "title": "A Hybrid GRA-AHP Artificial Intelligence Framework for Assessing the Overall Health Index for Outdoor Power Transformers in Cold Climatic Environments",
+    "venue": "IEEE Transactions on Dielectrics and Electrical Insulation",
+    "authors": [
+      {
+        "name": "Nasir Ul Islam Wani",
+        "institutions": [
+          "National Institute of Technology Srinagar"
+        ]
+      },
+      {
+        "name": "Chilaka Ranga",
+        "institutions": [
+          "National Institute of Technology Raipur"
+        ]
+      },
+      {
+        "name": "Neeraj Gupta",
+        "institutions": [
+          "National Institute of Technology Srinagar"
+        ]
+      },
+      {
+        "name": "Aluri Aiswarya",
+        "institutions": [
+          "National Institute of Technology Raipur"
+        ]
+      }
+    ],
+    "oa_status": "closed",
+    "abstract": "This paper presents a new hybrid grey relational analysis (GRA) and analytic hierarchy process (AHP) based artificial neural network (ANN) model to estimate the overall health index (OHI) for outdoor power transformers, especially operating in cold climatic conditions. The most significant attributes with respect to the cold climatic issues of transformers are considered in the analysis. GRA and AHP are employed to establish inter-attribute correlations and prioritization, respectively. The categorized and prioritized attributes are then considered as inputs to the proposed GRA-AHP based ANN model. Diagnostic data of 730 real transformers owned by KPDCL and HPSEB are used for training and testing of the developed model. Predictive performance of the proposed model is evaluated using standard statistical indices including MSE, RMSE, and R2. Also outputs of the proposed model is compared with the Standard IEEE C57.101-2019 and C57.106-2016 and the similar existing method. The model achieved an accuracy of 97.12%. Integration of GRA and AHP generates the proposed model more superior and accurate over the existing health assessment models. Moreover, GRA based data normalization overcomes several complexity issues that are raised due to diverse attributes like \u201csmaller-the-better\u201d and \u201clarger-the-better\u201d. The present approach mitigates data uncertainty and enhances the decision reliability. It shall also provide an appropriate and effective monitoring guidance for the power transformers especially installed in cold climatic conditions."
+  },
+  "iust_2024_eprime": {
+    "doi": "10.1016/j.prime.2024.100872",
+    "year": 2024,
+    "title": "Innovative solutions for sustainable space heating: Integrating solar air heaters and low-cost retrofitting windows for hilly region of Kashmir",
+    "venue": "e-Prime - Advances in Electrical Engineering Electronics and Energy",
+    "authors": [
+      {
+        "name": "Ahmed Sharique Anees",
+        "institutions": [
+          "Islamic University of Science and Technology",
+          "Islamic University of Science and Technology, Kashmir"
+        ]
+      },
+      {
+        "name": "Salman Ahmad",
+        "institutions": [
+          "Islamic University of Science and Technology",
+          "Islamic University of Science and Technology, Kashmir"
+        ]
+      },
+      {
+        "name": "Rayes Ahmad Lone",
+        "institutions": [
+          "Islamic University of Science and Technology",
+          "Islamic University of Science and Technology, Kashmir"
+        ]
+      },
+      {
+        "name": "Zahoor Ahmad Ganie",
+        "institutions": [
+          "Islamic University of Science and Technology",
+          "Islamic University of Science and Technology, Kashmir"
+        ]
+      }
+    ],
+    "oa_status": "gold",
+    "abstract": "The Kashmir valley experiences a moderate climate, characterized by cool springs and autumns, mild summers, and cold winters, necessitating heating for approximately 5\u20136 months annually. Due to unreliable power supply, traditional heating methods such as gas heaters, wood fires, or Kangri's are often relied upon, despite their adverse health and environmental impacts due to emissions of toxic gases. Therefore, there is a need of transition towards non-conventional energy sources. Solar air heaters emerge as a viable option, converting solar radiation into thermal heat which is then delivered to living or working spaces. In addition to minimizing energy requirements for space heating, strategies to reduce heat loss can further enhance energy efficiency. Developing low-cost retrofit window solutions to improve the thermal efficiency of existing windows proves instrumental in this regard. Retrofit windows, designed to fit into existing frames, improve insulation and reduce energy loss without requiring costly renovations. The primary aim of these retrofit windows is to optimize energy efficiency affordably, minimizing heat transfer and preventing air leaks, thereby reducing energy consumption and utility bills while enhancing indoor comfort by maintaining stable temperatures. The several tests were conducted on a thermally insulated test room of size 12\u00d78*10 cubic feet room for solar air heaters under various atmospheric conditions gives a temperature increases of up to 10 \u00b0C within one hour under different parameters. Furthermore, retrofitting demonstrated a 45.69 % reduction in energy requirements at a very affordable cost."
+  },
+  "e3s_atc_2026": {
+    "doi": "10.1051/e3sconf/202676700146",
+    "year": 2026,
+    "title": "Aggregate technical and commercial loss reduction and cost recovery of Indian state distribution utilities: A state-level panel analysis",
+    "venue": "E3S Web of Conferences",
+    "authors": [
+      {
+        "name": "G. Praveen Kumar",
+        "institutions": []
+      },
+      {
+        "name": "K. Mallikarjuna",
+        "institutions": []
+      },
+      {
+        "name": "Din Bandhu",
+        "institutions": [
+          "Prince Mohammad bin Fahd University"
+        ]
+      },
+      {
+        "name": "B. Madhuri",
+        "institutions": []
+      },
+      {
+        "name": "T. Suganthi",
+        "institutions": []
+      }
+    ],
+    "oa_status": "diamond",
+    "abstract": "Aggregate technical and commercial (AT&C) loss and the gap between the average cost of supply (ACS) and the average revenue realised (ARR) are headline indicators of Indian power distribution utilities. This study assembles a balanced state-level panel of 30 states and union territories for FY2018-19 to FY2024-25 from five editions of the Power Finance Corporation report on the performance of power utilities, combining state-owned and private utilities within each state. The national AT&C loss fell from 21.4 % to 15.0 %, with billing and collection efficiency contributing almost equally (52 % and 48 %). The cash-adjusted ACS\u2013ARR gap narrowed from Rs 0.84 to Rs 0.07 per kWh, and cost recovery rose from 86.1 % to 99.1 %, as ARR grew by 5.2 % per year against 2.7 % for ACS. AT&C loss fell in 25 of the 30 states, and states with higher initial losses improved faster (\u03b2-convergence slope \u22120.41, p < 0.001). A two-way fixed-effects model shows that each percentage point of AT&C reduction narrows the gap by Rs 0.068 per kWh, which accounts for more than half of the observed gap closure. The energy recovered in FY2024-25 is about 94 TWh, worth about Rs 66,000 crore per year."
+  }
+}
