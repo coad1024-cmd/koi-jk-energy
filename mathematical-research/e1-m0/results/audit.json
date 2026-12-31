@@ -1,0 +1,2003 @@
+{
+  "blockers": {
+    "G-E1-03": "Weather aggregation window and its alignment with the Grid-India operating day require source evidence.",
+    "G-E1-04": "Document a matching weather mask or a stable external proxy across the series.",
+    "G-E1-05": "Obtain dated direct reports or an authoritative boundary crosswalk around the 2019 transition, or authorize explicitly stratified analysis after checking per-era fold feasibility."
+  },
+  "coverage_by_month": {
+    "2013-01": {
+      "calendar_days": 31,
+      "joined": 7,
+      "joined_temperature_max_k": "258.60056",
+      "joined_temperature_min_k": "249.7665",
+      "paired_corrected": 7,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 24,
+        "raw:absent_date": 24,
+        "weather:usable": 24
+      }
+    },
+    "2013-02": {
+      "calendar_days": 28,
+      "joined": 0,
+      "joined_temperature_max_k": null,
+      "joined_temperature_min_k": null,
+      "paired_corrected": 0,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 28,
+        "raw:absent_date": 28,
+        "weather:usable": 28
+      }
+    },
+    "2013-03": {
+      "calendar_days": 31,
+      "joined": 1,
+      "joined_temperature_max_k": "266.84766",
+      "joined_temperature_min_k": "266.84766",
+      "paired_corrected": 1,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 30,
+        "raw:absent_date": 30,
+        "weather:usable": 30
+      }
+    },
+    "2013-04": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "273.99188",
+      "joined_temperature_min_k": "265.8582",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2013-05": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "279.17294",
+      "joined_temperature_min_k": "270.6606",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2013-06": {
+      "calendar_days": 30,
+      "joined": 27,
+      "joined_temperature_max_k": "283.61526",
+      "joined_temperature_min_k": "276.1883",
+      "paired_corrected": 27,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 3,
+        "raw:absent_date": 3,
+        "weather:usable": 3
+      }
+    },
+    "2013-07": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "288.26227",
+      "joined_temperature_min_k": "281.8551",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2013-08": {
+      "calendar_days": 31,
+      "joined": 28,
+      "joined_temperature_max_k": "286.5331",
+      "joined_temperature_min_k": "282.5779",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 3,
+        "raw:absent_date": 3,
+        "weather:usable": 3
+      }
+    },
+    "2013-09": {
+      "calendar_days": 30,
+      "joined": 27,
+      "joined_temperature_max_k": "282.98608",
+      "joined_temperature_min_k": "276.55075",
+      "paired_corrected": 27,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 3,
+        "raw:absent_date": 3,
+        "weather:usable": 3
+      }
+    },
+    "2013-10": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "282.17633",
+      "joined_temperature_min_k": "267.25064",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2013-11": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "269.4367",
+      "joined_temperature_min_k": "259.74142",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2013-12": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "265.75436",
+      "joined_temperature_min_k": "254.74678",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2014-01": {
+      "calendar_days": 31,
+      "joined": 24,
+      "joined_temperature_max_k": "262.50272",
+      "joined_temperature_min_k": "254.59953",
+      "paired_corrected": 24,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 7,
+        "raw:absent_date": 7,
+        "weather:usable": 7
+      }
+    },
+    "2014-02": {
+      "calendar_days": 28,
+      "joined": 28,
+      "joined_temperature_max_k": "263.63248",
+      "joined_temperature_min_k": "255.59721",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {}
+    },
+    "2014-03": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "268.64163",
+      "joined_temperature_min_k": "260.10397",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2014-04": {
+      "calendar_days": 30,
+      "joined": 28,
+      "joined_temperature_max_k": "273.7233",
+      "joined_temperature_min_k": "264.5177",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "corrected:conflict": 1,
+        "raw:absent_date": 1,
+        "raw:conflict": 1,
+        "weather:usable": 2
+      }
+    },
+    "2014-05": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "277.3922",
+      "joined_temperature_min_k": "271.8014",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2014-06": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "283.10486",
+      "joined_temperature_min_k": "275.13174",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2014-07": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "287.01904",
+      "joined_temperature_min_k": "281.56372",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2014-08": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "286.7999",
+      "joined_temperature_min_k": "280.4951",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2014-09": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "281.54156",
+      "joined_temperature_min_k": "277.03955",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2014-10": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "280.0421",
+      "joined_temperature_min_k": "267.9598",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2014-11": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "270.37543",
+      "joined_temperature_min_k": "260.44388",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2014-12": {
+      "calendar_days": 31,
+      "joined": 29,
+      "joined_temperature_max_k": "263.43564",
+      "joined_temperature_min_k": "254.36089",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "corrected:conflict": 1,
+        "raw:absent_date": 1,
+        "raw:conflict": 1,
+        "weather:usable": 2
+      }
+    },
+    "2015-01": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "264.00797",
+      "joined_temperature_min_k": "255.45207",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2015-02": {
+      "calendar_days": 28,
+      "joined": 28,
+      "joined_temperature_max_k": "267.3472",
+      "joined_temperature_min_k": "257.28018",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {}
+    },
+    "2015-03": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "270.57394",
+      "joined_temperature_min_k": "259.69495",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2015-04": {
+      "calendar_days": 30,
+      "joined": 28,
+      "joined_temperature_max_k": "272.34607",
+      "joined_temperature_min_k": "266.72134",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "corrected:conflict": 1,
+        "raw:absent_date": 1,
+        "raw:conflict": 1,
+        "weather:usable": 2
+      }
+    },
+    "2015-05": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "276.74695",
+      "joined_temperature_min_k": "268.5143",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2015-06": {
+      "calendar_days": 30,
+      "joined": 27,
+      "joined_temperature_max_k": "280.57773",
+      "joined_temperature_min_k": "274.53638",
+      "paired_corrected": 27,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 3,
+        "raw:absent_date": 3,
+        "weather:usable": 3
+      }
+    },
+    "2015-07": {
+      "calendar_days": 31,
+      "joined": 28,
+      "joined_temperature_max_k": "285.73312",
+      "joined_temperature_min_k": "280.6012",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 3,
+        "raw:absent_date": 3,
+        "weather:usable": 3
+      }
+    },
+    "2015-08": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "285.82126",
+      "joined_temperature_min_k": "281.0548",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2015-09": {
+      "calendar_days": 30,
+      "joined": 27,
+      "joined_temperature_max_k": "282.67215",
+      "joined_temperature_min_k": "272.96445",
+      "paired_corrected": 27,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 3,
+        "raw:absent_date": 3,
+        "weather:usable": 3
+      }
+    },
+    "2015-10": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "275.9207",
+      "joined_temperature_min_k": "264.98425",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2015-11": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "269.69498",
+      "joined_temperature_min_k": "259.0779",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2015-12": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "265.30167",
+      "joined_temperature_min_k": "253.30695",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2016-01": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "264.19284",
+      "joined_temperature_min_k": "255.22813",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2016-02": {
+      "calendar_days": 29,
+      "joined": 28,
+      "joined_temperature_max_k": "266.0409",
+      "joined_temperature_min_k": "257.40735",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2016-03": {
+      "calendar_days": 31,
+      "joined": 28,
+      "joined_temperature_max_k": "269.5925",
+      "joined_temperature_min_k": "262.43716",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 3,
+        "raw:absent_date": 3,
+        "weather:usable": 3
+      }
+    },
+    "2016-04": {
+      "calendar_days": 30,
+      "joined": 29,
+      "joined_temperature_max_k": "273.11835",
+      "joined_temperature_min_k": "268.33246",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2016-05": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "279.10608",
+      "joined_temperature_min_k": "272.07736",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:conflict": 1,
+        "raw:conflict": 1,
+        "weather:usable": 1
+      }
+    },
+    "2016-06": {
+      "calendar_days": 30,
+      "joined": 27,
+      "joined_temperature_max_k": "286.09537",
+      "joined_temperature_min_k": "278.71857",
+      "paired_corrected": 27,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 3,
+        "raw:absent_date": 3,
+        "weather:usable": 3
+      }
+    },
+    "2016-07": {
+      "calendar_days": 31,
+      "joined": 29,
+      "joined_temperature_max_k": "287.0458",
+      "joined_temperature_min_k": "282.74405",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 2,
+        "raw:absent_date": 2,
+        "weather:usable": 2
+      }
+    },
+    "2016-08": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "286.86282",
+      "joined_temperature_min_k": "282.26248",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2016-09": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "284.64548",
+      "joined_temperature_min_k": "279.41232",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2016-10": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "281.71875",
+      "joined_temperature_min_k": "270.29398",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:conflict": 1,
+        "raw:conflict": 1,
+        "weather:usable": 1
+      }
+    },
+    "2016-11": {
+      "calendar_days": 30,
+      "joined": 27,
+      "joined_temperature_max_k": "270.6865",
+      "joined_temperature_min_k": "264.68423",
+      "paired_corrected": 27,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 3,
+        "raw:absent_date": 3,
+        "weather:usable": 3
+      }
+    },
+    "2016-12": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "265.66855",
+      "joined_temperature_min_k": "258.7336",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2017-01": {
+      "calendar_days": 31,
+      "joined": 29,
+      "joined_temperature_max_k": "265.4974",
+      "joined_temperature_min_k": "251.73744",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 2,
+        "raw:absent_date": 2,
+        "weather:usable": 2
+      }
+    },
+    "2017-02": {
+      "calendar_days": 28,
+      "joined": 17,
+      "joined_temperature_max_k": "266.99954",
+      "joined_temperature_min_k": "257.10913",
+      "paired_corrected": 17,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 11,
+        "raw:absent_date": 11,
+        "weather:usable": 11
+      }
+    },
+    "2017-03": {
+      "calendar_days": 31,
+      "joined": 21,
+      "joined_temperature_max_k": "272.28995",
+      "joined_temperature_min_k": "259.59607",
+      "paired_corrected": 21,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 10,
+        "raw:absent_date": 10,
+        "weather:usable": 10
+      }
+    },
+    "2017-04": {
+      "calendar_days": 30,
+      "joined": 28,
+      "joined_temperature_max_k": "274.87778",
+      "joined_temperature_min_k": "264.26047",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "corrected:conflict": 1,
+        "raw:absent_date": 1,
+        "raw:conflict": 1,
+        "weather:usable": 2
+      }
+    },
+    "2017-05": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "279.09512",
+      "joined_temperature_min_k": "269.36008",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2017-06": {
+      "calendar_days": 30,
+      "joined": 29,
+      "joined_temperature_max_k": "283.43286",
+      "joined_temperature_min_k": "276.50137",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2017-07": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "286.9467",
+      "joined_temperature_min_k": "282.62692",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2017-08": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "287.2184",
+      "joined_temperature_min_k": "281.90274",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2017-09": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "282.96005",
+      "joined_temperature_min_k": "278.7991",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2017-10": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "279.31482",
+      "joined_temperature_min_k": "270.85306",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2017-11": {
+      "calendar_days": 30,
+      "joined": 28,
+      "joined_temperature_max_k": "272.8234",
+      "joined_temperature_min_k": "260.6522",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 2,
+        "raw:absent_date": 2,
+        "weather:usable": 2
+      }
+    },
+    "2017-12": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "267.0394",
+      "joined_temperature_min_k": "255.42024",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2018-01": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "265.71793",
+      "joined_temperature_min_k": "253.97878",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2018-02": {
+      "calendar_days": 28,
+      "joined": 28,
+      "joined_temperature_max_k": "266.96378",
+      "joined_temperature_min_k": "258.1101",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {}
+    },
+    "2018-03": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "270.00955",
+      "joined_temperature_min_k": "261.0323",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2018-04": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "273.37735",
+      "joined_temperature_min_k": "268.0741",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2018-05": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "278.03323",
+      "joined_temperature_min_k": "271.4923",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2018-06": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "282.35062",
+      "joined_temperature_min_k": "277.6241",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2018-07": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "286.1404",
+      "joined_temperature_min_k": "279.25958",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2018-08": {
+      "calendar_days": 31,
+      "joined": 26,
+      "joined_temperature_max_k": "288.21744",
+      "joined_temperature_min_k": "282.89706",
+      "paired_corrected": 26,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 5,
+        "raw:absent_date": 5,
+        "weather:usable": 5
+      }
+    },
+    "2018-09": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "285.197",
+      "joined_temperature_min_k": "271.56894",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2018-10": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "271.3226",
+      "joined_temperature_min_k": "263.63425",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2018-11": {
+      "calendar_days": 30,
+      "joined": 29,
+      "joined_temperature_max_k": "270.68073",
+      "joined_temperature_min_k": "259.14377",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2018-12": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "261.99744",
+      "joined_temperature_min_k": "254.37538",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2019-01": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "263.45935",
+      "joined_temperature_min_k": "251.49696",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2019-02": {
+      "calendar_days": 28,
+      "joined": 26,
+      "joined_temperature_max_k": "264.69293",
+      "joined_temperature_min_k": "257.1649",
+      "paired_corrected": 26,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "corrected:conflict": 1,
+        "raw:absent_date": 1,
+        "raw:conflict": 1,
+        "weather:usable": 2
+      }
+    },
+    "2019-03": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "270.08505",
+      "joined_temperature_min_k": "260.1445",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2019-04": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "274.8879",
+      "joined_temperature_min_k": "266.8713",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2019-05": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "277.9635",
+      "joined_temperature_min_k": "270.48184",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2019-06": {
+      "calendar_days": 30,
+      "joined": 29,
+      "joined_temperature_max_k": "280.01413",
+      "joined_temperature_min_k": "275.30438",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2019-07": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "285.60098",
+      "joined_temperature_min_k": "278.60486",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2019-08": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "285.77567",
+      "joined_temperature_min_k": "279.01797",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2019-09": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "285.03207",
+      "joined_temperature_min_k": "279.13223",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2019-10": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "277.30273",
+      "joined_temperature_min_k": "269.6782",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2019-11": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "272.19913",
+      "joined_temperature_min_k": "257.2164",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2019-12": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "262.56143",
+      "joined_temperature_min_k": "252.54903",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2020-01": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "264.4629",
+      "joined_temperature_min_k": "253.89302",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2020-02": {
+      "calendar_days": 29,
+      "joined": 29,
+      "joined_temperature_max_k": "267.07285",
+      "joined_temperature_min_k": "254.19835",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {}
+    },
+    "2020-03": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "268.36853",
+      "joined_temperature_min_k": "262.53275",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2020-04": {
+      "calendar_days": 30,
+      "joined": 29,
+      "joined_temperature_max_k": "274.44617",
+      "joined_temperature_min_k": "264.78476",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2020-05": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "279.29868",
+      "joined_temperature_min_k": "272.29068",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2020-06": {
+      "calendar_days": 30,
+      "joined": 28,
+      "joined_temperature_max_k": "283.925",
+      "joined_temperature_min_k": "276.86923",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 2,
+        "raw:absent_date": 2,
+        "weather:usable": 2
+      }
+    },
+    "2020-07": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "286.56174",
+      "joined_temperature_min_k": "281.0629",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2020-08": {
+      "calendar_days": 31,
+      "joined": 18,
+      "joined_temperature_max_k": "289.13818",
+      "joined_temperature_min_k": "282.62576",
+      "paired_corrected": 18,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 13,
+        "raw:absent_date": 13,
+        "weather:usable": 13
+      }
+    },
+    "2020-09": {
+      "calendar_days": 30,
+      "joined": 14,
+      "joined_temperature_max_k": "285.23605",
+      "joined_temperature_min_k": "277.68735",
+      "paired_corrected": 14,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 16,
+        "raw:absent_date": 16,
+        "weather:usable": 16
+      }
+    },
+    "2020-10": {
+      "calendar_days": 31,
+      "joined": 22,
+      "joined_temperature_max_k": "278.20444",
+      "joined_temperature_min_k": "269.82385",
+      "paired_corrected": 22,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 9,
+        "raw:absent_date": 9,
+        "weather:usable": 9
+      }
+    },
+    "2020-11": {
+      "calendar_days": 30,
+      "joined": 26,
+      "joined_temperature_max_k": "270.54803",
+      "joined_temperature_min_k": "257.1655",
+      "paired_corrected": 26,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 4,
+        "raw:absent_date": 4,
+        "weather:usable": 4
+      }
+    },
+    "2020-12": {
+      "calendar_days": 31,
+      "joined": 28,
+      "joined_temperature_max_k": "265.39188",
+      "joined_temperature_min_k": "251.45418",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 3,
+        "raw:absent_date": 3,
+        "weather:usable": 3
+      }
+    },
+    "2021-01": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "263.63657",
+      "joined_temperature_min_k": "253.90419",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2021-02": {
+      "calendar_days": 28,
+      "joined": 27,
+      "joined_temperature_max_k": "268.674",
+      "joined_temperature_min_k": "258.58704",
+      "paired_corrected": 27,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2021-03": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "272.12534",
+      "joined_temperature_min_k": "261.80078",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2021-04": {
+      "calendar_days": 30,
+      "joined": 27,
+      "joined_temperature_max_k": "270.3303",
+      "joined_temperature_min_k": "263.81125",
+      "paired_corrected": 27,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 3,
+        "raw:absent_date": 3,
+        "weather:usable": 3
+      }
+    },
+    "2021-05": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "277.41367",
+      "joined_temperature_min_k": "270.49008",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2021-06": {
+      "calendar_days": 30,
+      "joined": 27,
+      "joined_temperature_max_k": "283.60458",
+      "joined_temperature_min_k": "277.9287",
+      "paired_corrected": 27,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 3,
+        "raw:absent_date": 3,
+        "weather:usable": 3
+      }
+    },
+    "2021-07": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "288.31998",
+      "joined_temperature_min_k": "280.87366",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2021-08": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "286.61026",
+      "joined_temperature_min_k": "280.2123",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2021-09": {
+      "calendar_days": 30,
+      "joined": 28,
+      "joined_temperature_max_k": "285.53207",
+      "joined_temperature_min_k": "279.86795",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 2,
+        "raw:absent_date": 2,
+        "weather:usable": 2
+      }
+    },
+    "2021-10": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "282.61093",
+      "joined_temperature_min_k": "261.0376",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2021-11": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "264.90833",
+      "joined_temperature_min_k": "260.1504",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2021-12": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "265.26547",
+      "joined_temperature_min_k": "253.92896",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2022-01": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "264.1123",
+      "joined_temperature_min_k": "254.13257",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2022-02": {
+      "calendar_days": 28,
+      "joined": 28,
+      "joined_temperature_max_k": "263.7836",
+      "joined_temperature_min_k": "257.01517",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {}
+    },
+    "2022-03": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "272.8555",
+      "joined_temperature_min_k": "263.35822",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2022-04": {
+      "calendar_days": 30,
+      "joined": 29,
+      "joined_temperature_max_k": "276.7963",
+      "joined_temperature_min_k": "272.26547",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2022-05": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "280.8336",
+      "joined_temperature_min_k": "275.61423",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2022-06": {
+      "calendar_days": 30,
+      "joined": 29,
+      "joined_temperature_max_k": "287.17627",
+      "joined_temperature_min_k": "276.64465",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2022-07": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "287.95053",
+      "joined_temperature_min_k": "283.19983",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2022-08": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "286.77316",
+      "joined_temperature_min_k": "282.9058",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2022-09": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "285.00955",
+      "joined_temperature_min_k": "273.96945",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2022-10": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "275.51282",
+      "joined_temperature_min_k": "266.2446",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2022-11": {
+      "calendar_days": 30,
+      "joined": 29,
+      "joined_temperature_max_k": "269.82202",
+      "joined_temperature_min_k": "258.38327",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2022-12": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "265.09747",
+      "joined_temperature_min_k": "255.95296",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2023-01": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "264.35962",
+      "joined_temperature_min_k": "252.55092",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2023-02": {
+      "calendar_days": 28,
+      "joined": 28,
+      "joined_temperature_max_k": "269.32373",
+      "joined_temperature_min_k": "257.96252",
+      "paired_corrected": 28,
+      "states_on_exclusion_dates": {}
+    },
+    "2023-03": {
+      "calendar_days": 31,
+      "joined": 30,
+      "joined_temperature_max_k": "269.30667",
+      "joined_temperature_min_k": "262.97684",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {
+        "corrected:absent_date": 1,
+        "raw:absent_date": 1,
+        "weather:usable": 1
+      }
+    },
+    "2023-04": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "273.0249",
+      "joined_temperature_min_k": "266.22412",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2023-05": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "276.2214",
+      "joined_temperature_min_k": "268.96024",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2023-06": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "283.2511",
+      "joined_temperature_min_k": "274.63773",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2023-07": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "286.10092",
+      "joined_temperature_min_k": "280.18997",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2023-08": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "288.2643",
+      "joined_temperature_min_k": "280.63672",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2023-09": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "286.91757",
+      "joined_temperature_min_k": "277.05017",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2023-10": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "279.53207",
+      "joined_temperature_min_k": "267.2557",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2023-11": {
+      "calendar_days": 30,
+      "joined": 30,
+      "joined_temperature_max_k": "269.6292",
+      "joined_temperature_min_k": "264.94446",
+      "paired_corrected": 30,
+      "states_on_exclusion_dates": {}
+    },
+    "2023-12": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "265.318",
+      "joined_temperature_min_k": "259.3756",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2024-01": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "265.43835",
+      "joined_temperature_min_k": "259.3556",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2024-02": {
+      "calendar_days": 29,
+      "joined": 29,
+      "joined_temperature_max_k": "266.95956",
+      "joined_temperature_min_k": "254.66121",
+      "paired_corrected": 29,
+      "states_on_exclusion_dates": {}
+    },
+    "2024-03": {
+      "calendar_days": 31,
+      "joined": 31,
+      "joined_temperature_max_k": "273.38852",
+      "joined_temperature_min_k": "259.96396",
+      "paired_corrected": 31,
+      "states_on_exclusion_dates": {}
+    },
+    "2024-04": {
+      "calendar_days": 28,
+      "joined": 26,
+      "joined_temperature_max_k": "271.73236",
+      "joined_temperature_min_k": "265.9066",
+      "paired_corrected": 26,
+      "states_on_exclusion_dates": {
+        "corrected:usable": 2,
+        "raw:usable": 2,
+        "weather:absent_date": 1,
+        "weather:no_usable_value": 1
+      }
+    }
+  },
+  "files": {
+    "corrected": {
+      "conflicting_dates": [
+        "2014-04-28",
+        "2014-12-10",
+        "2015-04-05",
+        "2016-05-26",
+        "2016-10-01",
+        "2017-04-14",
+        "2019-02-25"
+      ],
+      "distinct_date_labels": 3900,
+      "duplicate_date_labels": 55,
+      "first_date": "2013-01-01",
+      "last_date": "2024-04-28",
+      "missing_date_labels_within_file_span": 236,
+      "row_status_counts": {
+        "conflict": 14,
+        "duplicate_equal": 48,
+        "selected": 3893
+      },
+      "rows": 3955,
+      "usable_dates": 3893,
+      "zero_values_on_usable_dates": 0
+    },
+    "raw": {
+      "conflicting_dates": [
+        "2014-04-28",
+        "2014-12-10",
+        "2015-04-05",
+        "2016-05-26",
+        "2016-10-01",
+        "2017-04-14",
+        "2019-02-25"
+      ],
+      "distinct_date_labels": 3900,
+      "duplicate_date_labels": 55,
+      "first_date": "2013-01-01",
+      "last_date": "2024-04-28",
+      "missing_date_labels_within_file_span": 236,
+      "row_status_counts": {
+        "conflict": 14,
+        "duplicate_equal": 48,
+        "selected": 3893
+      },
+      "rows": 3955,
+      "usable_dates": 3893,
+      "zero_values_on_usable_dates": 0
+    },
+    "weather": {
+      "conflicting_dates": [],
+      "distinct_date_labels": 16554,
+      "duplicate_date_labels": 0,
+      "first_date": "1979-01-01",
+      "last_date": "2024-04-27",
+      "missing_date_labels_within_file_span": 0,
+      "row_status_counts": {
+        "missing_value": 1,
+        "selected": 16553
+      },
+      "rows": 16554,
+      "usable_dates": 16553,
+      "zero_values_on_usable_dates": 0
+    }
+  },
+  "join_status": "provisional same-label coverage audit",
+  "paired_corrected_design": {
+    "development_winter_starts": [
+      "2014-12-01",
+      "2015-12-01",
+      "2016-12-01",
+      "2017-12-01",
+      "2018-12-01",
+      "2019-12-01",
+      "2020-12-01",
+      "2021-12-01",
+      "2022-12-01"
+    ],
+    "passes_design_only_gate": true,
+    "reserved_final_winter_start": "2023-12-01",
+    "winters": [
+      {
+        "calendar_complete": false,
+        "covered": false,
+        "design_eligible": false,
+        "eligible_by_month": {
+          "2013-01": 7
+        },
+        "end_exclusive": "2013-03-01",
+        "inner_validation_starts": [],
+        "last_training_date": null,
+        "start": "2012-12-01",
+        "test_dates_within_training_temperature_range": 0,
+        "training_calendar_rank": 0,
+        "training_count": 0
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": false,
+        "eligible_by_month": {
+          "2013-12": 31,
+          "2014-01": 24,
+          "2014-02": 28
+        },
+        "end_exclusive": "2014-03-01",
+        "inner_validation_starts": [],
+        "last_training_date": "2013-11-30",
+        "start": "2013-12-01",
+        "test_dates_within_training_temperature_range": 83,
+        "training_calendar_rank": 9,
+        "training_count": 240
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2014-12": 29,
+          "2015-01": 31,
+          "2015-02": 28
+        },
+        "end_exclusive": "2015-03-01",
+        "inner_validation_starts": [
+          "2013-12-01"
+        ],
+        "last_training_date": "2014-11-30",
+        "start": "2014-12-01",
+        "test_dates_within_training_temperature_range": 88,
+        "training_calendar_rank": 9,
+        "training_count": 596
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2015-12": 31,
+          "2016-01": 31,
+          "2016-02": 28
+        },
+        "end_exclusive": "2016-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01"
+        ],
+        "last_training_date": "2015-11-30",
+        "start": "2015-12-01",
+        "test_dates_within_training_temperature_range": 90,
+        "training_calendar_rank": 9,
+        "training_count": 945
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2016-12": 30,
+          "2017-01": 29,
+          "2017-02": 17
+        },
+        "end_exclusive": "2017-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01"
+        ],
+        "last_training_date": "2016-11-30",
+        "start": "2016-12-01",
+        "test_dates_within_training_temperature_range": 76,
+        "training_calendar_rank": 9,
+        "training_count": 1296
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2017-12": 31,
+          "2018-01": 31,
+          "2018-02": 28
+        },
+        "end_exclusive": "2018-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01"
+        ],
+        "last_training_date": "2017-11-30",
+        "start": "2017-12-01",
+        "test_dates_within_training_temperature_range": 90,
+        "training_calendar_rank": 9,
+        "training_count": 1630
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2018-12": 31,
+          "2019-01": 31,
+          "2019-02": 26
+        },
+        "end_exclusive": "2019-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01",
+          "2017-12-01"
+        ],
+        "last_training_date": "2018-11-30",
+        "start": "2018-12-01",
+        "test_dates_within_training_temperature_range": 88,
+        "training_calendar_rank": 9,
+        "training_count": 1989
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2019-12": 31,
+          "2020-01": 31,
+          "2020-02": 29
+        },
+        "end_exclusive": "2020-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01",
+          "2017-12-01",
+          "2018-12-01"
+        ],
+        "last_training_date": "2019-11-30",
+        "start": "2019-12-01",
+        "test_dates_within_training_temperature_range": 91,
+        "training_calendar_rank": 9,
+        "training_count": 2350
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2020-12": 28,
+          "2021-01": 31,
+          "2021-02": 27
+        },
+        "end_exclusive": "2021-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01",
+          "2017-12-01",
+          "2018-12-01",
+          "2019-12-01"
+        ],
+        "last_training_date": "2020-11-30",
+        "start": "2020-12-01",
+        "test_dates_within_training_temperature_range": 86,
+        "training_calendar_rank": 9,
+        "training_count": 2669
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2021-12": 31,
+          "2022-01": 31,
+          "2022-02": 28
+        },
+        "end_exclusive": "2022-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01",
+          "2017-12-01",
+          "2018-12-01",
+          "2019-12-01",
+          "2020-12-01"
+        ],
+        "last_training_date": "2021-11-30",
+        "start": "2021-12-01",
+        "test_dates_within_training_temperature_range": 90,
+        "training_calendar_rank": 9,
+        "training_count": 3018
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2022-12": 30,
+          "2023-01": 31,
+          "2023-02": 28
+        },
+        "end_exclusive": "2023-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01",
+          "2017-12-01",
+          "2018-12-01",
+          "2019-12-01",
+          "2020-12-01",
+          "2021-12-01"
+        ],
+        "last_training_date": "2022-11-29",
+        "start": "2022-12-01",
+        "test_dates_within_training_temperature_range": 89,
+        "training_calendar_rank": 9,
+        "training_count": 3380
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2023-12": 31,
+          "2024-01": 31,
+          "2024-02": 29
+        },
+        "end_exclusive": "2024-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01",
+          "2017-12-01",
+          "2018-12-01",
+          "2019-12-01",
+          "2020-12-01",
+          "2021-12-01",
+          "2022-12-01"
+        ],
+        "last_training_date": "2023-11-30",
+        "start": "2023-12-01",
+        "test_dates_within_training_temperature_range": 91,
+        "training_calendar_rank": 9,
+        "training_count": 3743
+      }
+    ]
+  },
+  "paired_sensitivity_preserves_outer_schedule": true,
+  "primary_design": {
+    "development_winter_starts": [
+      "2014-12-01",
+      "2015-12-01",
+      "2016-12-01",
+      "2017-12-01",
+      "2018-12-01",
+      "2019-12-01",
+      "2020-12-01",
+      "2021-12-01",
+      "2022-12-01"
+    ],
+    "passes_design_only_gate": true,
+    "reserved_final_winter_start": "2023-12-01",
+    "winters": [
+      {
+        "calendar_complete": false,
+        "covered": false,
+        "design_eligible": false,
+        "eligible_by_month": {
+          "2013-01": 7
+        },
+        "end_exclusive": "2013-03-01",
+        "inner_validation_starts": [],
+        "last_training_date": null,
+        "start": "2012-12-01",
+        "test_dates_within_training_temperature_range": 0,
+        "training_calendar_rank": 0,
+        "training_count": 0
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": false,
+        "eligible_by_month": {
+          "2013-12": 31,
+          "2014-01": 24,
+          "2014-02": 28
+        },
+        "end_exclusive": "2014-03-01",
+        "inner_validation_starts": [],
+        "last_training_date": "2013-11-30",
+        "start": "2013-12-01",
+        "test_dates_within_training_temperature_range": 83,
+        "training_calendar_rank": 9,
+        "training_count": 240
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2014-12": 29,
+          "2015-01": 31,
+          "2015-02": 28
+        },
+        "end_exclusive": "2015-03-01",
+        "inner_validation_starts": [
+          "2013-12-01"
+        ],
+        "last_training_date": "2014-11-30",
+        "start": "2014-12-01",
+        "test_dates_within_training_temperature_range": 88,
+        "training_calendar_rank": 9,
+        "training_count": 596
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2015-12": 31,
+          "2016-01": 31,
+          "2016-02": 28
+        },
+        "end_exclusive": "2016-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01"
+        ],
+        "last_training_date": "2015-11-30",
+        "start": "2015-12-01",
+        "test_dates_within_training_temperature_range": 90,
+        "training_calendar_rank": 9,
+        "training_count": 945
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2016-12": 30,
+          "2017-01": 29,
+          "2017-02": 17
+        },
+        "end_exclusive": "2017-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01"
+        ],
+        "last_training_date": "2016-11-30",
+        "start": "2016-12-01",
+        "test_dates_within_training_temperature_range": 76,
+        "training_calendar_rank": 9,
+        "training_count": 1296
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2017-12": 31,
+          "2018-01": 31,
+          "2018-02": 28
+        },
+        "end_exclusive": "2018-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01"
+        ],
+        "last_training_date": "2017-11-30",
+        "start": "2017-12-01",
+        "test_dates_within_training_temperature_range": 90,
+        "training_calendar_rank": 9,
+        "training_count": 1630
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2018-12": 31,
+          "2019-01": 31,
+          "2019-02": 26
+        },
+        "end_exclusive": "2019-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01",
+          "2017-12-01"
+        ],
+        "last_training_date": "2018-11-30",
+        "start": "2018-12-01",
+        "test_dates_within_training_temperature_range": 88,
+        "training_calendar_rank": 9,
+        "training_count": 1989
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2019-12": 31,
+          "2020-01": 31,
+          "2020-02": 29
+        },
+        "end_exclusive": "2020-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01",
+          "2017-12-01",
+          "2018-12-01"
+        ],
+        "last_training_date": "2019-11-30",
+        "start": "2019-12-01",
+        "test_dates_within_training_temperature_range": 91,
+        "training_calendar_rank": 9,
+        "training_count": 2350
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2020-12": 28,
+          "2021-01": 31,
+          "2021-02": 27
+        },
+        "end_exclusive": "2021-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01",
+          "2017-12-01",
+          "2018-12-01",
+          "2019-12-01"
+        ],
+        "last_training_date": "2020-11-30",
+        "start": "2020-12-01",
+        "test_dates_within_training_temperature_range": 86,
+        "training_calendar_rank": 9,
+        "training_count": 2669
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2021-12": 31,
+          "2022-01": 31,
+          "2022-02": 28
+        },
+        "end_exclusive": "2022-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01",
+          "2017-12-01",
+          "2018-12-01",
+          "2019-12-01",
+          "2020-12-01"
+        ],
+        "last_training_date": "2021-11-30",
+        "start": "2021-12-01",
+        "test_dates_within_training_temperature_range": 90,
+        "training_calendar_rank": 9,
+        "training_count": 3018
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2022-12": 30,
+          "2023-01": 31,
+          "2023-02": 28
+        },
+        "end_exclusive": "2023-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01",
+          "2017-12-01",
+          "2018-12-01",
+          "2019-12-01",
+          "2020-12-01",
+          "2021-12-01"
+        ],
+        "last_training_date": "2022-11-29",
+        "start": "2022-12-01",
+        "test_dates_within_training_temperature_range": 89,
+        "training_calendar_rank": 9,
+        "training_count": 3380
+      },
+      {
+        "calendar_complete": true,
+        "covered": true,
+        "design_eligible": true,
+        "eligible_by_month": {
+          "2023-12": 31,
+          "2024-01": 31,
+          "2024-02": 29
+        },
+        "end_exclusive": "2024-03-01",
+        "inner_validation_starts": [
+          "2013-12-01",
+          "2014-12-01",
+          "2015-12-01",
+          "2016-12-01",
+          "2017-12-01",
+          "2018-12-01",
+          "2019-12-01",
+          "2020-12-01",
+          "2021-12-01",
+          "2022-12-01"
+        ],
+        "last_training_date": "2023-11-30",
+        "start": "2023-12-01",
+        "test_dates_within_training_temperature_range": 91,
+        "training_calendar_rank": 9,
+        "training_count": 3743
+      }
+    ]
+  },
+  "reporting_area": "JK_plus_Ladakh_combined",
+  "status": "BLOCKED",
+  "target": "reported daily supplied energy (MU)",
+  "weather": "realized daily mean temperature (K)"
+}

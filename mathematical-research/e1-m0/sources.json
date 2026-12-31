@@ -1,0 +1,48 @@
+{
+  "record": "14983362",
+  "version": "1.0",
+  "licence": "CC BY 4.0",
+  "attribution": "Kieran M. R. Hunt and Hannah C. Bloomfield, Daily electricity demand data for Indian states (2014–2024)",
+  "metadata_url": "https://zenodo.org/api/records/14983362",
+  "metadata_sha256_at_acquisition": "94196a062dbb9c531da06bc4dcc19ad283a86b821f5d0f6cc7ce9b979fb2d42a",
+  "reporting_area": "JK_plus_Ladakh_combined",
+  "join": {
+    "use": "provisional same-label coverage audit",
+    "weather_offset_days": 0,
+    "energy_date": "The upstream parser already subtracts one day from the report date. Apply no further shift to the CSV label.",
+    "weather_date": "The paper specifies daily means and the upstream modelling code uses published date labels. The aggregation clock and UTC/IST cutover are undocumented in the inspected sources.",
+    "temperature": "K according to the upstream adjust_variables function, which subtracts 273.15 for conversion to Celsius.",
+    "weather_mask": "Published population-weighted state series used as a candidate external proxy. The footprint and constancy across the 2019 reorganization remain unverified.",
+    "area_boundary": "The published appendix and parser map legacy J&K labels and the explicit J&K + Ladakh label to the same column. Direct Grid-India verification across the 2019 transition remains unresolved.",
+    "sources": {
+      "article": "https://doi.org/10.1088/2753-3751/adc7bc",
+      "article_locator": "Sections 2.1.1, 2.1.4, 2.2.2 and appendix A.1",
+      "upstream_revision": "888794c99937af0b338ebb5021207c4e326257fd",
+      "parse_notebook_sha256": "23f4096518a7d350e2340651de3d0930c262dabd1a951bd12d525c320402b686",
+      "functions_sha256": "c583c02a4348aa80b1a1ba364f7a79d985953d202e22e1491596faf9e7aa1581",
+      "agy_contract": "13e929ea2297c057e2defe08d686830cd30c7cea:m0_baseline/01_e1_interface_and_data_gate.md"
+    },
+    "open_gates": {
+      "G-E1-03": "Weather aggregation window and its alignment with the Grid-India operating day require source evidence.",
+      "G-E1-04": "Document a matching weather mask or a stable external proxy across the series.",
+      "G-E1-05": "Obtain dated direct reports or an authoritative boundary crosswalk around the 2019 transition, or authorize explicitly stratified analysis after checking per-era fold feasibility."
+    }
+  },
+  "files": {
+    "raw": {
+      "name": "daily_energy_met_MU.csv", "bytes": 815685,
+      "md5": "c6d677992d4cf6735d09b71823140468", "sha256": "c1ed43233427ed440880c26dfdf3e3ae34c9cabb9f9d6b9cd7b70c1d60fd7adc",
+      "day": "Date", "value": "Jammu and Kashmir", "unit": "MU"
+    },
+    "weather": {
+      "name": "Jammu_and_Kashmir.csv", "bytes": 3805442,
+      "md5": "a56967c5b3fdc1e42f35355433e31733", "sha256": "c222ca1a277b2b9808a3611463431454674ac4c2aa13be6da676e7e4e57a5fb8",
+      "day": "date", "value": "2m_temperature_mean", "unit": "K"
+    },
+    "corrected": {
+      "name": "corrected_daily_energy_met_MU.csv", "bytes": 807563,
+      "md5": "172540c2c13282cc3dd4c9679b537aa0", "sha256": "b74c61845a35968a6bceaa9456ee682c71719081552dac6893609980a8e9fe46",
+      "day": "Date", "value": "Jammu and Kashmir", "unit": "MU"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "attribution": "Kieran M. R. Hunt and Hannah C. Bloomfield, Daily electricity demand data for Indian states (2014\u20132024)",
+  "audit_csv_sha256": {
+    "exclusions.csv": "1f62821e956ff5c4f2a61aad4124ef4bd82b51d53da57233c4b7e268ea1d859c",
+    "provisional_join.csv": "2478a390d0f9d32976432380634ae19e160089bd106f54a11cf9e4e08bdc3035",
+    "row_lineage.csv": "81e6759036b015243c15f746e7774165226b301d2c810b51559b7e6d108a77e4"
+  },
+  "files": {
+    "corrected": {
+      "expected": {
+        "bytes": 807563,
+        "day": "Date",
+        "md5": "172540c2c13282cc3dd4c9679b537aa0",
+        "name": "corrected_daily_energy_met_MU.csv",
+        "sha256": "b74c61845a35968a6bceaa9456ee682c71719081552dac6893609980a8e9fe46",
+        "unit": "MU",
+        "value": "Jammu and Kashmir"
+      },
+      "file": "corrected_daily_energy_met_MU.csv",
+      "observed": {
+        "bytes": 807563,
+        "md5": "172540c2c13282cc3dd4c9679b537aa0",
+        "sha256": "b74c61845a35968a6bceaa9456ee682c71719081552dac6893609980a8e9fe46"
+      },
+      "status": "verified",
+      "url": "https://zenodo.org/records/14983362/files/corrected_daily_energy_met_MU.csv?download=1"
+    },
+    "raw": {
+      "expected": {
+        "bytes": 815685,
+        "day": "Date",
+        "md5": "c6d677992d4cf6735d09b71823140468",
+        "name": "daily_energy_met_MU.csv",
+        "sha256": "c1ed43233427ed440880c26dfdf3e3ae34c9cabb9f9d6b9cd7b70c1d60fd7adc",
+        "unit": "MU",
+        "value": "Jammu and Kashmir"
+      },
+      "file": "daily_energy_met_MU.csv",
+      "observed": {
+        "bytes": 815685,
+        "md5": "c6d677992d4cf6735d09b71823140468",
+        "sha256": "c1ed43233427ed440880c26dfdf3e3ae34c9cabb9f9d6b9cd7b70c1d60fd7adc"
+      },
+      "status": "verified",
+      "url": "https://zenodo.org/records/14983362/files/daily_energy_met_MU.csv?download=1"
+    },
+    "weather": {
+      "expected": {
+        "bytes": 3805442,
+        "day": "date",
+        "md5": "a56967c5b3fdc1e42f35355433e31733",
+        "name": "Jammu_and_Kashmir.csv",
+        "sha256": "c222ca1a277b2b9808a3611463431454674ac4c2aa13be6da676e7e4e57a5fb8",
+        "unit": "K",
+        "value": "2m_temperature_mean"
+      },
+      "file": "Jammu_and_Kashmir.csv",
+      "observed": {
+        "bytes": 3805442,
+        "md5": "a56967c5b3fdc1e42f35355433e31733",
+        "sha256": "c222ca1a277b2b9808a3611463431454674ac4c2aa13be6da676e7e4e57a5fb8"
+      },
+      "status": "verified",
+      "url": "https://zenodo.org/records/14983362/files/Jammu_and_Kashmir.csv?download=1"
+    }
+  },
+  "licence": "CC BY 4.0",
+  "record": "14983362",
+  "source_contract_sha256": "315537346a142784ad021d9c1ec8abc3ad938bc879bbf82755e613566bc430c4",
+  "version": "1.0"
+}
