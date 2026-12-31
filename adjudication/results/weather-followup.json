@@ -1,0 +1,696 @@
+{
+  "provider": "Earthmover public Icechunk ERA5, AWS Registry of Open Data, CC BY 4.0",
+  "bucket": "earthmover-icechunk-era5",
+  "prefix": "icechunkV2",
+  "snapshot": "VKGPX45BPEQJMVZZXZEG",
+  "weather_sha256": "c222ca1a277b2b9808a3611463431454674ac4c2aa13be6da676e7e4e57a5fb8",
+  "geometry_sha256": {
+    "gadm36_IND_1.shp": "566eb606609e1688e621ed649242f43f7aab60a0aa553be64803962261ccf00c",
+    "gadm36_IND_1.dbf": "84c60598c98cdbb310d2c308d9aa640fae6ef8391224cf1fb715b60a453fe89b",
+    "india_states_fixed.shp": "dd9004713333b65288ccaf0a4d27e71a578eb8d75d7c71a1aad038f003d1a9f8",
+    "india_states_fixed.dbf": "b02465042b8a96ce1fd21f061e045a6ce399143de5bc2e9ec70fc87439dc8361"
+  },
+  "versions": {
+    "icechunk": "2.6.1",
+    "xarray": "2026.12.0",
+    "zarr": "3.5.0",
+    "numpy": "2.6.0",
+    "pyshp": "3.2.1",
+    "numcodecs": "0.18.0",
+    "pcodec": "1.1.0"
+  },
+  "study_months": {
+    "2014-01": {
+      "published_mean_C": -15.26828,
+      "days": 31,
+      "cases": {
+        "GADM combined 0.50 degree area": {
+          "points": 42,
+          "UTC": {
+            "mean_C": -15.30136,
+            "bias_K": -0.03308,
+            "rmse_K": 0.07873,
+            "residual_sd_K": 0.07144
+          },
+          "IST": {
+            "mean_C": -15.29316,
+            "bias_K": -0.02488,
+            "rmse_K": 0.87615,
+            "residual_sd_K": 0.8758
+          }
+        },
+        "GADM combined 0.50 degree equal point": {
+          "points": 42,
+          "UTC": {
+            "mean_C": -15.3403,
+            "bias_K": -0.07203,
+            "rmse_K": 0.10173,
+            "residual_sd_K": 0.07184
+          },
+          "IST": {
+            "mean_C": -15.33207,
+            "bias_K": -0.0638,
+            "rmse_K": 0.87931,
+            "residual_sd_K": 0.877
+          }
+        },
+        "GADM combined 0.25 degree area": {
+          "points": 167,
+          "UTC": {
+            "mean_C": -15.23131,
+            "bias_K": 0.03697,
+            "rmse_K": 0.03721,
+            "residual_sd_K": 0.00423
+          },
+          "IST": {
+            "mean_C": -15.22176,
+            "bias_K": 0.04651,
+            "rmse_K": 0.87292,
+            "residual_sd_K": 0.87168
+          }
+        },
+        "GADM combined 0.25 degree equal point": {
+          "points": 167,
+          "UTC": {
+            "mean_C": -15.26826,
+            "bias_K": 1e-05,
+            "rmse_K": 4e-05,
+            "residual_sd_K": 3e-05
+          },
+          "IST": {
+            "mean_C": -15.25871,
+            "bias_K": 0.00957,
+            "rmse_K": 0.87267,
+            "residual_sd_K": 0.87262
+          }
+        },
+        "fixed UT union 0.50 degree area": {
+          "points": 84,
+          "UTC": {
+            "mean_C": -17.0202,
+            "bias_K": -1.75192,
+            "rmse_K": 1.8703,
+            "residual_sd_K": 0.65482
+          },
+          "IST": {
+            "mean_C": -17.02346,
+            "bias_K": -1.75518,
+            "rmse_K": 2.0121,
+            "residual_sd_K": 0.98381
+          }
+        },
+        "fixed J&K UT 0.50 degree area": {
+          "points": 22,
+          "UTC": {
+            "mean_C": -3.21375,
+            "bias_K": 12.05453,
+            "rmse_K": 12.14762,
+            "residual_sd_K": 1.50095
+          },
+          "IST": {
+            "mean_C": -3.24513,
+            "bias_K": 12.02315,
+            "rmse_K": 12.11785,
+            "residual_sd_K": 1.51206
+          }
+        }
+      }
+    },
+    "2018-02": {
+      "published_mean_C": -11.08373,
+      "days": 28,
+      "cases": {
+        "GADM combined 0.50 degree area": {
+          "points": 42,
+          "UTC": {
+            "mean_C": -11.17332,
+            "bias_K": -0.08958,
+            "rmse_K": 0.11279,
+            "residual_sd_K": 0.06853
+          },
+          "IST": {
+            "mean_C": -11.16178,
+            "bias_K": -0.07804,
+            "rmse_K": 0.76116,
+            "residual_sd_K": 0.75715
+          }
+        },
+        "GADM combined 0.50 degree equal point": {
+          "points": 42,
+          "UTC": {
+            "mean_C": -11.21313,
+            "bias_K": -0.12939,
+            "rmse_K": 0.14847,
+            "residual_sd_K": 0.0728
+          },
+          "IST": {
+            "mean_C": -11.20158,
+            "bias_K": -0.11784,
+            "rmse_K": 0.76858,
+            "residual_sd_K": 0.7595
+          }
+        },
+        "GADM combined 0.25 degree area": {
+          "points": 167,
+          "UTC": {
+            "mean_C": -11.04556,
+            "bias_K": 0.03817,
+            "rmse_K": 0.03855,
+            "residual_sd_K": 0.00543
+          },
+          "IST": {
+            "mean_C": -11.03249,
+            "bias_K": 0.05125,
+            "rmse_K": 0.76679,
+            "residual_sd_K": 0.76508
+          }
+        },
+        "GADM combined 0.25 degree equal point": {
+          "points": 167,
+          "UTC": {
+            "mean_C": -11.08373,
+            "bias_K": 0.0,
+            "rmse_K": 4e-05,
+            "residual_sd_K": 4e-05
+          },
+          "IST": {
+            "mean_C": -11.07065,
+            "bias_K": 0.01308,
+            "rmse_K": 0.7669,
+            "residual_sd_K": 0.76679
+          }
+        },
+        "fixed UT union 0.50 degree area": {
+          "points": 84,
+          "UTC": {
+            "mean_C": -13.33472,
+            "bias_K": -2.25099,
+            "rmse_K": 2.32759,
+            "residual_sd_K": 0.59222
+          },
+          "IST": {
+            "mean_C": -13.33082,
+            "bias_K": -2.24708,
+            "rmse_K": 2.42035,
+            "residual_sd_K": 0.8993
+          }
+        },
+        "fixed J&K UT 0.50 degree area": {
+          "points": 22,
+          "UTC": {
+            "mean_C": 1.00908,
+            "bias_K": 12.09281,
+            "rmse_K": 12.13191,
+            "residual_sd_K": 0.9732
+          },
+          "IST": {
+            "mean_C": 0.9914,
+            "bias_K": 12.07514,
+            "rmse_K": 12.1013,
+            "residual_sd_K": 0.79537
+          }
+        }
+      }
+    },
+    "2020-01": {
+      "published_mean_C": -14.92712,
+      "days": 31,
+      "cases": {
+        "GADM combined 0.50 degree area": {
+          "points": 42,
+          "UTC": {
+            "mean_C": -14.93451,
+            "bias_K": -0.0074,
+            "rmse_K": 0.06092,
+            "residual_sd_K": 0.06047
+          },
+          "IST": {
+            "mean_C": -14.93963,
+            "bias_K": -0.01252,
+            "rmse_K": 0.7519,
+            "residual_sd_K": 0.7518
+          }
+        },
+        "GADM combined 0.50 degree equal point": {
+          "points": 42,
+          "UTC": {
+            "mean_C": -14.97168,
+            "bias_K": -0.04456,
+            "rmse_K": 0.07332,
+            "residual_sd_K": 0.05822
+          },
+          "IST": {
+            "mean_C": -14.97675,
+            "bias_K": -0.04963,
+            "rmse_K": 0.75522,
+            "residual_sd_K": 0.75359
+          }
+        },
+        "GADM combined 0.25 degree area": {
+          "points": 167,
+          "UTC": {
+            "mean_C": -14.89228,
+            "bias_K": 0.03483,
+            "rmse_K": 0.03522,
+            "residual_sd_K": 0.00517
+          },
+          "IST": {
+            "mean_C": -14.8966,
+            "bias_K": 0.03051,
+            "rmse_K": 0.7653,
+            "residual_sd_K": 0.76469
+          }
+        },
+        "GADM combined 0.25 degree equal point": {
+          "points": 167,
+          "UTC": {
+            "mean_C": -14.92711,
+            "bias_K": 1e-05,
+            "rmse_K": 4e-05,
+            "residual_sd_K": 4e-05
+          },
+          "IST": {
+            "mean_C": -14.93139,
+            "bias_K": -0.00427,
+            "rmse_K": 0.76627,
+            "residual_sd_K": 0.76626
+          }
+        },
+        "fixed UT union 0.50 degree area": {
+          "points": 84,
+          "UTC": {
+            "mean_C": -17.14001,
+            "bias_K": -2.21289,
+            "rmse_K": 2.30419,
+            "residual_sd_K": 0.64219
+          },
+          "IST": {
+            "mean_C": -17.13657,
+            "bias_K": -2.20946,
+            "rmse_K": 2.41118,
+            "residual_sd_K": 0.96546
+          }
+        },
+        "fixed J&K UT 0.50 degree area": {
+          "points": 22,
+          "UTC": {
+            "mean_C": -3.17132,
+            "bias_K": 11.7558,
+            "rmse_K": 11.88358,
+            "residual_sd_K": 1.73801
+          },
+          "IST": {
+            "mean_C": -3.18607,
+            "bias_K": 11.74105,
+            "rmse_K": 11.84675,
+            "residual_sd_K": 1.579
+          }
+        }
+      }
+    },
+    "2022-01": {
+      "published_mean_C": -13.69341,
+      "days": 31,
+      "cases": {
+        "GADM combined 0.50 degree area": {
+          "points": 42,
+          "UTC": {
+            "mean_C": -13.70616,
+            "bias_K": -0.01274,
+            "rmse_K": 0.07359,
+            "residual_sd_K": 0.07248
+          },
+          "IST": {
+            "mean_C": -13.73685,
+            "bias_K": -0.04344,
+            "rmse_K": 0.76584,
+            "residual_sd_K": 0.7646
+          }
+        },
+        "GADM combined 0.50 degree equal point": {
+          "points": 42,
+          "UTC": {
+            "mean_C": -13.74138,
+            "bias_K": -0.04797,
+            "rmse_K": 0.08863,
+            "residual_sd_K": 0.07453
+          },
+          "IST": {
+            "mean_C": -13.7722,
+            "bias_K": -0.07878,
+            "rmse_K": 0.7707,
+            "residual_sd_K": 0.76666
+          }
+        },
+        "GADM combined 0.25 degree area": {
+          "points": 167,
+          "UTC": {
+            "mean_C": -13.66002,
+            "bias_K": 0.0334,
+            "rmse_K": 0.03363,
+            "residual_sd_K": 0.00397
+          },
+          "IST": {
+            "mean_C": -13.69054,
+            "bias_K": 0.00288,
+            "rmse_K": 0.73601,
+            "residual_sd_K": 0.736
+          }
+        },
+        "GADM combined 0.25 degree equal point": {
+          "points": 167,
+          "UTC": {
+            "mean_C": -13.69339,
+            "bias_K": 2e-05,
+            "rmse_K": 4e-05,
+            "residual_sd_K": 3e-05
+          },
+          "IST": {
+            "mean_C": -13.72402,
+            "bias_K": -0.03061,
+            "rmse_K": 0.73854,
+            "residual_sd_K": 0.7379
+          }
+        },
+        "fixed UT union 0.50 degree area": {
+          "points": 84,
+          "UTC": {
+            "mean_C": -15.77302,
+            "bias_K": -2.07961,
+            "rmse_K": 2.10844,
+            "residual_sd_K": 0.34751
+          },
+          "IST": {
+            "mean_C": -15.80959,
+            "bias_K": -2.11618,
+            "rmse_K": 2.27054,
+            "residual_sd_K": 0.82287
+          }
+        },
+        "fixed J&K UT 0.50 degree area": {
+          "points": 22,
+          "UTC": {
+            "mean_C": -1.82141,
+            "bias_K": 11.87201,
+            "rmse_K": 11.95558,
+            "residual_sd_K": 1.41112
+          },
+          "IST": {
+            "mean_C": -1.84872,
+            "bias_K": 11.84469,
+            "rmse_K": 11.92501,
+            "residual_sd_K": 1.38171
+          }
+        }
+      }
+    },
+    "2022-07": {
+      "published_mean_C": 12.86422,
+      "days": 31,
+      "cases": {
+        "GADM combined 0.50 degree area": {
+          "points": 42,
+          "UTC": {
+            "mean_C": 12.7518,
+            "bias_K": -0.11242,
+            "rmse_K": 0.12379,
+            "residual_sd_K": 0.05182
+          },
+          "IST": {
+            "mean_C": 12.77196,
+            "bias_K": -0.09226,
+            "rmse_K": 0.18675,
+            "residual_sd_K": 0.16236
+          }
+        },
+        "GADM combined 0.50 degree equal point": {
+          "points": 42,
+          "UTC": {
+            "mean_C": 12.73079,
+            "bias_K": -0.13343,
+            "rmse_K": 0.14346,
+            "residual_sd_K": 0.05269
+          },
+          "IST": {
+            "mean_C": 12.75094,
+            "bias_K": -0.11328,
+            "rmse_K": 0.19818,
+            "residual_sd_K": 0.16262
+          }
+        },
+        "GADM combined 0.25 degree area": {
+          "points": 167,
+          "UTC": {
+            "mean_C": 12.8851,
+            "bias_K": 0.02088,
+            "rmse_K": 0.02115,
+            "residual_sd_K": 0.0034
+          },
+          "IST": {
+            "mean_C": 12.90443,
+            "bias_K": 0.04021,
+            "rmse_K": 0.16654,
+            "residual_sd_K": 0.16161
+          }
+        },
+        "GADM combined 0.25 degree equal point": {
+          "points": 167,
+          "UTC": {
+            "mean_C": 12.86436,
+            "bias_K": 0.00014,
+            "rmse_K": 0.00014,
+            "residual_sd_K": 3e-05
+          },
+          "IST": {
+            "mean_C": 12.88367,
+            "bias_K": 0.01945,
+            "rmse_K": 0.16272,
+            "residual_sd_K": 0.16156
+          }
+        },
+        "fixed UT union 0.50 degree area": {
+          "points": 84,
+          "UTC": {
+            "mean_C": 11.20846,
+            "bias_K": -1.65576,
+            "rmse_K": 1.69554,
+            "residual_sd_K": 0.3651
+          },
+          "IST": {
+            "mean_C": 11.22091,
+            "bias_K": -1.64331,
+            "rmse_K": 1.69582,
+            "residual_sd_K": 0.41873
+          }
+        },
+        "fixed J&K UT 0.50 degree area": {
+          "points": 22,
+          "UTC": {
+            "mean_C": 19.66891,
+            "bias_K": 6.80469,
+            "rmse_K": 6.83426,
+            "residual_sd_K": 0.63507
+          },
+          "IST": {
+            "mean_C": 19.69332,
+            "bias_K": 6.8291,
+            "rmse_K": 6.85574,
+            "residual_sd_K": 0.60373
+          }
+        }
+      }
+    },
+    "2023-02": {
+      "published_mean_C": -10.32344,
+      "days": 28,
+      "cases": {
+        "GADM combined 0.50 degree area": {
+          "points": 42,
+          "UTC": {
+            "mean_C": -10.31669,
+            "bias_K": 0.00676,
+            "rmse_K": 0.09049,
+            "residual_sd_K": 0.09024
+          },
+          "IST": {
+            "mean_C": -10.3938,
+            "bias_K": -0.07035,
+            "rmse_K": 0.75119,
+            "residual_sd_K": 0.74789
+          }
+        },
+        "GADM combined 0.50 degree equal point": {
+          "points": 42,
+          "UTC": {
+            "mean_C": -10.35221,
+            "bias_K": -0.02877,
+            "rmse_K": 0.09305,
+            "residual_sd_K": 0.0885
+          },
+          "IST": {
+            "mean_C": -10.42926,
+            "bias_K": -0.10581,
+            "rmse_K": 0.75612,
+            "residual_sd_K": 0.74867
+          }
+        },
+        "GADM combined 0.25 degree area": {
+          "points": 167,
+          "UTC": {
+            "mean_C": -10.29045,
+            "bias_K": 0.03299,
+            "rmse_K": 0.0333,
+            "residual_sd_K": 0.00449
+          },
+          "IST": {
+            "mean_C": -10.36751,
+            "bias_K": -0.04406,
+            "rmse_K": 0.76816,
+            "residual_sd_K": 0.7669
+          }
+        },
+        "GADM combined 0.25 degree equal point": {
+          "points": 167,
+          "UTC": {
+            "mean_C": -10.32344,
+            "bias_K": 0.0,
+            "rmse_K": 4e-05,
+            "residual_sd_K": 4e-05
+          },
+          "IST": {
+            "mean_C": -10.40044,
+            "bias_K": -0.07699,
+            "rmse_K": 0.77144,
+            "residual_sd_K": 0.76759
+          }
+        },
+        "fixed UT union 0.50 degree area": {
+          "points": 84,
+          "UTC": {
+            "mean_C": -12.16702,
+            "bias_K": -1.84358,
+            "rmse_K": 1.91338,
+            "residual_sd_K": 0.51209
+          },
+          "IST": {
+            "mean_C": -12.22647,
+            "bias_K": -1.90303,
+            "rmse_K": 2.07235,
+            "residual_sd_K": 0.82045
+          }
+        },
+        "fixed J&K UT 0.50 degree area": {
+          "points": 22,
+          "UTC": {
+            "mean_C": 2.32504,
+            "bias_K": 12.64848,
+            "rmse_K": 12.74978,
+            "residual_sd_K": 1.60401
+          },
+          "IST": {
+            "mean_C": 2.26614,
+            "bias_K": 12.58958,
+            "rmse_K": 12.67935,
+            "residual_sd_K": 1.50607
+          }
+        }
+      }
+    },
+    "2019-11": {
+      "published_mean_C": -8.24873,
+      "days": 30,
+      "cases": {
+        "GADM combined 0.50 degree area": {
+          "points": 42,
+          "UTC": {
+            "mean_C": -8.34176,
+            "bias_K": -0.09303,
+            "rmse_K": 0.11609,
+            "residual_sd_K": 0.06944
+          },
+          "IST": {
+            "mean_C": -8.26747,
+            "bias_K": -0.01874,
+            "rmse_K": 0.75615,
+            "residual_sd_K": 0.75591
+          }
+        },
+        "GADM combined 0.50 degree equal point": {
+          "points": 42,
+          "UTC": {
+            "mean_C": -8.38131,
+            "bias_K": -0.13258,
+            "rmse_K": 0.15044,
+            "residual_sd_K": 0.0711
+          },
+          "IST": {
+            "mean_C": -8.30713,
+            "bias_K": -0.05839,
+            "rmse_K": 0.76043,
+            "residual_sd_K": 0.75818
+          }
+        },
+        "GADM combined 0.25 degree area": {
+          "points": 167,
+          "UTC": {
+            "mean_C": -8.21115,
+            "bias_K": 0.03759,
+            "rmse_K": 0.03798,
+            "residual_sd_K": 0.00545
+          },
+          "IST": {
+            "mean_C": -8.13654,
+            "bias_K": 0.11219,
+            "rmse_K": 0.75628,
+            "residual_sd_K": 0.74791
+          }
+        },
+        "GADM combined 0.25 degree equal point": {
+          "points": 167,
+          "UTC": {
+            "mean_C": -8.24873,
+            "bias_K": 0.0,
+            "rmse_K": 3e-05,
+            "residual_sd_K": 3e-05
+          },
+          "IST": {
+            "mean_C": -8.17427,
+            "bias_K": 0.07446,
+            "rmse_K": 0.75359,
+            "residual_sd_K": 0.7499
+          }
+        },
+        "fixed UT union 0.50 degree area": {
+          "points": 84,
+          "UTC": {
+            "mean_C": -10.46,
+            "bias_K": -2.21127,
+            "rmse_K": 2.33896,
+            "residual_sd_K": 0.76227
+          },
+          "IST": {
+            "mean_C": -10.3963,
+            "bias_K": -2.14756,
+            "rmse_K": 2.40694,
+            "residual_sd_K": 1.0869
+          }
+        },
+        "fixed J&K UT 0.50 degree area": {
+          "points": 22,
+          "UTC": {
+            "mean_C": 3.19528,
+            "bias_K": 11.44401,
+            "rmse_K": 11.60087,
+            "residual_sd_K": 1.90124
+          },
+          "IST": {
+            "mean_C": 3.25767,
+            "bias_K": 11.5064,
+            "rmse_K": 11.65634,
+            "residual_sd_K": 1.86363
+          }
+        }
+      }
+    }
+  }
+}

@@ -4,6 +4,8 @@
 
 The report classifies every original and addendum finding and leaves the approval decision with the programme lead. No registered protocol was revised. No real-world energy targets from December 2023 onward entered a fit or score. [Adjudication register](FINDINGS.md)
 
+**Follow-up.** A fresh public ERA5 reconstruction independently verified the published weather series on UTC days and narrowed the spatial rule to equal weighting over the native-grid points in the legacy combined mask. The follow-up supersedes the weather retrieval limitation in the original replay. [Weather verification](WEATHER_FOLLOWUP.md)
+
 ## Frozen inputs
 
 | Role | Commit |
