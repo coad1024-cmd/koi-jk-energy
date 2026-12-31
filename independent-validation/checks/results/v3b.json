@@ -1,0 +1,123 @@
+{
+ "R": 1000,
+ "days": 3891,
+ "outer_winters": 9,
+ "slope_GWh_per_yr": 2.223,
+ "noise_sd": 3.54,
+ "ar1": 0.64,
+ "winter_anomaly_sd_K": 2.9,
+ "results": {
+  "N0 no effect, baseline correct": {
+   "E1_as_written": {
+    "pass_E1_rule": 0.121,
+    "pass_strict": 0.001,
+    "mean_MAE_change_pct": 0.28,
+    "baseline_MAE": 2.84,
+    "baseline_bias": 0.0
+   },
+   "revised_trend_3harm_anomaly": {
+    "pass_E1_rule": 0.175,
+    "pass_strict": 0.0,
+    "mean_MAE_change_pct": 0.12,
+    "baseline_MAE": 2.86,
+    "baseline_bias": 0.0
+   }
+  },
+  "N1 no effect + growth": {
+   "E1_as_written": {
+    "pass_E1_rule": 0.675,
+    "pass_strict": 0.002,
+    "mean_MAE_change_pct": -0.22,
+    "baseline_MAE": 7.82,
+    "baseline_bias": 7.66
+   },
+   "revised_trend_3harm_anomaly": {
+    "pass_E1_rule": 0.148,
+    "pass_strict": 0.0,
+    "mean_MAE_change_pct": 0.15,
+    "baseline_MAE": 2.86,
+    "baseline_bias": 0.01
+   }
+  },
+  "N2 no effect + winter shape": {
+   "E1_as_written": {
+    "pass_E1_rule": 0.156,
+    "pass_strict": 0.07,
+    "mean_MAE_change_pct": -1.91,
+    "baseline_MAE": 3.16,
+    "baseline_bias": 1.41
+   },
+   "revised_trend_3harm_anomaly": {
+    "pass_E1_rule": 0.164,
+    "pass_strict": 0.0,
+    "mean_MAE_change_pct": 0.14,
+    "baseline_MAE": 2.87,
+    "baseline_bias": 0.0
+   }
+  },
+  "N3 no effect + growth + shape": {
+   "E1_as_written": {
+    "pass_E1_rule": 0.978,
+    "pass_strict": 0.978,
+    "mean_MAE_change_pct": -5.62,
+    "baseline_MAE": 9.15,
+    "baseline_bias": 9.08
+   },
+   "revised_trend_3harm_anomaly": {
+    "pass_E1_rule": 0.169,
+    "pass_strict": 0.0,
+    "mean_MAE_change_pct": 0.15,
+    "baseline_MAE": 2.86,
+    "baseline_bias": 0.01
+   }
+  },
+  "A1 effect 0.3 GWh/K": {
+   "E1_as_written": {
+    "pass_E1_rule": 0.989,
+    "pass_strict": 0.989,
+    "mean_MAE_change_pct": -8.48,
+    "baseline_MAE": 9.11,
+    "baseline_bias": 9.02
+   },
+   "revised_trend_3harm_anomaly": {
+    "pass_E1_rule": 0.725,
+    "pass_strict": 0.396,
+    "mean_MAE_change_pct": -2.41,
+    "baseline_MAE": 2.95,
+    "baseline_bias": -0.01
+   }
+  },
+  "A2 effect 0.3 + winter ceiling": {
+   "E1_as_written": {
+    "pass_E1_rule": 0.999,
+    "pass_strict": 0.999,
+    "mean_MAE_change_pct": -6.74,
+    "baseline_MAE": 8.71,
+    "baseline_bias": 8.66
+   },
+   "revised_trend_3harm_anomaly": {
+    "pass_E1_rule": 0.398,
+    "pass_strict": 0.098,
+    "mean_MAE_change_pct": -0.95,
+    "baseline_MAE": 2.05,
+    "baseline_bias": -0.0
+   }
+  },
+  "A3 effect 0.3 + cold cuts supply 0.3": {
+   "E1_as_written": {
+    "pass_E1_rule": 0.999,
+    "pass_strict": 0.999,
+    "mean_MAE_change_pct": -6.63,
+    "baseline_MAE": 9.15,
+    "baseline_bias": 9.07
+   },
+   "revised_trend_3harm_anomaly": {
+    "pass_E1_rule": 0.071,
+    "pass_strict": 0.0,
+    "mean_MAE_change_pct": 0.73,
+    "baseline_MAE": 2.86,
+    "baseline_bias": 0.03
+   }
+  }
+ }
+}

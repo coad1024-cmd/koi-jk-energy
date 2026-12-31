@@ -1,0 +1,159 @@
+{
+ "fixtures": {
+  "KPDCL-FY202223": {
+   "validator": [
+    10935.0,
+    4418.8,
+    115.45
+   ],
+   "store": [
+    10661.88,
+    4308.55,
+    115.45
+   ],
+   "equal": false,
+   "printed": 53.35,
+   "uncapped_from_store": 53.35,
+   "capped_from_store": 59.59
+  },
+  "KPDCL-FY202324": {
+   "validator": [
+    10430.0,
+    5008.5,
+    123.61
+   ],
+   "store": [
+    10841.3,
+    5205.55,
+    123.61
+   ],
+   "equal": false,
+   "printed": 40.65,
+   "uncapped_from_store": 40.65,
+   "capped_from_store": 51.98
+  },
+  "KPDCL-FY202425": {
+   "validator": [
+    10695.2,
+    6580.76,
+    107.83
+   ],
+   "store": [
+    10695.2,
+    6581.22,
+    107.83
+   ],
+   "equal": false,
+   "printed": 33.65,
+   "uncapped_from_store": 33.65,
+   "capped_from_store": 38.47
+  },
+  "KPDCL-FY202526": {
+   "validator": [
+    10783.8,
+    7024.58,
+    86.02
+   ],
+   "store": [
+    10783.8,
+    7024.58,
+    86.02
+   ],
+   "equal": true,
+   "printed": 43.97,
+   "uncapped_from_store": 43.97,
+   "capped_from_store": 43.97
+  },
+  "JPDCL-FY202122": {
+   "validator": [
+    100.0,
+    60.0,
+    94.57
+   ],
+   "store": [
+    7668.45,
+    4792.65,
+    90.78
+   ],
+   "equal": false,
+   "printed": 43.26,
+   "uncapped_from_store": 43.26,
+   "capped_from_store": 43.26
+  }
+ },
+ "temporal_control_absurd_inputs_flagged": [
+  false,
+  false,
+  false
+ ],
+ "traceability": {
+  "rows": 12,
+  "distinct_tests": 8,
+  "rows_with_missing_test": 11,
+  "missing": {
+   "D01": "test_triple_field_atc_and_jpdcl_non_cap",
+   "D02": "test_triple_field_atc_and_jpdcl_non_cap",
+   "D03": "test_stage_a_catches_known_contradictions",
+   "D05": "test_d01_d12_jsonl_integrity",
+   "D06": "test_m3_delayed_entry_right_censoring",
+   "D07": "test_stage_a_catches_known_contradictions",
+   "D08": "test_jpdcl_saifi_multiplier_detector",
+   "D09": "test_m4_two_state_ode_and_lol_normalization",
+   "D10": "test_sign_preserving_substring_check",
+   "D11": "test_d01_d12_jsonl_integrity",
+   "D12": "test_d01_d12_jsonl_integrity"
+  },
+  "model_ids_unresolved": [
+   "MOD-DEMAND-CENSORED-M6",
+   "MOD-DID-COHORT-M7",
+   "MOD-HUNT-CODEX-REF",
+   "MOD-NONE-BLOCKED",
+   "MOD-SOP-2023",
+   "MOD-SURVIVAL-M3",
+   "MOD-THERMAL-2STATE-M4",
+   "MOD-VERIFY-SIGN-AWARE",
+   "MOD-WANI-2026-BENCH"
+  ],
+  "evidence_ids_unresolved": [
+   "CLM-CODEX-daily-gaps",
+   "CLM-CODEX-gao",
+   "CLM-CODEX-historical-cag",
+   "CLM-CODEX-jpdcl-field-multipliers",
+   "CLM-CODEX-published-vs-outputs"
+  ],
+  "gap_ids_unresolved": [],
+  "model_ids_cited": 12,
+  "evidence_ids_cited": 29,
+  "gap_ids_cited": 11
+ },
+ "mutations": {
+  "store: JPDCL collection efficiency 90.78 -> 190.78": {
+   "detected": false,
+   "summary": "20 passed"
+  },
+  "store: KPDCL FY24-25 net input 10695.2 -> 20695.2": {
+   "detected": false,
+   "summary": "20 passed"
+  },
+  "spec SE-5: thermal exponent 2m -> m": {
+   "detected": false,
+   "summary": "20 passed"
+  },
+  "spec SE-5: censored tail S_t -> y_t": {
+   "detected": false,
+   "summary": "20 passed"
+  },
+  "spec SE-5: drop left truncation": {
+   "detected": false,
+   "summary": "20 passed"
+  },
+  "validator: cap applied the wrong way": {
+   "detected": false,
+   "summary": "20 passed"
+  },
+  "matrix: cite nonexistent model": {
+   "detected": false,
+   "summary": "20 passed"
+  }
+ }
+}

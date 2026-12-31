@@ -1,0 +1,107 @@
+{
+ "jpdcl_multipliers": {
+  "feeders": 1301,
+  "sum": 1093107.0,
+  "audited_consumers_FY2021_22": 1107695,
+  "ratio": 0.9868,
+  "implied_monthly_SAIFI": 139.13,
+  "implied_monthly_SAIDI_h": 99.33
+ },
+ "dec25_source_lines": [
+  "region. The maximum input energy of 1,180.66 MU was recorded in December 2025, while the minimum",
+  "Total 916.20 764.46 718.50 663.65 673.01 687.07 888.65 1066.47 1180.66 1096.47 979.10 1149.56 10783.80",
+  "Dec-25 1290.62 1180.66 668.71"
+ ],
+ "dt_capacity_line": [
+  "Distribution Transformers 49935 Nos 5901.610 MVA"
+ ],
+ "fleet_mean_loading_dec25": {
+  "mean_MW": 1587,
+  "capacity_MVA": 5901.61,
+  "mean_loading_pu": 0.269
+ },
+ "shared_sources": {
+  "agy": 31,
+  "codex": 36,
+  "identical_files": [
+   "jerc_tariff_order_fy26_27",
+   "jpdcl_mop_q4_fy25_26",
+   "jpdcl_saifi_saidi_oct_2026",
+   "jpdcl_tariff_order_fy25_26",
+   "kpdcl_audit_fy24_25_unverified"
+  ],
+  "corroborated_rows": {
+   "ATC-01": [
+    "A:cea_atc_methodology_pdf p. 1 and amended annex",
+    "R:CEA-FORM"
+   ],
+   "ATC-09": [
+    "A:kpdcl_q1_fy25_26_audit p. 6",
+    "A:kpdcl_q2_fy25_26_audit and A:kpdcl_q3_fy25_26_audit image tables",
+    "A:kpdcl_q4_fy25_26_audit pp. 3–5",
+    "A:kpdcl_audit_fy25_26_signed Table 24"
+   ],
+   "ATC-10": [
+    "A:kpdcl_mop_q4_fy25_26 p. 1 Table 1"
+   ],
+   "ATC-11": [
+    "A:jerc_tariff_order_fy26_27 executive summary",
+    "A:jpdcl_tariff_order_fy25_26 p. 6",
+    "C:SRC-CODEX-jerc and C:SRC-CODEX-jerc-2025"
+   ],
+   "DEM-01": [
+    "A:kpdcl_audit_fy25_26_signed Table 22",
+    "A:jpdcl_audit_fy21_22 p. 19 and monthly table",
+    "C:SRC-CODEX-cea-transmission §§2.1–2.2",
+    "C:SRC-CODEX-cea-generation §3.2"
+   ],
+   "DEM-04": [
+    "C:SRC-CODEX-hunt-data v1.0, corrected daily met/peak files"
+   ],
+   "DT-01": [
+    "C:SRC-CODEX-cea-dt PDF p. 8 rows 19–21",
+    "A:researchsquare_india_dt_benchmark_2026 p. 4"
+   ],
+   "DT-05": [
+    "A:kpdcl_winter_handbook_2026_27 buffer-stock and repair tables"
+   ],
+   "MOD-02": [
+    "A:oa_weibull_dt_2023 §3.3, Tables 3–5",
+    "C:SRC-CODEX-sri-lanka"
+   ],
+   "MON-01": [
+    "C:SRC-CODEX-kpdcl-audit pp. 55, 61",
+    "A:kpdcl_audit_fy25_26_signed p. 27",
+    "C:SRC-CODEX-nfms"
+   ],
+   "MON-04": [
+    "A:jpdcl_saifi_saidi_oct_2026 PDF p. 1 and batch",
+    "C:SRC-CODEX-jpdcl-rel",
+    "R:JERC-SOP-2026 Schedule II text"
+   ],
+   "OPP-01": [
+    "A:bee_discom_audit_regulations Regs. 1, 3, 4 and Annexures II–III",
+    "A:kpdcl_audit_fy25_26_signed",
+    "C:SRC-CODEX-jpdcl-rel"
+   ]
+  }
+ },
+ "temperature_2022_C": {
+  "E1 file": {
+   "01": -13.7,
+   "07": 12.9
+  },
+  "Srinagar": {
+   "01": -2.5,
+   "07": 21.9
+  },
+  "Jammu": {
+   "01": 10.8,
+   "07": 28.5
+  },
+  "Leh": {
+   "01": -8.5,
+   "07": 17.9
+  }
+ }
+}

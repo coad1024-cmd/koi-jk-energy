@@ -1,0 +1,490 @@
+{
+ "KPDCL audit FY25-26": {
+  "10,?783.80": {
+   "n": 23,
+   "first": [
+    [
+     7,
+     "the customer is 11255.66 MU, 10783.80 MU and 7024.58 MU, the monthly consumption per"
+    ],
+    [
+     8,
+     "adjusting the transmission losses and energy B MU 10783.80"
+    ],
+    [
+     14,
+     "While the Purchase, Net Input & Billed Energy by KPDCL for the customer is 11255.66MU, 10783.80MU &"
+    ],
+    [
+     18,
+     "Net input energy (received at DISCOM periphery or at distribution point)-(MU) 10783.80"
+    ]
+   ]
+  },
+  "10,?661.88": {
+   "n": 0,
+   "first": []
+  },
+  "43.97 ?%": {
+   "n": 11,
+   "first": [
+    [
+     8,
+     "are 43.97%. The AT&C losses for the FY 2025-26 are shown in the table below:"
+    ],
+    [
+     8,
+     "Aggregate Technical & Commercial Loss % 43.97%"
+    ],
+    [
+     33,
+     "% 56.58% 33.73% 43.19% 41.60% 43.97%"
+    ],
+    [
+     35,
+     "Total 10783.80 7024.58 3759.22 34.86% 86.02% 43.97%"
+    ]
+   ]
+  },
+  "2880.65": {
+   "n": 1,
+   "first": [
+    [
+     33,
+     "A MU 2880.65 2105.25 2684.24 3526.03 11255.66"
+    ]
+   ]
+  },
+  "2684.24": {
+   "n": 1,
+   "first": [
+    [
+     33,
+     "A MU 2880.65 2105.25 2684.24 3526.03 11255.66"
+    ]
+   ]
+  },
+  "1330.05": {
+   "n": 2,
+   "first": [
+    [
+     35,
+     "Circle-1st 126429 9.76% 444.80 12.57% 1330.05 12.33% 1003.51 14.29%"
+    ],
+    [
+     35,
+     "Circle-1st 1330.05 1003.51 326.55 24.55% 92.24% 30.41%"
+    ]
+   ]
+  },
+  "1573.26": {
+   "n": 2,
+   "first": [
+    [
+     23,
+     "Circle-1st 134.48 112.43 109.25 106.36 103.68 99.76 123.69 153.18 168.05 157.28 130.83 174.26 1573.26"
+    ],
+    [
+     76,
+     "TOTAL 1573.26 2401.60 1698.17 1068.17 1595.47 2447.14 10783.80"
+    ]
+   ]
+  },
+  "16,?383": {
+   "n": 2,
+   "first": [
+    [
+     19,
+     "Number of DTs with communicable meters 0 0 16383 0"
+    ],
+    [
+     73,
+     "Number of DTs with communicable meters 0 0 16383 0"
+    ]
+   ]
+  },
+  "very few DT meters": {
+   "n": 1,
+   "first": [
+    [
+     27,
+     "concluded that very few DT meters are functional. No monitoring of DT meters is in place."
+    ]
+   ]
+  }
+ },
+ "KPDCL audit FY24-25": {
+  "33.65 ?%": {
+   "n": 10,
+   "first": [
+    [
+     8,
+     "are 33.65%. The AT&C losses for the FY 2024-25 are shown in the table below:"
+    ],
+    [
+     8,
+     "Aggregate Technical & Commercial Loss % 33.65%"
+    ],
+    [
+     34,
+     "x % 57.54% 41.32% 45.26% 48.58% 33.65%"
+    ],
+    [
+     36,
+     "Total 10695.2 6581.22 4113.984 38.47% 107.83% 33.65%"
+    ]
+   ]
+  },
+  "107.83 ?%": {
+   "n": 8,
+   "first": [
+    [
+     8,
+     "Collection Efficiency F % 107.83%"
+    ],
+    [
+     34,
+     "Collection Efficiency F % 71.97% 75.47% 81.66% 97.91% 107.83%"
+    ],
+    [
+     36,
+     "Total 10695.2 6581.22 4113.984 38.47% 107.83% 33.65%"
+    ],
+    [
+     41,
+     "1224642 3075.39 10695.20 6581.22 4113.98 38% 2721.64 2934.78 107.83% 33.65%"
+    ]
+   ]
+  },
+  "94.57": {
+   "n": 2,
+   "first": [
+    [
+     23,
+     "Circle-Bijbehara 90.481 90.858 89.350 88.031 90.734 91.291 90.387 92.635 93.678 95.149 99.174 94.570 1106.337"
+    ],
+    [
+     74,
+     "Mar-25 86.44 139.64 94.57 49.22 90.17 109.41 569.45"
+    ]
+   ]
+  }
+ },
+ "Rajya Sabha Q.4148": {
+  "38.47": {
+   "n": 1,
+   "first": [
+    [
+     2,
+     "38.47% in FY 2024-25, based on the report submitted by UT/Distribution Utility."
+    ]
+   ]
+  },
+  "49.81": {
+   "n": 1,
+   "first": [
+    [
+     2,
+     "measures undertaken, the AT&C loss of JPDCL has reduced from 49.81% in FY 2021-22 to"
+    ]
+   ]
+  }
+ },
+ "CEA DT benchmark preprint": {
+  "27.14": {
+   "n": 5,
+   "first": [
+    [
+     2,
+     "failure rates range from 1.90% to 27.14%, with an unweighted average of 9.85%. APDCL recorded a"
+    ],
+    [
+     4,
+     "Jammu & Kashmir KPDCL 27.14 24"
+    ],
+    [
+     4,
+     "Kerala) to 27.14% (KPDCL, Jammu & Kashmir). The unweighted mean is 9.85%, the median is 8.57%, and"
+    ],
+    [
+     5,
+     "5.3 Interpretation. The broad spread—from 1.90% to 27.14%—suggests that transformer reliability"
+    ]
+   ]
+  },
+  "Central Electricity|CEA": {
+   "n": 17,
+   "first": [
+    [
+     2,
+     "electricity distribution utilities in India, using data published by the Central Electricity Authority (CEA) for"
+    ],
+    [
+     2,
+     "The Central Electricity Authority (CEA) notes that India had approximately 1.3 crore distribution"
+    ],
+    [
+     2,
+     "transformers with an aggregate capacity exceeding 6 lakh MVA as of March 2021. The CEA also"
+    ],
+    [
+     2,
+     "The objective of this paper is to analyse the CEA-published 2020–21 failure-rate figures for 24 listed"
+    ]
+   ]
+  }
+ },
+ "CAG 2011": {
+  "15,?394": {
+   "n": 2,
+   "first": [
+    [
+     122,
+     "2. DTRs failed 9,515 10,938 11,401 12,872 15,394"
+    ],
+    [
+     122,
+     "2010-11 15,394 9,310 60"
+    ]
+   ]
+  },
+  "9,?310": {
+   "n": 1,
+   "first": [
+    [
+     122,
+     "2010-11 15,394 9,310 60"
+    ]
+   ]
+  },
+  "34,?586": {
+   "n": 1,
+   "first": [
+    [
+     122,
+     "1. Existing DTRs at the close 28,275 29,910 30,239 32,936 34,586"
+    ]
+   ]
+  }
+ },
+ "JERC 2023 SoP": {
+  "96 hours": {
+   "n": 4,
+   "first": [
+    [
+     29,
+     "• Within 96 hours for Remote areas"
+    ],
+    [
+     29,
+     "• Within 96 hours for Remote areas"
+    ],
+    [
+     29,
+     "• Within 96 hours for Remote areas"
+    ],
+    [
+     30,
+     "• Within 96 hours for Remote areas"
+    ]
+   ]
+  },
+  "within 24 hours for urban": {
+   "n": 5,
+   "first": [
+    [
+     29,
+     "Where replacement • Within 24 hours for Urban areas"
+    ],
+    [
+     29,
+     "Where replacement • Within 24 hours for Urban areas"
+    ],
+    [
+     29,
+     "5 Break down of underground cable • Within 24 hours for Urban areas"
+    ],
+    [
+     29,
+     "burnt • Within 24 hours for Urban areas"
+    ]
+   ]
+  }
+ },
+ "Winter Handbook": {
+  "49,?935": {
+   "n": 2,
+   "first": [
+    [
+     2,
+     "1,334 49,935 5,021.65 MVA"
+    ],
+    [
+     2,
+     "Distribution Transformers 49935 Nos 5901.610 MVA"
+    ]
+   ]
+  },
+  "49,?008": {
+   "n": 1,
+   "first": [
+    [
+     6,
+     "Total 49008 103 1 411 335 52 107 4 6 46 7 24 1096"
+    ]
+   ]
+  },
+  "1,?096": {
+   "n": 2,
+   "first": [
+    [
+     5,
+     "TOTAL BUFFER STOCK 1,096 units"
+    ],
+    [
+     6,
+     "Total 49008 103 1 411 335 52 107 4 6 46 7 24 1096"
+    ]
+   ]
+  },
+  "\\b824\\b": {
+   "n": 2,
+   "first": [
+    [
+     6,
+     "TOTAL LISTED FOR REPAIR 824"
+    ],
+    [
+     7,
+     "Total 2 53 3 253 260 3 90 8 3 29 4 15 1 824"
+    ]
+   ]
+  }
+ },
+ "JPDCL reliability Oct 2026": {
+  "LAKHRI": {
+   "n": 1,
+   "first": [
+    [
+     1,
+     "JPDCL JAMMU KATHUA ED-KATHUA SD-RAMKOTE 33/11 KV GURA KALYAL LAKHRI 111:45:24 202 320965.2424 580144"
+    ]
+   ]
+  },
+  "SAIFI": {
+   "n": 32,
+   "first": [
+    [
+     1,
+     "JPDCL's SAIFI and SAIDI Report Ocotober-26"
+    ],
+    [
+     1,
+     "Discom Zone Circle Division Sub-Division Sub-Station Asset Name Outage Duration Outage Count SAIDI SAIFI"
+    ],
+    [
+     2,
+     "JPDCL's SAIFI and SAIDI Report Ocotober-26"
+    ],
+    [
+     3,
+     "JPDCL's SAIFI and SAIDI Report Ocotober-26"
+    ]
+   ]
+  },
+  "[Cc]onsumer": {
+   "n": 0,
+   "first": []
+  }
+ },
+ "JPDCL audit FY21-22 b486f7e4719f": {
+  "7,?668.45": {
+   "n": 13,
+   "first": [
+    [
+     7,
+     "& billed energy by JPDCL for the consumers is 7824.98 MU, 7668.45 MU & 4792.65 MU."
+    ],
+    [
+     8,
+     "adjusting the transmission losses and energy B MU 7668.45"
+    ],
+    [
+     18,
+     "traded) 7668.45"
+    ],
+    [
+     24,
+     "Ii 7668.45 951.331 2,876.034 37.5%"
+    ]
+   ]
+  },
+  "4,?792.65": {
+   "n": 12,
+   "first": [
+    [
+     7,
+     "& billed energy by JPDCL for the consumers is 7824.98 MU, 7668.45 MU & 4792.65 MU."
+    ],
+    [
+     8,
+     "C MU 4792.65"
+    ],
+    [
+     15,
+     "1107695 100.00% 2279.67 100% 4792.65 100.0% 1869.87 1697.53"
+    ],
+    [
+     18,
+     "traded) 4792.65"
+    ]
+   ]
+  },
+  "90.78 ?%": {
+   "n": 5,
+   "first": [
+    [
+     8,
+     "Collection Efficiency F % 90.78%"
+    ],
+    [
+     30,
+     "Total 7668.45 4792.65 2875.81 37.50% 90.78% 43.26%"
+    ],
+    [
+     34,
+     "14 JPDCL ALL CATEGORY 1107695 2279.67 7668.45 4792.65 100% 2875.81 37.50% 1869.87 1697.53 90.78% 43.26%"
+    ],
+    [
+     48,
+     "Total 7668.45 4792.65 2875.81 37.5% 1869.87 1697.53 90.78% 43.3%"
+    ]
+   ]
+  },
+  "43.26 ?%": {
+   "n": 6,
+   "first": [
+    [
+     8,
+     "The AT&C loss for FY 2021-22 is 43.26%. The AT&C losses for the FY 2021-22 are shown"
+    ],
+    [
+     8,
+     "% 43.26%"
+    ],
+    [
+     30,
+     "Total 7668.45 4792.65 2875.81 37.50% 90.78% 43.26%"
+    ],
+    [
+     34,
+     "14 JPDCL ALL CATEGORY 1107695 2279.67 7668.45 4792.65 100% 2875.81 37.50% 1869.87 1697.53 90.78% 43.26%"
+    ]
+   ]
+  },
+  "94.57": {
+   "n": 0,
+   "first": []
+  }
+ }
+}
