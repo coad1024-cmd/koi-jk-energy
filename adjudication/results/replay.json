@@ -1,0 +1,299 @@
+{
+  "original_replay": {
+    "v1": {
+      "commit": "15c8a4c599c1279ef8ec381d459edb82473cee42",
+      "source": "independent-validation/checks/results/v1.json",
+      "byte_identical": true,
+      "sha256": "1dbd28d7d22db3ef48157dc5cb4e2c35deddcc716be03ba76b303a18ecb96f2a",
+      "coverage": [
+        "KPDCL audit FY25-26",
+        "KPDCL audit FY24-25",
+        "Rajya Sabha Q.4148",
+        "CEA DT benchmark preprint",
+        "CAG 2011",
+        "JERC 2023 SoP",
+        "Winter Handbook",
+        "JPDCL reliability Oct 2026",
+        "JPDCL audit FY21-22 b486f7e4719f"
+      ]
+    },
+    "v1b": {
+      "commit": "15c8a4c599c1279ef8ec381d459edb82473cee42",
+      "source": "independent-validation/checks/results/v1b.json",
+      "byte_identical": true,
+      "sha256": "a74ff40f8486c2991aa57caf5efaec8431916c433d825c9c29bf1cb6ca75ab8b",
+      "town_weather": "retained original; regional release means recomputed"
+    },
+    "v2": {
+      "commit": "15c8a4c599c1279ef8ec381d459edb82473cee42",
+      "source": "independent-validation/checks/results/v2.json",
+      "byte_identical": true,
+      "sha256": "c568ba9cb8a7f1ef0fc5d4ae1758630aea1a48a3ad09a945f2f07ac2e2278721",
+      "suite": "20 passed",
+      "mutations": {
+        "store: JPDCL collection efficiency 90.78 -> 190.78": {
+          "detected": false,
+          "summary": "20 passed"
+        },
+        "store: KPDCL FY24-25 net input 10695.2 -> 20695.2": {
+          "detected": false,
+          "summary": "20 passed"
+        },
+        "spec SE-5: thermal exponent 2m -> m": {
+          "detected": false,
+          "summary": "20 passed"
+        },
+        "spec SE-5: censored tail S_t -> y_t": {
+          "detected": false,
+          "summary": "20 passed"
+        },
+        "spec SE-5: drop left truncation": {
+          "detected": false,
+          "summary": "20 passed"
+        },
+        "validator: cap applied the wrong way": {
+          "detected": false,
+          "summary": "20 passed"
+        },
+        "matrix: cite nonexistent model": {
+          "detected": false,
+          "summary": "20 passed"
+        }
+      },
+      "traceability": {
+        "rows": 12,
+        "distinct_tests": 8,
+        "rows_with_missing_test": 11,
+        "missing": {
+          "D01": "test_triple_field_atc_and_jpdcl_non_cap",
+          "D02": "test_triple_field_atc_and_jpdcl_non_cap",
+          "D03": "test_stage_a_catches_known_contradictions",
+          "D05": "test_d01_d12_jsonl_integrity",
+          "D06": "test_m3_delayed_entry_right_censoring",
+          "D07": "test_stage_a_catches_known_contradictions",
+          "D08": "test_jpdcl_saifi_multiplier_detector",
+          "D09": "test_m4_two_state_ode_and_lol_normalization",
+          "D10": "test_sign_preserving_substring_check",
+          "D11": "test_d01_d12_jsonl_integrity",
+          "D12": "test_d01_d12_jsonl_integrity"
+        },
+        "model_ids_unresolved": [
+          "MOD-DEMAND-CENSORED-M6",
+          "MOD-DID-COHORT-M7",
+          "MOD-HUNT-CODEX-REF",
+          "MOD-NONE-BLOCKED",
+          "MOD-SOP-2023",
+          "MOD-SURVIVAL-M3",
+          "MOD-THERMAL-2STATE-M4",
+          "MOD-VERIFY-SIGN-AWARE",
+          "MOD-WANI-2026-BENCH"
+        ],
+        "evidence_ids_unresolved": [
+          "CLM-CODEX-daily-gaps",
+          "CLM-CODEX-gao",
+          "CLM-CODEX-historical-cag",
+          "CLM-CODEX-jpdcl-field-multipliers",
+          "CLM-CODEX-published-vs-outputs"
+        ],
+        "gap_ids_unresolved": [],
+        "model_ids_cited": 12,
+        "evidence_ids_cited": 29,
+        "gap_ids_cited": 11
+      }
+    },
+    "v3a": {
+      "commit": "15c8a4c599c1279ef8ec381d459edb82473cee42",
+      "source": "independent-validation/checks/results/v3a.json",
+      "byte_identical": true,
+      "sha256": "28da85298945ca151e0be558efef8e8c3e690f40a726fc3fba1f938bf06facc9",
+      "summary": {
+        "raw": {
+          "rows": 3955,
+          "distinct": 3900,
+          "missing": 236,
+          "dup_dates": 55,
+          "conflicting_dup_unsealed": 7,
+          "blank_values": 0,
+          "file_order_monotonic": true
+        },
+        "corrected": {
+          "rows": 3955,
+          "distinct": 3900,
+          "missing": 236,
+          "dup_dates": 55,
+          "conflicting_dup_unsealed": 7,
+          "blank_values": 0,
+          "file_order_monotonic": true
+        },
+        "raw_vs_corrected": {
+          "rows_differing": 5,
+          "raw_present_corrected_blank": 0,
+          "max_abs_diff": 18.349999999999998
+        }
+      }
+    },
+    "v3b": {
+      "commit": "15c8a4c599c1279ef8ec381d459edb82473cee42",
+      "source": "independent-validation/checks/results/v3b.json",
+      "byte_identical": true,
+      "sha256": "305b039972f466ead212e3155ffe7793f15138ee0da54584b36ca91c98f43e03",
+      "N3": {
+        "E1_as_written": {
+          "pass_E1_rule": 0.978,
+          "pass_strict": 0.978,
+          "mean_MAE_change_pct": -5.62,
+          "baseline_MAE": 9.15,
+          "baseline_bias": 9.08
+        },
+        "revised_trend_3harm_anomaly": {
+          "pass_E1_rule": 0.169,
+          "pass_strict": 0.0,
+          "mean_MAE_change_pct": 0.15,
+          "baseline_MAE": 2.86,
+          "baseline_bias": 0.01
+        }
+      }
+    },
+    "v4": {
+      "commit": "15c8a4c599c1279ef8ec381d459edb82473cee42",
+      "source": "independent-validation/checks/results/v4.json",
+      "byte_identical": true,
+      "sha256": "cb71b8fa95dd9b1cf0798c5beec3e407d419c83c1483ec214aea9c78209f5ad4",
+      "limiting_cases": {
+        "F7_true_mean_100_estimates": {
+          "partial availability (0<a<=1) depends on demand": 99.9,
+          "outages (a=0) independent of demand": 99.95,
+          "outages (a=0) likelier at high demand": 95.25,
+          "ceiling independent of demand": 99.95,
+          "ceiling lowered when demand is high": 98.95
+        },
+        "F9": {
+          "unknowns": 5,
+          "equations": 1,
+          "free_dimensions": 4
+        },
+        "F10": {
+          "fixed_alpha_trials": 5000,
+          "staged_peak_higher": 0,
+          "alpha_grows_with_outage": {
+            "simultaneous": 5.23,
+            "staged": 6.23
+          },
+          "base_load_rising_15pct_per_h": {
+            "simultaneous": 5.8,
+            "staged": 6.3
+          }
+        },
+        "F17_max_topoil_gap_K_between_specs": {
+          "constant ambient, energized": 0.0,
+          "ambient falls 15 K over 6 h": 6.5,
+          "12 h outage, constant ambient": 10.5
+        }
+      }
+    },
+    "v5": {
+      "commit": "5f29d1a318a7917b69dab68f12b5d31743e1c1b7",
+      "source": "independent-validation/checks/results/v5.json",
+      "byte_identical": true,
+      "sha256": "cc94c3f11afadbaa8fd11428c1a685b1dabe997f665062a22e7334434d988d58",
+      "date_checks": {
+        "rows": 3955,
+        "labels": 3900,
+        "repeated": 55,
+        "conflicting": [
+          "2014-04-28",
+          "2014-12-10",
+          "2015-04-05",
+          "2016-05-26",
+          "2016-10-01",
+          "2017-04-14",
+          "2019-02-25"
+        ],
+        "usable": 3893,
+        "paired": 3891,
+        "lost": [
+          "2024-04-27",
+          "2024-04-28"
+        ],
+        "weather_blank": [
+          "2024-04-27"
+        ],
+        "weather_last": "2024-04-27"
+      },
+      "cached_weather": {
+        "status": "retained, not independently acquired",
+        "fresh_run": "Open-Meteo archive timed out before reconstruction completed",
+        "new_period_probes": {
+          "2018-02": "connection timed out",
+          "2023-02": "connection timed out"
+        },
+        "candidate_GADM_results_as_reported": {
+          "2014-01 | GADM 3.6 J&K state (includes Ladakh)": {
+            "points": 42,
+            "published_mean_C": -15.27,
+            "unweighted_ERA5_mean_C": -15.32,
+            "residual_sd_K": {
+              "UTC_day": 0.072,
+              "IST_day": 0.876
+            },
+            "best_offset_hours_from_UTC_day": 0
+          },
+          "2020-01 | GADM 3.6 J&K state (includes Ladakh)": {
+            "points": 42,
+            "published_mean_C": -14.93,
+            "unweighted_ERA5_mean_C": -14.95,
+            "residual_sd_K": {
+              "UTC_day": 0.061,
+              "IST_day": 0.752
+            },
+            "best_offset_hours_from_UTC_day": 0
+          },
+          "2022-01 | GADM 3.6 J&K state (includes Ladakh)": {
+            "points": 42,
+            "published_mean_C": -13.69,
+            "unweighted_ERA5_mean_C": -13.72,
+            "residual_sd_K": {
+              "UTC_day": 0.072,
+              "IST_day": 0.765
+            },
+            "best_offset_hours_from_UTC_day": 0
+          },
+          "2022-07 | GADM 3.6 J&K state (includes Ladakh)": {
+            "points": 42,
+            "published_mean_C": 12.86,
+            "unweighted_ERA5_mean_C": 12.78,
+            "residual_sd_K": {
+              "UTC_day": 0.052,
+              "IST_day": 0.163
+            },
+            "best_offset_hours_from_UTC_day": 0
+          }
+        }
+      }
+    }
+  },
+  "codex_m0_replay": {
+    "audit.json": {
+      "byte_identical": true,
+      "sha256": "d316e42571fc2becb61a87db62412d64fafa17176c89c0011d2fed57e19e66e8"
+    },
+    "manifest.json": {
+      "byte_identical": true,
+      "sha256": "58758eccb1e64515376ef022554009e38f3987e9cd98808292d5b29732b0e4bc"
+    },
+    "exclusions.csv": {
+      "byte_identical": true,
+      "sha256": "1f62821e956ff5c4f2a61aad4124ef4bd82b51d53da57233c4b7e268ea1d859c"
+    }
+  },
+  "tools": {
+    "python": "3.13.12",
+    "numpy": "2.3.5",
+    "pandas": "3.0.2",
+    "poppler": "25.07.0",
+    "agy_duckdb": "2.0.1",
+    "agy_pytest": "9.2.0"
+  },
+  "real_holdout_fit_or_score": false,
+  "verification_state": "locally reproduced, human adjudication pending"
+}

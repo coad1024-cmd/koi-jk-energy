@@ -1,0 +1,90 @@
+{
+  "observation_count": 139,
+  "declared_matrix_rows": 12,
+  "validator_suite_jpdcl_fixture": {
+    "label": "JPDCL FY2021-22 (MoP RS Q.4148 vs audit c<=1)",
+    "billing_efficiency_pct": 60.0,
+    "collection_efficiency_pct": 94.57,
+    "printed_atc_pct": 49.81,
+    "capped_recomputed_pct": 43.26,
+    "uncapped_recomputed_pct": 43.26,
+    "capped_minus_uncapped_pp": 0.0,
+    "effective_rule": "capped",
+    "filing_rule": "unknown",
+    "identifies_rule": false,
+    "flags": [
+      "unexplained_by_cap_rule"
+    ]
+  },
+  "jpdcl_audit_inputs": {
+    "label": "JPDCL source-ledger inputs vs parliamentary value",
+    "energy_input_mu": 7668.45,
+    "energy_billed_mu": 4792.65,
+    "collection_efficiency_pct": 90.78,
+    "printed_atc_pct": 49.81,
+    "effective_rule": "capped",
+    "filing_rule": "unknown"
+  },
+  "jpdcl_source_recomputed": {
+    "label": "JPDCL source-ledger inputs vs parliamentary value",
+    "billing_efficiency_pct": 62.5,
+    "collection_efficiency_pct": 90.78,
+    "printed_atc_pct": 49.81,
+    "capped_recomputed_pct": 43.26,
+    "uncapped_recomputed_pct": 43.26,
+    "capped_minus_uncapped_pp": 0.0,
+    "effective_rule": "capped",
+    "filing_rule": "unknown",
+    "identifies_rule": false,
+    "flags": [
+      "unexplained_by_cap_rule"
+    ]
+  },
+  "jpdcl_after_cap_mutation": {
+    "label": "JPDCL source-ledger inputs vs parliamentary value",
+    "billing_efficiency_pct": 62.5,
+    "collection_efficiency_pct": 90.78,
+    "printed_atc_pct": 49.81,
+    "capped_recomputed_pct": 37.5,
+    "uncapped_recomputed_pct": 43.26,
+    "capped_minus_uncapped_pp": -5.76,
+    "effective_rule": "capped",
+    "filing_rule": "unknown",
+    "identifies_rule": false,
+    "flags": [
+      "unexplained_by_cap_rule"
+    ]
+  },
+  "cross_period_large_change_control": {
+    "prev_period": "a",
+    "curr_period": "b",
+    "delta": 999999999,
+    "classification": "temporal-change",
+    "flagged_as_error": false
+  },
+  "same_period_large_change_control": {
+    "prev_period": "a",
+    "curr_period": "a",
+    "delta": 999999999,
+    "classification": "same-period-check",
+    "flagged_as_error": true
+  },
+  "all_conflicts_are_temporal": true,
+  "meter_observation_keys": [
+    {
+      "id": "OBS-KPDCL-DT-COMM-26",
+      "metric": "communicable_metered_dts",
+      "value": 16383
+    },
+    {
+      "id": "OBS-KPDCL-AX12-DT-COMM",
+      "metric": "DTs with communicable meters (Annexure XII)",
+      "value": 26365
+    },
+    {
+      "id": "OBS-KPDCL-Q4-DT-COMM",
+      "metric": "DTs with communicable meters (signed Q4 filing)",
+      "value": 16383
+    }
+  ]
+}

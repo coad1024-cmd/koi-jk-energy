@@ -1,0 +1,320 @@
+{
+  "thermal_parameter_source": "Claude V4 / AGY illustrative fixture",
+  "steps_minutes": {
+    "1": {
+      "no pickup": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.0,
+          "satisfies_hypothetical_current_ceiling_at_rating": true,
+          "peak_hotspot_C": 64.995721,
+          "equivalent_ageing_hours": 0.110966,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.0,
+          "satisfies_hypothetical_current_ceiling_at_rating": true,
+          "peak_hotspot_C": 64.983448,
+          "equivalent_ageing_hours": 0.090016,
+          "block_delay_hours": 6.0
+        }
+      },
+      "fixed pickup": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.5,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 66.686867,
+          "equivalent_ageing_hours": 0.122326,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.144516,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 64.986467,
+          "equivalent_ageing_hours": 0.093342,
+          "block_delay_hours": 6.0
+        }
+      },
+      "outage-dependent pickup": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.307037,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 78.302174,
+          "equivalent_ageing_hours": 0.335887,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.557938,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 94.511034,
+          "equivalent_ageing_hours": 1.298661,
+          "block_delay_hours": 6.0
+        }
+      },
+      "rising base": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.451078,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 116.074917,
+          "equivalent_ageing_hours": 30.862223,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.575729,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 116.059226,
+          "equivalent_ageing_hours": 27.831106,
+          "block_delay_hours": 6.0
+        }
+      },
+      "unequal blocks, cooled transformer": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.307037,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 78.302174,
+          "equivalent_ageing_hours": 0.335887,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.688973,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 101.350468,
+          "equivalent_ageing_hours": 2.420453,
+          "block_delay_hours": 6.0
+        }
+      },
+      "unequal blocks, warm transformer": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.307037,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 82.820325,
+          "equivalent_ageing_hours": 0.463221,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.688973,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 103.08988,
+          "equivalent_ageing_hours": 2.808198,
+          "block_delay_hours": 6.0
+        }
+      },
+      "zero spacing control": {
+        "peak_current_relative_to_rated": 1.5,
+        "satisfies_hypothetical_current_ceiling_at_rating": false,
+        "peak_hotspot_C": 66.686867,
+        "equivalent_ageing_hours": 0.122326,
+        "block_delay_hours": 0.0
+      }
+    },
+    "0.5": {
+      "no pickup": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.0,
+          "satisfies_hypothetical_current_ceiling_at_rating": true,
+          "peak_hotspot_C": 64.995721,
+          "equivalent_ageing_hours": 0.110943,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.0,
+          "satisfies_hypothetical_current_ceiling_at_rating": true,
+          "peak_hotspot_C": 64.983448,
+          "equivalent_ageing_hours": 0.089994,
+          "block_delay_hours": 6.0
+        }
+      },
+      "fixed pickup": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.5,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 66.560767,
+          "equivalent_ageing_hours": 0.122156,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.144516,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 64.986441,
+          "equivalent_ageing_hours": 0.093288,
+          "block_delay_hours": 6.0
+        }
+      },
+      "outage-dependent pickup": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.307037,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 78.28982,
+          "equivalent_ageing_hours": 0.335534,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.557938,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 94.483044,
+          "equivalent_ageing_hours": 1.295395,
+          "block_delay_hours": 6.0
+        }
+      },
+      "rising base": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.451078,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 116.074931,
+          "equivalent_ageing_hours": 30.85832,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.575729,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 116.059212,
+          "equivalent_ageing_hours": 27.821157,
+          "block_delay_hours": 6.0
+        }
+      },
+      "unequal blocks, cooled transformer": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.307037,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 78.28982,
+          "equivalent_ageing_hours": 0.335534,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.688973,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 101.315928,
+          "equivalent_ageing_hours": 2.412892,
+          "block_delay_hours": 6.0
+        }
+      },
+      "unequal blocks, warm transformer": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.307037,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 82.807014,
+          "equivalent_ageing_hours": 0.462716,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.688973,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 103.054722,
+          "equivalent_ageing_hours": 2.799325,
+          "block_delay_hours": 6.0
+        }
+      },
+      "zero spacing control": {
+        "peak_current_relative_to_rated": 1.5,
+        "satisfies_hypothetical_current_ceiling_at_rating": false,
+        "peak_hotspot_C": 66.560767,
+        "equivalent_ageing_hours": 0.122156,
+        "block_delay_hours": 0.0
+      }
+    },
+    "0.25": {
+      "no pickup": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.0,
+          "satisfies_hypothetical_current_ceiling_at_rating": true,
+          "peak_hotspot_C": 64.995721,
+          "equivalent_ageing_hours": 0.110932,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.0,
+          "satisfies_hypothetical_current_ceiling_at_rating": true,
+          "peak_hotspot_C": 64.983448,
+          "equivalent_ageing_hours": 0.089982,
+          "block_delay_hours": 6.0
+        }
+      },
+      "fixed pickup": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.5,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 66.498945,
+          "equivalent_ageing_hours": 0.122072,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.144516,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 64.986428,
+          "equivalent_ageing_hours": 0.093261,
+          "block_delay_hours": 6.0
+        }
+      },
+      "outage-dependent pickup": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.307037,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 78.283668,
+          "equivalent_ageing_hours": 0.335359,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.557938,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 94.469134,
+          "equivalent_ageing_hours": 1.293774,
+          "block_delay_hours": 6.0
+        }
+      },
+      "rising base": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.451078,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 116.074938,
+          "equivalent_ageing_hours": 30.856372,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.575729,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 116.059205,
+          "equivalent_ageing_hours": 27.816193,
+          "block_delay_hours": 6.0
+        }
+      },
+      "unequal blocks, cooled transformer": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.307037,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 78.283668,
+          "equivalent_ageing_hours": 0.335359,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.688973,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 101.29874,
+          "equivalent_ageing_hours": 2.409143,
+          "block_delay_hours": 6.0
+        }
+      },
+      "unequal blocks, warm transformer": {
+        "simultaneous": {
+          "peak_current_relative_to_rated": 1.307037,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 82.800388,
+          "equivalent_ageing_hours": 0.462465,
+          "block_delay_hours": 0.0
+        },
+        "staged": {
+          "peak_current_relative_to_rated": 1.688973,
+          "satisfies_hypothetical_current_ceiling_at_rating": false,
+          "peak_hotspot_C": 103.037253,
+          "equivalent_ageing_hours": 2.794926,
+          "block_delay_hours": 6.0
+        }
+      },
+      "zero spacing control": {
+        "peak_current_relative_to_rated": 1.5,
+        "satisfies_hypothetical_current_ceiling_at_rating": false,
+        "peak_hotspot_C": 66.498945,
+        "equivalent_ageing_hours": 0.122072,
+        "block_delay_hours": 0.0
+      }
+    }
+  }
+}
