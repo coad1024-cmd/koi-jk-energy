@@ -1,0 +1,31 @@
+{
+ "october_2019": {
+  "days": 30,
+  "total": 1184.9,
+  "missing_day_implied_by_CEA": 52.1,
+  "largest_day": 43.5,
+  "mean_21_and_23_Oct": 42.0,
+  "november_days": 30,
+  "november_total": 1185.8
+ },
+ "VGAP_share_ranked_first_random_weights": {
+  "VGAP-01": 0.37,
+  "VGAP-02": 0.27,
+  "VGAP-04": 0.08,
+  "VGAP-05": 0.28
+ },
+ "HYP_share_ranked_first_random_weights": {
+  "HYP-01": 0.33,
+  "HYP-03": 0.31,
+  "HYP-02": 0.04,
+  "HYP-05": 0.33
+ },
+ "agy_tests_pass_unchanged": true,
+ "agy_tests_still_pass_after": {
+  "16,383 -> 61,383": true,
+  "very few DT meters are functional -> most DT meters are functional": true,
+  "`8` visited substations functioning -> `80` visited substations functioning": true,
+  "(`p.27`) -> (`p.72`)": true,
+  "77.90% -> 97.70%": true
+ }
+}

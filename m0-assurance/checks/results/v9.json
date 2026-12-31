@@ -1,0 +1,15 @@
+{
+ "points": 167,
+ "2016-03": {
+  "equal_point_RMSE_K": 0.0113,
+  "area_weighted_RMSE_K": 0.0265
+ },
+ "2019-11": {
+  "equal_point_RMSE_K": 0.0129,
+  "area_weighted_RMSE_K": 0.0256
+ },
+ "2021-12": {
+  "equal_point_RMSE_K": 0.176,
+  "area_weighted_RMSE_K": 0.1656
+ }
+}
