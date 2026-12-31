@@ -1,5 +1,8 @@
 # M0 Review: Independent Verification and Validation
 
+> **Correction, 31 December 2026.** Parts of this M0 review have been withdrawn or changed. In particular, the claim that E1's success rule "accepts false effects" is **withdrawn**: the 97.8% shows a weak baseline and a gain that cannot be credited to actual weather. The recommendation not to run E1 as written still stands.
+> See the [reassessment](https://github.com/coad1024-cmd/koi-jk-energy/blob/m0-assurance-claude/m0-assurance/1_REASSESSMENT.md) for every changed finding, and the [later response](https://github.com/coad1024-cmd/koi-jk-energy/blob/m0-assurance-claude/m0-assurance/6_RESPONSE.md) for further corrections. The text below is kept as published.
+
 **Reviewed:** AGY `systems-engineering-v1` @ `c2b9a9d`; Codex `mathematical-research-codex` @ `adf7c8b`; earlier branches as cited.
 **Status:** M0 complete, awaiting the research director's decision. Nothing on another branch was changed.
 **Updated after first publication (`15c8a4c`):** the dates statement below was too strong and is corrected, and the weather-file cause is now identified. See [ADDENDUM_M0_BRANCHES.md](ADDENDUM_M0_BRANCHES.md), which also reviews AGY's and Codex's own M0 branches.

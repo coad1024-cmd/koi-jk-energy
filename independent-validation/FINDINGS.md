@@ -1,5 +1,8 @@
 # M0 Findings Register
 
+> **Correction, 31 December 2026.** Parts of this M0 review have been withdrawn or changed. In particular, the claim that E1's success rule "accepts false effects" is **withdrawn**: the 97.8% shows a weak baseline and a gain that cannot be credited to actual weather. The recommendation not to run E1 as written still stands.
+> See the [reassessment](https://github.com/coad1024-cmd/koi-jk-energy/blob/m0-assurance-claude/m0-assurance/1_REASSESSMENT.md) for every changed finding, and the [later response](https://github.com/coad1024-cmd/koi-jk-energy/blob/m0-assurance-claude/m0-assurance/6_RESPONSE.md) for further corrections. The text below is kept as published.
+
 Paths are on `c2b9a9d` (AGY) or `adf7c8b` (Codex) unless stated. "Overturned by" says what would change the finding.
 **Changed** marks a finding that differs from the approved plan.
 

@@ -1,5 +1,8 @@
 # Addendum: Review of the Codex and AGY M0 Branches
 
+> **Correction, 31 December 2026.** Parts of this M0 review have been withdrawn or changed. In particular, the claim that E1's success rule "accepts false effects" is **withdrawn**: the 97.8% shows a weak baseline and a gain that cannot be credited to actual weather. The recommendation not to run E1 as written still stands.
+> See the [reassessment](https://github.com/coad1024-cmd/koi-jk-energy/blob/m0-assurance-claude/m0-assurance/1_REASSESSMENT.md) for every changed finding, and the [later response](https://github.com/coad1024-cmd/koi-jk-energy/blob/m0-assurance-claude/m0-assurance/6_RESPONSE.md) for further corrections. The text below is kept as published.
+
 **Reviewed:** Codex `e1-m0-codex` @ `86e3434`; AGY `milestone-m0-se` @ `13e929e`. Both appeared after my review began.
 **Purpose:** Answers Codex's verification packet and AGY's IV&V checklist. Final sign-off belongs to the programme lead.
 
