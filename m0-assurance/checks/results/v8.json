@@ -1,0 +1,56 @@
+{
+ "inspections_for_cause_share": {
+  "+/-10 points, design effect 1": 97,
+  "+/-10 points, design effect 1.5": 145,
+  "+/-10 points, design effect 2": 193,
+  "+/-15 points, design effect 1": 43,
+  "+/-15 points, design effect 1.5": 65,
+  "+/-15 points, design effect 2": 86
+ },
+ "failed_units_needed_with_2_survivors_each": {
+  "overloaded among survivors 0.1, odds ratio 2": 205,
+  "overloaded among survivors 0.1, odds ratio 3": 71,
+  "overloaded among survivors 0.1, odds ratio 5": 29,
+  "overloaded among survivors 0.2, odds ratio 2": 126,
+  "overloaded among survivors 0.2, odds ratio 3": 47,
+  "overloaded among survivors 0.2, odds ratio 5": 21,
+  "overloaded among survivors 0.3, odds ratio 2": 105,
+  "overloaded among survivors 0.3, odds ratio 3": 41,
+  "overloaded among survivors 0.3, odds ratio 5": 20
+ },
+ "failure_events_to_detect_winter_rate_ratio": {
+  "1.25": 635,
+  "1.5": 191,
+  "2": 65
+ },
+ "interruptions_for_median_duration_within_20pct": {
+  "log-sd 0.8": 117,
+  "log-sd 1.2": 262,
+  "log-sd 1.6": 465
+ },
+ "share_of_restoration_spike_visible": {
+  "15-min average, decay 15 min": 0.63,
+  "15-min average, decay 30 min": 0.79,
+  "15-min average, decay 60 min": 0.88,
+  "15-min average, decay 120 min": 0.94,
+  "30-min average, decay 15 min": 0.43,
+  "30-min average, decay 30 min": 0.63,
+  "30-min average, decay 60 min": 0.79,
+  "30-min average, decay 120 min": 0.88,
+  "60-min average, decay 15 min": 0.25,
+  "60-min average, decay 30 min": 0.43,
+  "60-min average, decay 60 min": 0.63,
+  "60-min average, decay 120 min": 0.79
+ },
+ "agreement_half_width_points_at_80pct": {
+  "30": 14.3,
+  "50": 11.1,
+  "100": 7.8
+ },
+ "average_month_if_rate_were_27.14pct_of_48716": 1102,
+ "press_count_Nov_2024": 1043,
+ "yearly_failures_in_one_division_at_that_rate": {
+  "Shopian, 2398 units": 651,
+  "Kupwara, 2713 units": 736
+ }
+}

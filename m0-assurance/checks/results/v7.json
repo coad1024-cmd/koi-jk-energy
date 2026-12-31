@@ -1,0 +1,54 @@
+{
+ "winters": 11,
+ "days": 993,
+ "winter_mean_C": {
+  "Srinagar": 1.5,
+  "Baramulla": -1.7,
+  "Anantnag": -2.5,
+  "Jammu": 12.9,
+  "Kathua": 13.5,
+  "Udhampur": 6.2,
+  "Leh": -18.4,
+  "E1_file": -13.0
+ },
+ "anomaly_sd_K": {
+  "Srinagar": 2.58,
+  "Baramulla": 3.02,
+  "Anantnag": 3.01,
+  "Jammu": 1.61,
+  "Kathua": 1.74,
+  "Udhampur": 2.12,
+  "Leh": 4.14,
+  "E1_file": 2.89
+ },
+ "anomaly_correlation": {
+  "Srinagar": 0.738,
+  "Baramulla": 0.67,
+  "Anantnag": 0.862,
+  "Jammu": 0.529,
+  "Kathua": 0.499,
+  "Udhampur": 0.591,
+  "Leh": 0.915
+ },
+ "within_winter_only": {
+  "Srinagar": 0.722,
+  "Baramulla": 0.647,
+  "Anantnag": 0.871,
+  "Jammu": 0.535,
+  "Kathua": 0.52,
+  "Udhampur": 0.569,
+  "Leh": 0.914
+ },
+ "composite_by_Kashmir_weight": {
+  "0.00": 0.583,
+  "0.25": 0.72,
+  "0.50": 0.788,
+  "0.75": 0.807,
+  "1.00": 0.802
+ },
+ "composite_0.5_by_winter": {
+  "min": 0.64,
+  "median": 0.772,
+  "max": 0.912
+ }
+}
