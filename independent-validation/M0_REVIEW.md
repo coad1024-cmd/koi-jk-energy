@@ -2,6 +2,7 @@
 
 **Reviewed:** AGY `systems-engineering-v1` @ `c2b9a9d`; Codex `mathematical-research-codex` @ `adf7c8b`; earlier branches as cited.
 **Status:** M0 complete, awaiting the research director's decision. Nothing on another branch was changed.
+**Updated after first publication (`15c8a4c`):** the dates statement below was too strong and is corrected, and the weather-file cause is now identified. See [ADDENDUM_M0_BRANCHES.md](ADDENDUM_M0_BRANCHES.md), which also reviews AGY's and Codex's own M0 branches.
 **Detail:** [FINDINGS.md](FINDINGS.md) gives evidence, consequence, test and resolution for each finding. Results are in [checks/results](checks/results).
 
 ## Verdict on E1: abandon it as a decision experiment
@@ -19,9 +20,9 @@ The rule fixed before the checks says *abandon* if no result would change a deci
 
 2. **The success rule accepts false effects.** On synthetic data with *no* temperature effect but realistic growth and winter shape, E1 declares success in **97.8%** of 1,000 simulations. 
 
-3. **The specified weather file is unsuitable.** It averages −13.7 °C in January 2022 and 12.9 °C in July. That is colder than Leh in both months (−8.5 and 17.9 °C), so it cannot represent where J&K's population lives.
+3. **The specified weather file is unsuitable.** It averages −13.7 °C in January 2022 and 12.9 °C in July. That is colder than Leh in both months (−8.5 and 17.9 °C), so it cannot represent where J&K's population lives. The cause is now known: it is a plain area average over J&K *and* Ladakh, not a population-weighted one.
 
-The other *abandon* triggers were not met. There are 11 winters with 76 to 91 days each, and dates and units can be resolved apart from 7 conflicting dates.
+**Correction.** I first wrote that dates and units could be resolved apart from 7 conflicting dates. That went too far. Units are confirmed (kelvin), and there are enough winters (11, with 76 to 91 days each). Two date questions were still open: which 24 hours the weather covers, now answered (UTC days), and whether Grid-India's reporting area changed in 2019, still open. So the dates trigger is **not cleared**.
 
 **Can E1 be repaired?** Only as a description of supplied energy. Adding a trend, a richer season and a stricter rule cut false positives to about 0%. The repaired version then finds a real 0.3 GWh/K effect 40% of the time, 10% under a winter supply ceiling, and never when cold also cuts supply.
 

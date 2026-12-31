@@ -10,5 +10,5 @@ for f in daily_energy_met_MU.csv corrected_daily_energy_met_MU.csv Jammu_and_Kas
 cp -r "$HERE/results" "$W/before"; cd "$W"
 run() { echo "== $1"; "$PY" -B "$HERE/$1" "${@:2}" >"$W/log" 2>&1 || { cat "$W/log"; exit 1; }; }
 run v1_source_check.py "$RAW"; run v1b_followups.py "$RAW" "$W/hunt" "$REPO"; run v2_test_audit.py "$W/agy"
-run v3a_e1_data_audit.py "$W/hunt"; run v3b_e1_rule_simulation.py "$W/hunt"; run v4_mathematics.py
+run v3a_e1_data_audit.py "$W/hunt"; run v3b_e1_rule_simulation.py "$W/hunt"; run v4_mathematics.py; run v5_gate_checks.py "$W/hunt"
 diff -r "$W/before" "$HERE/results" && echo "All results reproduce."

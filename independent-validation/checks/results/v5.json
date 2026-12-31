@@ -1,0 +1,266 @@
+{
+ "dates": {
+  "rows": 3955,
+  "labels": 3900,
+  "repeated": 55,
+  "conflicting": [
+   "2014-04-28",
+   "2014-12-10",
+   "2015-04-05",
+   "2016-05-26",
+   "2016-10-01",
+   "2017-04-14",
+   "2019-02-25"
+  ],
+  "usable": 3893,
+  "paired": 3891,
+  "lost": [
+   "2024-04-27",
+   "2024-04-28"
+  ],
+  "weather_blank": [
+   "2024-04-27"
+  ],
+  "weather_last": "2024-04-27"
+ },
+ "folds": [
+  {
+   "winter": 2012,
+   "calendar_complete": false,
+   "paired": 7,
+   "months": 1,
+   "train": 0,
+   "calendar_rank": 0,
+   "median_hinge_full_rank": false
+  },
+  {
+   "winter": 2013,
+   "calendar_complete": true,
+   "paired": 83,
+   "months": 3,
+   "train": 240,
+   "calendar_rank": 9,
+   "median_hinge_full_rank": true
+  },
+  {
+   "winter": 2014,
+   "calendar_complete": true,
+   "paired": 88,
+   "months": 3,
+   "train": 596,
+   "calendar_rank": 9,
+   "median_hinge_full_rank": true
+  },
+  {
+   "winter": 2015,
+   "calendar_complete": true,
+   "paired": 90,
+   "months": 3,
+   "train": 945,
+   "calendar_rank": 9,
+   "median_hinge_full_rank": true
+  },
+  {
+   "winter": 2016,
+   "calendar_complete": true,
+   "paired": 76,
+   "months": 3,
+   "train": 1296,
+   "calendar_rank": 9,
+   "median_hinge_full_rank": true
+  },
+  {
+   "winter": 2017,
+   "calendar_complete": true,
+   "paired": 90,
+   "months": 3,
+   "train": 1630,
+   "calendar_rank": 9,
+   "median_hinge_full_rank": true
+  },
+  {
+   "winter": 2018,
+   "calendar_complete": true,
+   "paired": 88,
+   "months": 3,
+   "train": 1989,
+   "calendar_rank": 9,
+   "median_hinge_full_rank": true
+  },
+  {
+   "winter": 2019,
+   "calendar_complete": true,
+   "paired": 91,
+   "months": 3,
+   "train": 2350,
+   "calendar_rank": 9,
+   "median_hinge_full_rank": true
+  },
+  {
+   "winter": 2020,
+   "calendar_complete": true,
+   "paired": 86,
+   "months": 3,
+   "train": 2669,
+   "calendar_rank": 9,
+   "median_hinge_full_rank": true
+  },
+  {
+   "winter": 2021,
+   "calendar_complete": true,
+   "paired": 90,
+   "months": 3,
+   "train": 3018,
+   "calendar_rank": 9,
+   "median_hinge_full_rank": true
+  },
+  {
+   "winter": 2022,
+   "calendar_complete": true,
+   "paired": 89,
+   "months": 3,
+   "train": 3380,
+   "calendar_rank": 9,
+   "median_hinge_full_rank": true
+  },
+  {
+   "winter": 2023,
+   "calendar_complete": true,
+   "paired": 91,
+   "months": 3,
+   "train": 3743,
+   "calendar_rank": 9,
+   "median_hinge_full_rank": true
+  }
+ ],
+ "median_change_pct_60d_after_vs_before_31_Oct": {
+  "2014": 34.4,
+  "2015": 11.3,
+  "2016": 4.0,
+  "2017": 4.6,
+  "2018": 16.3,
+  "2019": 10.6,
+  "2020": 12.1,
+  "2021": 18.4,
+  "2022": 13.0
+ },
+ "energy_1_to_15_Nov_2019": {
+  "2019-11-01": 44.2,
+  "2019-11-02": 43.9,
+  "2019-11-03": 42.2,
+  "2019-11-04": 43.6,
+  "2019-11-05": 43.3,
+  "2019-11-06": 40.1,
+  "2019-11-07": 17.8,
+  "2019-11-08": 18.9,
+  "2019-11-09": 24.5,
+  "2019-11-10": 31.3,
+  "2019-11-11": 36.2,
+  "2019-11-12": 38.1,
+  "2019-11-13": 39.3,
+  "2019-11-14": 39.2,
+  "2019-11-15": 38.8
+ },
+ "weather_window_and_mask": {
+  "2014-01 | GADM 3.6 J&K state (includes Ladakh)": {
+   "points": 42,
+   "published_mean_C": -15.27,
+   "unweighted_ERA5_mean_C": -15.32,
+   "residual_sd_K": {
+    "UTC_day": 0.072,
+    "IST_day": 0.876
+   },
+   "best_offset_hours_from_UTC_day": 0
+  },
+  "2020-01 | GADM 3.6 J&K state (includes Ladakh)": {
+   "points": 42,
+   "published_mean_C": -14.93,
+   "unweighted_ERA5_mean_C": -14.95,
+   "residual_sd_K": {
+    "UTC_day": 0.061,
+    "IST_day": 0.752
+   },
+   "best_offset_hours_from_UTC_day": 0
+  },
+  "2022-01 | J&K UT only (india_states_fixed)": {
+   "points": 22,
+   "published_mean_C": -13.69,
+   "unweighted_ERA5_mean_C": -1.83,
+   "residual_sd_K": {
+    "UTC_day": 1.41,
+    "IST_day": 1.381
+   },
+   "best_offset_hours_from_UTC_day": -4
+  },
+  "2022-01 | Ladakh only (india_states_fixed)": {
+   "points": 62,
+   "published_mean_C": -13.69,
+   "unweighted_ERA5_mean_C": -20.82,
+   "residual_sd_K": {
+    "UTC_day": 0.62,
+    "IST_day": 1.064
+   },
+   "best_offset_hours_from_UTC_day": 1
+  },
+  "2022-01 | GADM 3.6 J&K state (includes Ladakh)": {
+   "points": 42,
+   "published_mean_C": -13.69,
+   "unweighted_ERA5_mean_C": -13.72,
+   "residual_sd_K": {
+    "UTC_day": 0.072,
+    "IST_day": 0.765
+   },
+   "best_offset_hours_from_UTC_day": 0
+  },
+  "2022-01 | J&K UT + Ladakh (india_states_fixed)": {
+   "points": 84,
+   "published_mean_C": -13.69,
+   "unweighted_ERA5_mean_C": -15.79,
+   "residual_sd_K": {
+    "UTC_day": 0.347,
+    "IST_day": 0.823
+   },
+   "best_offset_hours_from_UTC_day": 1
+  },
+  "2022-07 | J&K UT only (india_states_fixed)": {
+   "points": 22,
+   "published_mean_C": 12.86,
+   "unweighted_ERA5_mean_C": 19.69,
+   "residual_sd_K": {
+    "UTC_day": 0.635,
+    "IST_day": 0.604
+   },
+   "best_offset_hours_from_UTC_day": -6
+  },
+  "2022-07 | Ladakh only (india_states_fixed)": {
+   "points": 62,
+   "published_mean_C": 12.86,
+   "unweighted_ERA5_mean_C": 8.18,
+   "residual_sd_K": {
+    "UTC_day": 0.571,
+    "IST_day": 0.597
+   },
+   "best_offset_hours_from_UTC_day": -1
+  },
+  "2022-07 | GADM 3.6 J&K state (includes Ladakh)": {
+   "points": 42,
+   "published_mean_C": 12.86,
+   "unweighted_ERA5_mean_C": 12.78,
+   "residual_sd_K": {
+    "UTC_day": 0.052,
+    "IST_day": 0.163
+   },
+   "best_offset_hours_from_UTC_day": 0
+  },
+  "2022-07 | J&K UT + Ladakh (india_states_fixed)": {
+   "points": 84,
+   "published_mean_C": 12.86,
+   "unweighted_ERA5_mean_C": 11.23,
+   "residual_sd_K": {
+    "UTC_day": 0.366,
+    "IST_day": 0.42
+   },
+   "best_offset_hours_from_UTC_day": 2
+  }
+ }
+}

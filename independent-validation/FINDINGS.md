@@ -57,12 +57,13 @@ Paths are on `c2b9a9d` (AGY) or `adf7c8b` (Codex) unless stated. "Overturned by"
   | January | −13.7 °C | −2.5 | 10.8 | −8.5 |
   | July | 12.9 °C | 21.9 | 28.5 | 17.9 |
 
-  The paper says it adopted population weighting, and Codex's `INV-CODEX-hunt-weather` record repeats that. This published file does not behave that way. An area mean dominated by high mountains would fit, but I have not confirmed the cause.
+  The paper says it adopted population weighting, and Codex's `INV-CODEX-hunt-weather` record repeats that. This published file does not behave that way. An area mean dominated by high mountains would fit, but I had not confirmed the cause at first publication.
+- **Cause identified since:** an unweighted ERA5 average over the GADM 3.6 J&K state boundary, which includes Ladakh, reproduces the file to within 0.1 °C in all four months tested (January 2014, 2020 and 2022; July 2022). That boundary file is in the authors' own repository. Days run on UTC (`v5.json`).
 - **Also audited:** the raw file has 3,955 rows, 55 repeated dates (7 conflicting), 236 missing dates, and 5 rows that differ from the corrected file. Temperatures are in kelvin. Fifteen dates sit more than 40% from the local median.
 - **Consequence:** Temperature thresholds would have no physical meaning for heating.
-- **Test:** `v3a_e1_data_audit.py`, `v1b_followups.py`.
-- **Resolution:** Rebuild weather from ERA5 with explicit population weights, and ask the authors how the file was made.
-- **Overturned by:** Documentation of a weighting that reproduces these values.
+- **Test:** `v3a_e1_data_audit.py`, `v1b_followups.py`, `v5_gate_checks.py`.
+- **Resolution:** Rebuild weather from ERA5 with explicit population weights on the Indian operating day. Ask the authors whether their models used this file or a weighted one.
+- **Overturned by:** A population weighting that reproduces these values equally well.
 
 ## Major
 
